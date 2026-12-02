@@ -1,0 +1,860 @@
+{
+  "schema": "controlled-two-arm-sweeps-v1",
+  "classification": "Fixed-policy fresh-seed evaluation",
+  "family": "BB",
+  "T": 20000,
+  "replications": 2048,
+  "environments": [
+    {
+      "id": "bb_2911ffc886ebeaf3",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.505,
+        0.495
+      ],
+      "prior": {
+        "alpha": [
+          1.0,
+          1.0
+        ],
+        "beta": [
+          1.0,
+          1.0
+        ]
+      },
+      "gap": 0.01,
+      "midpoint": 0.5,
+      "rho": null,
+      "variances": [
+        0.249975,
+        0.249975
+      ],
+      "truth_id": "2911ffc886ebeaf3",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.01
+        }
+      ]
+    },
+    {
+      "id": "bb_f6e16a8284ce3274",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.525,
+        0.475
+      ],
+      "prior": {
+        "alpha": [
+          1.0,
+          1.0
+        ],
+        "beta": [
+          1.0,
+          1.0
+        ]
+      },
+      "gap": 0.05,
+      "midpoint": 0.5,
+      "rho": null,
+      "variances": [
+        0.24937499999999999,
+        0.24937499999999999
+      ],
+      "truth_id": "f6e16a8284ce3274",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.05
+        },
+        {
+          "axis": "midpoint",
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "id": "bb_66af390bd3ddcbd1",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.55,
+        0.45
+      ],
+      "prior": {
+        "alpha": [
+          1.0,
+          1.0
+        ],
+        "beta": [
+          1.0,
+          1.0
+        ]
+      },
+      "gap": 0.1,
+      "midpoint": 0.5,
+      "rho": null,
+      "variances": [
+        0.2475,
+        0.24750000000000003
+      ],
+      "truth_id": "66af390bd3ddcbd1",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.1
+        }
+      ]
+    },
+    {
+      "id": "bb_3606fa397bac33ba",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.6,
+        0.4
+      ],
+      "prior": {
+        "alpha": [
+          1.0,
+          1.0
+        ],
+        "beta": [
+          1.0,
+          1.0
+        ]
+      },
+      "gap": 0.2,
+      "midpoint": 0.5,
+      "rho": null,
+      "variances": [
+        0.24,
+        0.24
+      ],
+      "truth_id": "3606fa397bac33ba",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.2
+        }
+      ]
+    },
+    {
+      "id": "bb_da41edc5b7dab6b1",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.65,
+        0.35
+      ],
+      "prior": {
+        "alpha": [
+          1.0,
+          1.0
+        ],
+        "beta": [
+          1.0,
+          1.0
+        ]
+      },
+      "gap": 0.3,
+      "midpoint": 0.5,
+      "rho": null,
+      "variances": [
+        0.22749999999999998,
+        0.22749999999999998
+      ],
+      "truth_id": "da41edc5b7dab6b1",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.3
+        }
+      ]
+    },
+    {
+      "id": "bb_0c205030acb2c8d0",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.7,
+        0.3
+      ],
+      "prior": {
+        "alpha": [
+          1.0,
+          1.0
+        ],
+        "beta": [
+          1.0,
+          1.0
+        ]
+      },
+      "gap": 0.4,
+      "midpoint": 0.5,
+      "rho": null,
+      "variances": [
+        0.21000000000000002,
+        0.21
+      ],
+      "truth_id": "0c205030acb2c8d0",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.4
+        }
+      ]
+    },
+    {
+      "id": "bb_ea065c3538ec12d6",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.75,
+        0.25
+      ],
+      "prior": {
+        "alpha": [
+          1.0,
+          1.0
+        ],
+        "beta": [
+          1.0,
+          1.0
+        ]
+      },
+      "gap": 0.5,
+      "midpoint": 0.5,
+      "rho": null,
+      "variances": [
+        0.1875,
+        0.1875
+      ],
+      "truth_id": "ea065c3538ec12d6",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "id": "bb_ab762556f28fbc71",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.8,
+        0.2
+      ],
+      "prior": {
+        "alpha": [
+          1.0,
+          1.0
+        ],
+        "beta": [
+          1.0,
+          1.0
+        ]
+      },
+      "gap": 0.6,
+      "midpoint": 0.5,
+      "rho": null,
+      "variances": [
+        0.15999999999999998,
+        0.16000000000000003
+      ],
+      "truth_id": "ab762556f28fbc71",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.6
+        }
+      ]
+    },
+    {
+      "id": "bb_e7b4300126e8e543",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.85,
+        0.15
+      ],
+      "prior": {
+        "alpha": [
+          1.0,
+          1.0
+        ],
+        "beta": [
+          1.0,
+          1.0
+        ]
+      },
+      "gap": 0.7,
+      "midpoint": 0.5,
+      "rho": null,
+      "variances": [
+        0.1275,
+        0.1275
+      ],
+      "truth_id": "e7b4300126e8e543",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.7
+        }
+      ]
+    },
+    {
+      "id": "bb_395695a075f1e6ae",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.9,
+        0.1
+      ],
+      "prior": {
+        "alpha": [
+          1.0,
+          1.0
+        ],
+        "beta": [
+          1.0,
+          1.0
+        ]
+      },
+      "gap": 0.8,
+      "midpoint": 0.5,
+      "rho": null,
+      "variances": [
+        0.08999999999999998,
+        0.09000000000000001
+      ],
+      "truth_id": "395695a075f1e6ae",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.8
+        }
+      ]
+    },
+    {
+      "id": "bb_dd1a346774f8e006",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.95,
+        0.05
+      ],
+      "prior": {
+        "alpha": [
+          1.0,
+          1.0
+        ],
+        "beta": [
+          1.0,
+          1.0
+        ]
+      },
+      "gap": 0.9,
+      "midpoint": 0.5,
+      "rho": null,
+      "variances": [
+        0.04750000000000004,
+        0.0475
+      ],
+      "truth_id": "dd1a346774f8e006",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.9
+        }
+      ]
+    },
+    {
+      "id": "bb_98b08af99889cc9d",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.075,
+        0.025
+      ],
+      "prior": {
+        "alpha": [
+          1.0,
+          1.0
+        ],
+        "beta": [
+          1.0,
+          1.0
+        ]
+      },
+      "gap": 0.05,
+      "midpoint": 0.05,
+      "rho": null,
+      "variances": [
+        0.069375,
+        0.024375
+      ],
+      "truth_id": "98b08af99889cc9d",
+      "memberships": [
+        {
+          "axis": "midpoint",
+          "value": 0.05
+        }
+      ]
+    },
+    {
+      "id": "bb_5b3de3a379b644b7",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.165,
+        0.115
+      ],
+      "prior": {
+        "alpha": [
+          1.0,
+          1.0
+        ],
+        "beta": [
+          1.0,
+          1.0
+        ]
+      },
+      "gap": 0.05,
+      "midpoint": 0.14,
+      "rho": null,
+      "variances": [
+        0.137775,
+        0.101775
+      ],
+      "truth_id": "5b3de3a379b644b7",
+      "memberships": [
+        {
+          "axis": "midpoint",
+          "value": 0.14
+        }
+      ]
+    },
+    {
+      "id": "bb_1279739557c760c7",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.255,
+        0.205
+      ],
+      "prior": {
+        "alpha": [
+          1.0,
+          1.0
+        ],
+        "beta": [
+          1.0,
+          1.0
+        ]
+      },
+      "gap": 0.05,
+      "midpoint": 0.23,
+      "rho": null,
+      "variances": [
+        0.189975,
+        0.162975
+      ],
+      "truth_id": "1279739557c760c7",
+      "memberships": [
+        {
+          "axis": "midpoint",
+          "value": 0.23
+        }
+      ]
+    },
+    {
+      "id": "bb_b5efed5beb39a382",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.345,
+        0.295
+      ],
+      "prior": {
+        "alpha": [
+          1.0,
+          1.0
+        ],
+        "beta": [
+          1.0,
+          1.0
+        ]
+      },
+      "gap": 0.05,
+      "midpoint": 0.32,
+      "rho": null,
+      "variances": [
+        0.22597499999999998,
+        0.20797500000000002
+      ],
+      "truth_id": "b5efed5beb39a382",
+      "memberships": [
+        {
+          "axis": "midpoint",
+          "value": 0.32
+        }
+      ]
+    },
+    {
+      "id": "bb_ff9b83f424378881",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.435,
+        0.385
+      ],
+      "prior": {
+        "alpha": [
+          1.0,
+          1.0
+        ],
+        "beta": [
+          1.0,
+          1.0
+        ]
+      },
+      "gap": 0.05,
+      "midpoint": 0.41,
+      "rho": null,
+      "variances": [
+        0.24577499999999997,
+        0.236775
+      ],
+      "truth_id": "ff9b83f424378881",
+      "memberships": [
+        {
+          "axis": "midpoint",
+          "value": 0.41
+        }
+      ]
+    },
+    {
+      "id": "bb_2333762c8299f1aa",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.615,
+        0.565
+      ],
+      "prior": {
+        "alpha": [
+          1.0,
+          1.0
+        ],
+        "beta": [
+          1.0,
+          1.0
+        ]
+      },
+      "gap": 0.05,
+      "midpoint": 0.59,
+      "rho": null,
+      "variances": [
+        0.236775,
+        0.245775
+      ],
+      "truth_id": "2333762c8299f1aa",
+      "memberships": [
+        {
+          "axis": "midpoint",
+          "value": 0.59
+        }
+      ]
+    },
+    {
+      "id": "bb_801170efe79713e1",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.705,
+        0.655
+      ],
+      "prior": {
+        "alpha": [
+          1.0,
+          1.0
+        ],
+        "beta": [
+          1.0,
+          1.0
+        ]
+      },
+      "gap": 0.05,
+      "midpoint": 0.68,
+      "rho": null,
+      "variances": [
+        0.20797500000000002,
+        0.22597499999999998
+      ],
+      "truth_id": "801170efe79713e1",
+      "memberships": [
+        {
+          "axis": "midpoint",
+          "value": 0.68
+        }
+      ]
+    },
+    {
+      "id": "bb_a212f2b7f212e092",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.795,
+        0.745
+      ],
+      "prior": {
+        "alpha": [
+          1.0,
+          1.0
+        ],
+        "beta": [
+          1.0,
+          1.0
+        ]
+      },
+      "gap": 0.05,
+      "midpoint": 0.77,
+      "rho": null,
+      "variances": [
+        0.16297499999999998,
+        0.189975
+      ],
+      "truth_id": "a212f2b7f212e092",
+      "memberships": [
+        {
+          "axis": "midpoint",
+          "value": 0.77
+        }
+      ]
+    },
+    {
+      "id": "bb_5ed367598b73fcfc",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.885,
+        0.835
+      ],
+      "prior": {
+        "alpha": [
+          1.0,
+          1.0
+        ],
+        "beta": [
+          1.0,
+          1.0
+        ]
+      },
+      "gap": 0.05,
+      "midpoint": 0.86,
+      "rho": null,
+      "variances": [
+        0.10177499999999999,
+        0.13777500000000004
+      ],
+      "truth_id": "5ed367598b73fcfc",
+      "memberships": [
+        {
+          "axis": "midpoint",
+          "value": 0.86
+        }
+      ]
+    },
+    {
+      "id": "bb_2a80367ebdb7169d",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.975,
+        0.925
+      ],
+      "prior": {
+        "alpha": [
+          1.0,
+          1.0
+        ],
+        "beta": [
+          1.0,
+          1.0
+        ]
+      },
+      "gap": 0.05,
+      "midpoint": 0.95,
+      "rho": null,
+      "variances": [
+        0.02437500000000002,
+        0.06937499999999996
+      ],
+      "truth_id": "2a80367ebdb7169d",
+      "memberships": [
+        {
+          "axis": "midpoint",
+          "value": 0.95
+        }
+      ]
+    }
+  ],
+  "axes": {
+    "gap": {
+      "0.01": [
+        "bb_2911ffc886ebeaf3"
+      ],
+      "0.05": [
+        "bb_f6e16a8284ce3274"
+      ],
+      "0.1": [
+        "bb_66af390bd3ddcbd1"
+      ],
+      "0.2": [
+        "bb_3606fa397bac33ba"
+      ],
+      "0.3": [
+        "bb_da41edc5b7dab6b1"
+      ],
+      "0.4": [
+        "bb_0c205030acb2c8d0"
+      ],
+      "0.5": [
+        "bb_ea065c3538ec12d6"
+      ],
+      "0.6": [
+        "bb_ab762556f28fbc71"
+      ],
+      "0.7": [
+        "bb_e7b4300126e8e543"
+      ],
+      "0.8": [
+        "bb_395695a075f1e6ae"
+      ],
+      "0.9": [
+        "bb_dd1a346774f8e006"
+      ]
+    },
+    "midpoint": {
+      "0.05": [
+        "bb_98b08af99889cc9d"
+      ],
+      "0.14": [
+        "bb_5b3de3a379b644b7"
+      ],
+      "0.23": [
+        "bb_1279739557c760c7"
+      ],
+      "0.32": [
+        "bb_b5efed5beb39a382"
+      ],
+      "0.41": [
+        "bb_ff9b83f424378881"
+      ],
+      "0.5": [
+        "bb_f6e16a8284ce3274"
+      ],
+      "0.59": [
+        "bb_2333762c8299f1aa"
+      ],
+      "0.68": [
+        "bb_801170efe79713e1"
+      ],
+      "0.77": [
+        "bb_a212f2b7f212e092"
+      ],
+      "0.86": [
+        "bb_5ed367598b73fcfc"
+      ],
+      "0.95": [
+        "bb_2a80367ebdb7169d"
+      ]
+    }
+  },
+  "fixed_gap": 0.05,
+  "fixed_gap_rationale": "Matches the historical distribution anchors and was fixed before any new outcomes.",
+  "hypotheses": [
+    "With common initialization, the MPB\u2013TS contrast can change with the gap as compulsory exploration becomes more costly.",
+    "At a common gap, changing BB reward location or NIG inferior-arm variance can change identification and tail risk."
+  ],
+  "policy_specs": [
+    {
+      "name": "MPB",
+      "N": 2,
+      "G": 10,
+      "cv": 0.375
+    },
+    {
+      "name": "TS",
+      "G": 0
+    }
+  ],
+  "formulation": {
+    "index": "alpha/(alpha+beta)+cv*sqrt(log(k+1)/(alpha+beta+1))",
+    "frozen": "Empirical reward means and k fixed throughout each solve.",
+    "execution": "Fully relaxed two-stage plan; uniform among EXACT largest q0 entries; no forced-exploration override.",
+    "selector": "Ascending terminal arm; candidates z=0,z=1,isolated stationary maximum; strict computed-value improvement. Random arm labels shared within each pair.",
+    "backend": "bb_paper_exact_n2_native_v1; global reduction in exact arithmetic, float64 and 52-step root bisection; no interval certificate.",
+    "initialization": "MPB ten round-robin real observations per arm, included in T and regret; TS starts from the identical prior with no forced warm-up.",
+    "posterior": "Beta sufficient statistics: alpha=alpha0+successes, beta=beta0+pulls-successes.",
+    "TS": "Independent Beta posterior draws via independent std::gamma_distribution draws; argmax; named C++ implementation of standard posterior TS.",
+    "clock": "k=completed observations+1; calendar=sqrt(log(k+1)); N stays 2 near T."
+  },
+  "planning": {
+    "N": 2,
+    "G": 10,
+    "reference_cv": 0.5
+  },
+  "calibration": {
+    "candidates": [
+      0.125,
+      0.25,
+      0.375,
+      0.5,
+      0.625,
+      0.75,
+      1.0,
+      1.5,
+      2.0
+    ],
+    "scope": "42 two-arm uniform Beta(1,1) cells only",
+    "objective": "Arithmetic mean of the 42 cell mean final cumulative pseudo-regrets; all cells equally weighted.",
+    "tie_rule": "Scores within absolute 1e-12 of the minimum: closest coefficient to .5, then smaller coefficient.",
+    "selection_stability": "2000 stratified paired bootstrap draws, resampling seeds within each cell jointly across coefficients; descriptive only.",
+    "secondary": "Median, q95, upper-10%-mean and cellwise sensitivity do not change the selection objective.",
+    "boundary": "Keep the declared candidate grid even if its endpoint wins; report finite-grid limitation."
+  },
+  "diagnostics": {
+    "checkpoint_stride": 100,
+    "late_window": 2000,
+    "state_timing": "After t completed observations, before decision t+1; terminal posterior includes last observation; no terminal plan.",
+    "recovery": "First saved correct physical posterior leader after an incorrect post-warm-up leader; checkpoint-censored.",
+    "raw": "Bank, action/reward sequences, posterior sufficient statistics and parameters, sparse q/objective/bonus inputs and timing."
+  },
+  "randomness": {
+    "seed_base": 2026112601,
+    "phases": {
+      "smoke": 101,
+      "benchmark": 202,
+      "evaluation": 404
+    },
+    "pairing": "Common iid per-arm Bernoulli stacks indexed by each policy own pull count and shared randomized arm labels; same truth shares bank across prior cases. Independent policy RNGs; fresh evaluation phase.",
+    "seed_scheme": "SeedSequence([base,phase,*truth_id_words,rep,purpose])"
+  },
+  "parent": "results/bb_article_grid81/20261119_T20000_R2048",
+  "parent_protocol_sha256": "9e87101537ed427b4f69c20e7e1d57f04951391088fea55f81e2c5f9b1781657",
+  "parent_selection_sha256": "a14e297ed91f5057adef1a5c7703391e423e5147f01a3633905eb5a0c637143d",
+  "library": "backend.dylib",
+  "library_sha256": "eff7c482ce2bde5a7319682ce5b88b9b27a58f957516aea0260328ed4c6bee98",
+  "inference": {
+    "bootstrap_draws": 2000,
+    "bootstrap_seed": 2026112611,
+    "profile": "Equal weights across environments at each x. Median contrast is the average of within-environment differences of marginal medians. Bootstrap pairs within each environment.",
+    "primary": "Pointwise 95% intervals on profile effects. Holm adjustment over the distinct environment-level paired mean tests."
+  },
+  "source_sha256": "08d3fd1bac03f218af1d2ab2a5bcc71bd0fdab038f44583cb49fcc26da3c7553"
+}

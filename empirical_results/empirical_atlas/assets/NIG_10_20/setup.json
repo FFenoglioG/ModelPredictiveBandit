@@ -1,0 +1,43 @@
+{
+  "T": 200000,
+  "N": 2,
+  "replications": 1024,
+  "original": 256,
+  "additional": 768,
+  "groups": {
+    "unrestricted10": 24,
+    "unrestricted20": 24,
+    "restricted10": 10,
+    "restricted20": 30
+  },
+  "policies": "Unrestricted: frozen selected MPB, frozen two-arm transfer reference, TS. Restricted: frozen MPB and TS.",
+  "selected_MPB": {
+    "c": 1.0,
+    "G": 20,
+    "unrestricted_floor": 0.004,
+    "restricted_floor": 0.625
+  },
+  "reference": {
+    "c": 1.125,
+    "G": 50,
+    "floor": 0.625
+  },
+  "TS": "No forced warm-up",
+  "planning": "Historical fully relaxed N=2 planning with largest-first-allocation execution and uniform exact ties. Empirical predicted rewards and the real posterior-mean-leader scale stay fixed during each solve; adaptive arm exploration and original native numerical selectors are unchanged.",
+  "inference": "Equal environment weights; paired seeds; primary hierarchical environment/seed bootstrap, conditional fixed-suite and environment-level t sensitivity intervals. Holm families separated by study, M and policy. Earlier horizons and mechanism examples descriptive.",
+  "invariants": "All priors, truth vectors, permutations/stack seed laws, solver libraries, planning and execution rules preserved. No Nash metrics. No calibration repeated.",
+  "execution_recovery": {
+    "status": "verified_ready_to_resume",
+    "completed_pairs": {
+      "unrestricted": 49152,
+      "restricted10": 10240,
+      "restricted20": 29696
+    },
+    "quarantined_unreceipted_files": [],
+    "reason": "Execution processes ended during the interrupted turn. Preserve unreceipted files separately and regenerate only unfinished blocks under the unchanged protocol.",
+    "resumed_at": 1795185326.325613,
+    "previous_segment_elapsed_seconds_at_last_progress": 16563.59189416701,
+    "resumed_segment_progress": "progress.json",
+    "elapsed_time_note": "The resumed progress elapsed_seconds measures the current execution segment only; the pre-interruption progress is preserved separately. Per-episode measured cost remains in the raw records."
+  }
+}

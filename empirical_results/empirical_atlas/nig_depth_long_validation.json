@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "T": 200000,
+  "paired_replications_per_environment": 1024,
+  "environments": 108,
+  "historical_policy_prefixes_verified": 525312,
+  "pages": {
+    "NIG_plan_h.html": {
+      "images": 9,
+      "links": 50,
+      "local_links_and_anchors_valid": true
+    },
+    "index.html": {
+      "images": 7,
+      "links": 21,
+      "local_links_and_anchors_valid": true
+    }
+  },
+  "all_export_hashes_valid": true,
+  "samples_sha256": "39a6bd3b006ee933db92d6f49093bf63a7da5ec5f495f4f59f0d4aab5ae3ef97"
+}

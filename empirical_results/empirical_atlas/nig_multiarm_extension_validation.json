@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "T": 200000,
+  "replications_per_environment": 1024,
+  "environments": 88,
+  "paired_contexts": 90112,
+  "original_256_preserved": true,
+  "all_export_hashes_valid": true,
+  "pages": {
+    "NIG_10_20.html": {
+      "images": 7,
+      "links": 59,
+      "all_local_links_and_anchors_valid": true
+    },
+    "index.html": {
+      "images": 7,
+      "links": 21,
+      "all_local_links_and_anchors_valid": true
+    }
+  }
+}

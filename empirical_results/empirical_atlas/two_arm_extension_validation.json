@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "samples": {
+    "BB": {
+      "shape": [
+        81,
+        2048,
+        3
+      ],
+      "original_1024_samples_exactly_preserved": true,
+      "merged_sample_sha256": "af7093b1663de9af63334a46879c524ec50bbf73df27c1f17579ed4b4bc0130f",
+      "all_raw_hashes_checked_by_family_report": true,
+      "inherited_raw_files_retained_without_duplicate_storage": 82944
+    },
+    "NIG": {
+      "shape": [
+        81,
+        2048,
+        7,
+        3
+      ],
+      "original_1024_samples_exactly_preserved": true,
+      "merged_sample_sha256": "4891821395878c4312c9b6e42717a809c3adb7cac25b77eddfec5a568ef9a9b3",
+      "all_raw_hashes_checked_by_family_report": true,
+      "inherited_raw_files_retained_without_duplicate_storage": 10368
+    }
+  },
+  "pages": {
+    "BB_2_arm.html": {
+      "images": 4,
+      "links": 25,
+      "local_links_valid": true
+    },
+    "NIG_2_arm.html": {
+      "images": 6,
+      "links": 26,
+      "local_links_valid": true
+    },
+    "index.html": {
+      "images": 7,
+      "links": 21,
+      "local_links_valid": true
+    }
+  },
+  "verified_atlas_exports": 110,
+  "catalog_sha256": "ea136cb4622f0961c8ebe255b13da4f46101762c631649a7f68965159584174c"
+}

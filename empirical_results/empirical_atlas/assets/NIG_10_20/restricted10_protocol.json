@@ -1,0 +1,1010 @@
+{
+  "schema": "nig-quieter-optimum-v1",
+  "date": "2026-11-06",
+  "question": "Does frozen tuned NIG MPB retain an advantage over TS on fresh ten-arm environments where both closest competitors have higher observation variance than the true optimum?",
+  "hypotheses": [
+    "The previously observed variance-orientation advantage may transfer to new environments in this specified population.",
+    "Residual high optimal variance, small gaps, and mistaken leaders may still produce rare persistent failures; no superiority is assumed."
+  ],
+  "classification": "Prospective fresh-environment evaluation in a post-hoc motivated, explicitly restricted population; no new tuning.",
+  "T": 200000,
+  "N": 2,
+  "G": 20,
+  "environments": [
+    {
+      "id": "nig_42ef8c8e952e2068",
+      "index": 0,
+      "family": "NIG",
+      "M": 10,
+      "theta": [
+        -0.24959367412505662,
+        -0.4117683898120176,
+        0.03217082671071558,
+        0.13435007686070388,
+        0.3265026231664292,
+        -0.21823222667208153,
+        -0.4342824767388894,
+        0.4814481433781307,
+        -0.4886223528771395,
+        0.4406445815439649
+      ],
+      "variances": [
+        0.8379447238827882,
+        0.14259751979774613,
+        1.4744138998384841,
+        1.6525278154668193,
+        1.6758546946648512,
+        0.3696364719881166,
+        0.8902852331892893,
+        0.9292218916169399,
+        0.9822219239064901,
+        1.0378651711982037
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0
+        ]
+      },
+      "truth_id": "f1fe960125b4802d",
+      "optimal_arm": 7,
+      "runner_up": 9,
+      "third_best": 4,
+      "top_gap": 0.04080356183416578,
+      "third_gap": 0.1549455202117015,
+      "runner_up_to_optimal_variance_ratio": 1.1169185536429984,
+      "third_to_optimal_variance_ratio": 1.8035032426417492
+    },
+    {
+      "id": "nig_6971b31f9a4c1638",
+      "index": 1,
+      "family": "NIG",
+      "M": 10,
+      "theta": [
+        0.09964354372173012,
+        0.21651915532521882,
+        -0.4398763148606686,
+        0.3004115777444041,
+        -0.40688301681887484,
+        -0.07873946127160691,
+        -0.13350338079561275,
+        0.40011670416267797,
+        0.24456642518051908,
+        -0.32123569747707104
+      ],
+      "variances": [
+        0.5345021086146836,
+        1.160988600103427,
+        0.6087742939092938,
+        1.1881035015632406,
+        0.45354519353256334,
+        0.297880378175368,
+        1.0393400969595634,
+        0.4984601044847843,
+        1.222284745539133,
+        1.1658267843906056
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0
+        ]
+      },
+      "truth_id": "799cef857061de3c",
+      "optimal_arm": 7,
+      "runner_up": 3,
+      "third_best": 8,
+      "top_gap": 0.09970512641827389,
+      "third_gap": 0.1555502789821589,
+      "runner_up_to_optimal_variance_ratio": 2.3835478323611916,
+      "third_to_optimal_variance_ratio": 2.4521215129192826
+    },
+    {
+      "id": "nig_1ab022320a11420c",
+      "index": 2,
+      "family": "NIG",
+      "M": 10,
+      "theta": [
+        0.2191341529977361,
+        0.2899455075643014,
+        -0.289778775843738,
+        0.3025203119541271,
+        -0.102169487008128,
+        0.3889974012631747,
+        -0.20246651252741432,
+        -0.35526454715442957,
+        0.17154777548132805,
+        0.15667650181157478
+      ],
+      "variances": [
+        1.5318751855037658,
+        1.7667929573879426,
+        1.0364670857981644,
+        1.8341575862236226,
+        1.421060388013589,
+        1.5097508500238876,
+        0.278714618088852,
+        0.8923599830686618,
+        0.9993085460685801,
+        1.8096914134134456
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0
+        ]
+      },
+      "truth_id": "1b50dfdbc474d2bf",
+      "optimal_arm": 5,
+      "runner_up": 3,
+      "third_best": 1,
+      "top_gap": 0.08647708930904763,
+      "third_gap": 0.09905189369887335,
+      "runner_up_to_optimal_variance_ratio": 1.2148743524102683,
+      "third_to_optimal_variance_ratio": 1.1702546531833302
+    },
+    {
+      "id": "nig_4e63d49161c0b811",
+      "index": 3,
+      "family": "NIG",
+      "M": 10,
+      "theta": [
+        -0.3526833699242723,
+        0.4437303334532263,
+        -0.1424911690510754,
+        -0.2630490524885557,
+        0.13711999425265864,
+        -0.06772121841157153,
+        -0.09646646254884461,
+        0.395871491772642,
+        -0.3904127164029191,
+        -0.155463548025083
+      ],
+      "variances": [
+        1.2946656947859752,
+        0.14425568631745603,
+        0.7859331340527469,
+        0.5687414102381807,
+        1.8839144315059602,
+        0.9278769028180434,
+        1.8299150645333497,
+        0.8181472533859699,
+        0.9764065115545342,
+        1.5947015453935995
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0
+        ]
+      },
+      "truth_id": "eab08396d42a0a8b",
+      "optimal_arm": 1,
+      "runner_up": 7,
+      "third_best": 4,
+      "top_gap": 0.047858841680584296,
+      "third_gap": 0.3066103392005677,
+      "runner_up_to_optimal_variance_ratio": 5.671507822475126,
+      "third_to_optimal_variance_ratio": 13.059550577161493
+    },
+    {
+      "id": "nig_1f7c3cd6ffab4e50",
+      "index": 4,
+      "family": "NIG",
+      "M": 10,
+      "theta": [
+        0.2340656777227228,
+        0.4832263185636855,
+        0.32538405220248867,
+        0.14309190085778567,
+        -0.27631573576604873,
+        -0.17202474321709837,
+        0.18180291460514042,
+        -0.47258446263238585,
+        0.1797200726528705,
+        -0.14074564924357158
+      ],
+      "variances": [
+        1.7849773554476087,
+        1.5130064086527666,
+        1.5975568042908588,
+        0.9220929343034303,
+        0.8224614367631183,
+        1.6203324680415958,
+        1.116711983800458,
+        0.15473904137959923,
+        1.7400547634580965,
+        0.9454596117502496
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0
+        ]
+      },
+      "truth_id": "bceb7f659b4be231",
+      "optimal_arm": 1,
+      "runner_up": 2,
+      "third_best": 0,
+      "top_gap": 0.1578422663611968,
+      "third_gap": 0.24916064084096268,
+      "runner_up_to_optimal_variance_ratio": 1.0558823777312212,
+      "third_to_optimal_variance_ratio": 1.179755317121898
+    },
+    {
+      "id": "nig_cae689c427f0059d",
+      "index": 5,
+      "family": "NIG",
+      "M": 10,
+      "theta": [
+        -0.16528044007549347,
+        0.15572600180605678,
+        -0.15734156059031634,
+        0.17981424478859298,
+        -0.15122718629122267,
+        0.4792530303221999,
+        0.12979500601278993,
+        0.13690557683779636,
+        0.4566147488171671,
+        0.039501410147520066
+      ],
+      "variances": [
+        0.7202616780233467,
+        0.8636873745661208,
+        1.0045849018797683,
+        1.8901974376546484,
+        0.46370282231702864,
+        1.2279053877111068,
+        0.3488301348656944,
+        0.22612970294611348,
+        1.2865931897970952,
+        1.0599307002652896
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0
+        ]
+      },
+      "truth_id": "749caaf70221b619",
+      "optimal_arm": 5,
+      "runner_up": 8,
+      "third_best": 3,
+      "top_gap": 0.022638281505032776,
+      "third_gap": 0.2994387855336069,
+      "runner_up_to_optimal_variance_ratio": 1.047795052186705,
+      "third_to_optimal_variance_ratio": 1.5393673295774815
+    },
+    {
+      "id": "nig_e28e506ad9c5bd46",
+      "index": 6,
+      "family": "NIG",
+      "M": 10,
+      "theta": [
+        -0.0443426856915734,
+        -0.42147421766320003,
+        -0.08127010121347289,
+        0.20503179986883469,
+        0.032741599170347246,
+        -0.11995878664790083,
+        0.1771317995317394,
+        -0.38612053594529416,
+        -0.007139350415748202,
+        -0.03120831223660281
+      ],
+      "variances": [
+        0.5992592805618455,
+        0.6782632423442896,
+        0.38812578069043135,
+        1.5939415824796948,
+        1.8877803968489142,
+        1.6703537742765822,
+        1.8989389482197672,
+        0.3543564810300219,
+        0.5791434050004584,
+        0.4975490806607699
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0
+        ]
+      },
+      "truth_id": "3e0c15f6e38fde96",
+      "optimal_arm": 3,
+      "runner_up": 6,
+      "third_best": 4,
+      "top_gap": 0.027900000337095276,
+      "third_gap": 0.17229020069848744,
+      "runner_up_to_optimal_variance_ratio": 1.1913478944853098,
+      "third_to_optimal_variance_ratio": 1.1843472920206364
+    },
+    {
+      "id": "nig_8f7f6bf6b2afe52b",
+      "index": 7,
+      "family": "NIG",
+      "M": 10,
+      "theta": [
+        -0.303523079759646,
+        0.05944611144242029,
+        -0.36583822214772277,
+        0.10290019864411892,
+        -0.14502964236256544,
+        0.24189823434212054,
+        0.09264361676027755,
+        -0.28497114657054423,
+        -0.4847784828312911,
+        0.1818305558394182
+      ],
+      "variances": [
+        0.5138466027593208,
+        1.1277310564437464,
+        0.9548871592895357,
+        1.5179385818130096,
+        0.2898773580329564,
+        1.043520044532517,
+        1.3356393305329977,
+        1.4827530169277454,
+        0.23630615419213713,
+        1.1317145257662997
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0
+        ]
+      },
+      "truth_id": "92185318547792b6",
+      "optimal_arm": 5,
+      "runner_up": 9,
+      "third_best": 3,
+      "top_gap": 0.06006767850270234,
+      "third_gap": 0.13899803569800162,
+      "runner_up_to_optimal_variance_ratio": 1.0845163269223952,
+      "third_to_optimal_variance_ratio": 1.4546328935090325
+    },
+    {
+      "id": "nig_a9d8ac97bdbcd92b",
+      "index": 8,
+      "family": "NIG",
+      "M": 10,
+      "theta": [
+        0.3838785740687852,
+        0.017733169172277297,
+        -0.3910662527675439,
+        -0.3099873368451883,
+        -0.43082271750605394,
+        0.16857830720966172,
+        -0.10344221731060477,
+        0.09507518282125049,
+        -0.22913858479344773,
+        -0.4511062260042392
+      ],
+      "variances": [
+        0.8051243073475884,
+        1.1058350302794975,
+        0.5110294663621893,
+        1.3882853119237208,
+        0.9483822375636535,
+        1.8565541145428364,
+        0.4582946213177723,
+        0.8711784562841787,
+        0.6651020976432042,
+        1.3796824607364377
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0
+        ]
+      },
+      "truth_id": "01d2d7b5cac5c47a",
+      "optimal_arm": 0,
+      "runner_up": 5,
+      "third_best": 7,
+      "top_gap": 0.2153002668591235,
+      "third_gap": 0.28880339124753474,
+      "runner_up_to_optimal_variance_ratio": 2.3059223247886917,
+      "third_to_optimal_variance_ratio": 1.0820421745235835
+    },
+    {
+      "id": "nig_8f63741357edb3e9",
+      "index": 9,
+      "family": "NIG",
+      "M": 10,
+      "theta": [
+        -0.1905504143061726,
+        -0.4114381003529547,
+        -0.4005253386812977,
+        0.435828089407703,
+        -0.4369122003174313,
+        -0.11145821964654601,
+        -0.0688072890889374,
+        0.25951944471021615,
+        -0.2001949621667154,
+        0.13134929340000923
+      ],
+      "variances": [
+        0.6400676411935328,
+        0.19179636536756026,
+        0.5483115852648635,
+        0.7330355706181902,
+        1.0123616284212797,
+        0.8769855250666637,
+        0.3412287238749773,
+        1.110154722997737,
+        0.4612215246469,
+        1.426471230963607
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0
+        ]
+      },
+      "truth_id": "484b0c39a1598ae8",
+      "optimal_arm": 3,
+      "runner_up": 7,
+      "third_best": 9,
+      "top_gap": 0.17630864469748686,
+      "third_gap": 0.3044787960076938,
+      "runner_up_to_optimal_variance_ratio": 1.5144622819074267,
+      "third_to_optimal_variance_ratio": 1.9459781873349231
+    }
+  ],
+  "evaluation": {
+    "replications": 1024,
+    "block_size": 8,
+    "reporting_times": [
+      1000,
+      10000,
+      50000,
+      100000,
+      200000
+    ]
+  },
+  "generation": {
+    "generator": "PCG64",
+    "numpy": "2.5.2",
+    "seed": [
+      2026110601,
+      4101
+    ],
+    "means": "Ten independent Uniform(-0.5,0.5) means; rank arms by true means only.",
+    "variances": "Optimal variance first: Uniform(0.1,1.9). Seven lowest-mean variances: independent Uniform(0.1,1.9). Each of the second/third-best variances: conditionally independent Uniform(optimal variance,1.9).",
+    "dependence": "Physical labels retain mean draw order. Draw optimal variance, then seven lower-arm variances in descending mean-rank order, then second/third-best variances. Optimal variance retains its uniform marginal. Runners-up share the sampled lower bound.",
+    "selection": "Exactly the first ten environments. No rejection, gap or variance-ratio threshold, redraw, rescaling, or outcome-based filtering."
+  },
+  "policies": [
+    {
+      "name": "MPB",
+      "N": 2,
+      "c": 1.0,
+      "sigma_floor": 0.625
+    },
+    {
+      "name": "TS",
+      "N": 0,
+      "c": 0.0,
+      "sigma_floor": 0.625
+    }
+  ],
+  "prior": "Both policies, every arm: NIG(mu0=0,kappa0=1,alpha0=3,beta0=2). No true parameters supplied.",
+  "transferred_from": {
+    "parent": "/Users/ffg/Desktop/thesis_folder/results/nig_random_staged_tuning/20261105_M10_E40_screenT10000_confirmT200000_G4_c4_R256",
+    "selection_sha256": "a6c83655c3bfe19fbd8d082f0c76ee6222dcf898dacd685aba395522ac89febd",
+    "parent_protocol_sha256": "f0f30c906406739e69870c32cd742c079b28db7978c582945800a062191d068a",
+    "template_protocol_sha256": "c664b68e33416e8870460da8b3b016c1f1b9bc24e50f33044b422e9bdc6803c6",
+    "reference": "G20/c1 selected using only the completed parent long-confirmation calibration. Frozen before any new environment outcomes."
+  },
+  "formulation": {
+    "reference": "/Users/ffg/Downloads/formulation_proof.tex",
+    "gamma": "c*sqrt(log(k+1))*Z(k)/sigma_hat_i(x(k+n))",
+    "Z": "max(sigma_floor,sigma_hat_a(real state)); a is first permuted-label posterior-mean maximizer.",
+    "frozen": "Real k, numerical Z(k), and empirical rewards fixed throughout each solve.",
+    "planning": "Both stages fully relaxed; exact global N2 branch reduction in real arithmetic; float64 bisection, no interval certificate.",
+    "execution": "Uniform among exact largest first allocations.",
+    "backend": "Existing nig_exact_n2_native_v1 supports ten arms. Previous two-arm convex_vertex_ipopt backend cannot accept ten arms. Mathematical objective, updates and action rule unchanged; numerical selectors can differ at equal or nearly equal objectives.",
+    "initialization": "MPB: twenty round-robin observations per arm, all 200 included in T and regret. TS: no forced warm-up.",
+    "clock": "k=completed observations+1; N=2 throughout, including the end of the episode.",
+    "TS": "Hierarchical Gamma precision and Normal posterior-mean draws; named native mt19937_64 generator."
+  },
+  "randomness": {
+    "seed_base": 2026110602,
+    "phases": {
+      "smoke": 1101,
+      "benchmark": 2202,
+      "evaluation": 3303
+    },
+    "pairing": "Shared per-arm PCG64 Gaussian stacks indexed by each policy own pull count; randomized physical labels shared within each paired context. Independent policy streams.",
+    "separation": "Fresh environment namespace and fresh reward/policy namespace. Smoke, full-T benchmark, and evaluation seeds are independent. No parent outcomes pooled."
+  },
+  "storage": {
+    "format": "nig-random-block-v1",
+    "raw": "All actions, checkpoint counts/posteriors/plans/objectives/Z, per-run timings and exact whole-episode mechanism counters. Float64 values saved losslessly.",
+    "rewards": "Independently regenerated PCG64 recipe with seed, shape, NumPy version and full-bank SHA256. Every action retained, so all realized rewards are recoverable.",
+    "verification": "Independent posterior, action, objective, sufficient-statistic and reward-recipe replay for every episode; byte-identical saved-array roundtrip and SHA256 receipts. Resumable eight-pair blocks."
+  },
+  "diagnostics": {
+    "stride": 1000,
+    "late_window": 2000,
+    "recovery": "First saved correct posterior leader after an incorrect warm-up leader; checkpoint resolution, right censored at T.",
+    "floor": "Exact all-decision binding counters and mean Z; binding above 70% flagged descriptively, never excluded or retuned."
+  },
+  "inference": {
+    "bootstrap_seed": 2026110603,
+    "bootstrap_draws": 5000,
+    "primary": "Equal-weight mean MPB-minus-TS final cumulative pseudo-regret across the ten environments from this explicitly specified conditional variance population.",
+    "uncertainty": "Hierarchical bootstrap resampling environments and paired seeds, plus environment-level t interval and fixed-suite conditional paired interval. Ten independent environments limit population precision.",
+    "per_environment": "Paired Student-t intervals; Holm correction across ten final mean tests. Earlier horizons, feature associations, and mechanism examples descriptive.",
+    "metrics": "Means, marginal medians, paired differences, quantiles/ES90, ECDFs, trajectories, all-arm actions and beliefs, identification, bonus/Z, recovery, late failures, and computational cost.",
+    "scope": "Fresh-environment transfer within this restricted sampling regime. Optimal variance is sampled uniformly first, unlike rejecting iid triples until the optimum is quietest. No unrestricted-ensemble or isolated causal variance-effect claim."
+  },
+  "exceptions": "NIG only; tuned MPB versus TS only. No retuning, no original-policy extra arm, no Nash metrics, no outcome-based changes or exclusions; historical studies remain untouched.",
+  "execution": {
+    "max_workers": 4,
+    "reserved_cores": 1,
+    "single_threaded": true,
+    "automatic_capacity": true,
+    "policy": "At most four workers; reserve a core and subtract foreign processes using at least 50% CPU. Never stop unrelated jobs."
+  },
+  "source_sha256": "ca6d7596c98988b63c58544e472bbaa5ed1ed755c89dd65829670a2752754e4a",
+  "library_sha256": "4e4e1806d6165761ed3e356f6884b48044767796cf04dfee78fcf64047fec42b",
+  "reference_sha256": "fc920b405270a3724bc51e814c9a1bd8137fd90b0434d16b501b7fc8758f6e00",
+  "replication_extension": {
+    "date": "2026-11-20",
+    "original": "results/nig_quieter_optimum/20261106_M10_E10_R256_T200000_G20_c1p0_quieter_optimum",
+    "original_protocol_sha256": "51ce0c480086dbaa70234c403dea208f4f832caa4afcaab2dd2899c3eaf7e739",
+    "historical_replications": [
+      0,
+      255
+    ],
+    "additional_replications": [
+      256,
+      1023
+    ],
+    "target": 1024,
+    "changes": "Replication count only; no policy, prior, environment, T, N, warm-up, solver or seed-law change.",
+    "benchmark": "Separate smoke/benchmark namespaces; historical evaluation replay required before dispatch."
+  }
+}

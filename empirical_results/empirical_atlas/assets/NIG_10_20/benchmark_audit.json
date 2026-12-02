@@ -1,0 +1,47 @@
+{
+  "status": "verified",
+  "all_policies_exercised_before_evaluation": true,
+  "historical_replay_exact": true,
+  "original_estimate_scope": "The separate benchmark-phase timings included selected MPB and TS, but omitted the frozen transfer reference in the unrestricted groups. Full-horizon historical evaluation replays included all three policies before dispatch.",
+  "original_benchmark_preserved": true,
+  "all_policy_prelaunch_replay_timings": [
+    {
+      "study": "unrestricted",
+      "M": 20,
+      "seconds_per_pair": 0.9601317909546196,
+      "policy_count": 3,
+      "prelaunch_replay_receipt": "unrestricted/holdout/historical_replay/evaluation/raw/nig_a1b6e11eedf9b245/0000.json.gz",
+      "bytes_per_pair": 117296.0
+    },
+    {
+      "study": "unrestricted",
+      "M": 10,
+      "seconds_per_pair": 0.5606867908500135,
+      "policy_count": 3,
+      "prelaunch_replay_receipt": "unrestricted/holdout/historical_replay/evaluation/raw/nig_a2fe97bc3867f11b/0000.json.gz",
+      "bytes_per_pair": 82233.0
+    },
+    {
+      "study": "restricted10",
+      "M": 10,
+      "seconds_per_pair": 0.45855837501585484,
+      "policy_count": 2,
+      "prelaunch_replay_receipt": "restricted10/historical_replay/evaluation/raw/nig_42ef8c8e952e2068/0000.json.gz",
+      "bytes_per_pair": 41813.0
+    },
+    {
+      "study": "restricted20",
+      "M": 20,
+      "seconds_per_pair": 0.8317918330430984,
+      "policy_count": 2,
+      "prelaunch_replay_receipt": "restricted20/historical_replay/evaluation/raw/nig_600099aaa0caf768/0000.json.gz",
+      "bytes_per_pair": 71582.0
+    }
+  ],
+  "estimated_worker_seconds_from_full_policy_replays": 50717.94025325775,
+  "estimated_four_worker_hours_from_full_policy_replays": 3.5220791842540105,
+  "estimated_additional_bytes_from_full_policy_replays": 5648091648.0,
+  "original_storage_estimate_scope": "The original estimate likewise used two-policy benchmark blocks in the unrestricted groups. The full-policy replay sizes are a conservative single-context estimate with greater per-pair container overhead.",
+  "limitation": "One historical context per study and arm count; sequential preflight timing still does not predict parallel CPU contention exactly.",
+  "all_policy_replay_receipts_predate_first_new_evaluation_receipt": true
+}

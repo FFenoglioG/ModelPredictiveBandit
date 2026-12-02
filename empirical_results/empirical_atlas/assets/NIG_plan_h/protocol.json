@@ -1,0 +1,4675 @@
+{
+  "schema": "nig-depth-long-v1",
+  "date": "2026-11-19",
+  "T": 200000,
+  "replications": 1024,
+  "question": "Do the existing planning-depth effects persist, accumulate or disappear between 20000 and 200000 decisions?",
+  "hypotheses": [
+    "Noisy-optimal and noisy-inferior regimes may have different depth effects and recovery.",
+    "An early depth effect may be a fixed offset or continue changing after 20k.",
+    "Deeper planning may have a tail-risk or computational cost without an overall benefit."
+  ],
+  "classification": "Paired continuation of existing evaluation trajectories; fixed historical environments and N2-transferred tuning. No new calibration, sample-size adaptation or policy selection.",
+  "environments": [
+    {
+      "id": "nig_ae206dd84fea4e32",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.01,
+        -0.01
+      ],
+      "variances": [
+        1.0,
+        0.1111111111111111
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.02,
+      "rho": 0.1111111111111111,
+      "truth_id": "882855949f5a82f2",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.02,
+          "rho": 0.1111111111111111
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_1b4036ad043cee2b",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.015,
+        -0.015
+      ],
+      "variances": [
+        1.0,
+        0.1111111111111111
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.03,
+      "rho": 0.1111111111111111,
+      "truth_id": "0549fb4f89b916e4",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.03,
+          "rho": 0.1111111111111111
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_d7511f58d3a0b4d2",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.025,
+        -0.025
+      ],
+      "variances": [
+        1.0,
+        0.1111111111111111
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.05,
+      "rho": 0.1111111111111111,
+      "truth_id": "a30e7e89560cc6f9",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.05,
+          "rho": 0.1111111111111111
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_5316135d27d2ba95",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.0375,
+        -0.0375
+      ],
+      "variances": [
+        1.0,
+        0.1111111111111111
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.075,
+      "rho": 0.1111111111111111,
+      "truth_id": "b5df62de9d76a762",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.075,
+          "rho": 0.1111111111111111
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_27efc914cf8c24f2",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        0.1111111111111111
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.1,
+      "rho": 0.1111111111111111,
+      "truth_id": "9c197171cce2356d",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.1,
+          "rho": 0.1111111111111111
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_022eec4086998903",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.075,
+        -0.075
+      ],
+      "variances": [
+        1.0,
+        0.1111111111111111
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.15,
+      "rho": 0.1111111111111111,
+      "truth_id": "951ccc5e02947f58",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.15,
+          "rho": 0.1111111111111111
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_c8a0ba9fce70d56f",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.1,
+        -0.1
+      ],
+      "variances": [
+        1.0,
+        0.1111111111111111
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.2,
+      "rho": 0.1111111111111111,
+      "truth_id": "286b66022469f80f",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.2,
+          "rho": 0.1111111111111111
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_2e31f34038d577c9",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.175,
+        -0.175
+      ],
+      "variances": [
+        1.0,
+        0.1111111111111111
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.35,
+      "rho": 0.1111111111111111,
+      "truth_id": "ec193651a066206a",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.35,
+          "rho": 0.1111111111111111
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_c89cdbaf64b212e6",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.25,
+        -0.25
+      ],
+      "variances": [
+        1.0,
+        0.1111111111111111
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.5,
+      "rho": 0.1111111111111111,
+      "truth_id": "2a7b0977a2e27f4c",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.5,
+          "rho": 0.1111111111111111
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_612d652a88228d20",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.01,
+        -0.01
+      ],
+      "variances": [
+        1.0,
+        0.19245008972987526
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.02,
+      "rho": 0.19245008972987526,
+      "truth_id": "6e2bf49a75692157",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.02,
+          "rho": 0.19245008972987526
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_aed67ff1372f3917",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.015,
+        -0.015
+      ],
+      "variances": [
+        1.0,
+        0.19245008972987526
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.03,
+      "rho": 0.19245008972987526,
+      "truth_id": "b91adf06145ee857",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.03,
+          "rho": 0.19245008972987526
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_20832ad94fcef768",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.025,
+        -0.025
+      ],
+      "variances": [
+        1.0,
+        0.19245008972987526
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.05,
+      "rho": 0.19245008972987526,
+      "truth_id": "fb18e9ad9aafc88a",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.05,
+          "rho": 0.19245008972987526
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_7065bf7b96fbe6c0",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.0375,
+        -0.0375
+      ],
+      "variances": [
+        1.0,
+        0.19245008972987526
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.075,
+      "rho": 0.19245008972987526,
+      "truth_id": "a9cd6d310a4e4a5d",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.075,
+          "rho": 0.19245008972987526
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_6cc954a657d4e820",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        0.19245008972987526
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.1,
+      "rho": 0.19245008972987526,
+      "truth_id": "2ed50ba0a80e8f88",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.1,
+          "rho": 0.19245008972987526
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_d02d8c0bed663db5",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.075,
+        -0.075
+      ],
+      "variances": [
+        1.0,
+        0.19245008972987526
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.15,
+      "rho": 0.19245008972987526,
+      "truth_id": "089040b3a0105d76",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.15,
+          "rho": 0.19245008972987526
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_ba5b0439861cd94b",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.1,
+        -0.1
+      ],
+      "variances": [
+        1.0,
+        0.19245008972987526
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.2,
+      "rho": 0.19245008972987526,
+      "truth_id": "f9501274ae67ab3f",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.2,
+          "rho": 0.19245008972987526
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_2568c74b53ebd866",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.175,
+        -0.175
+      ],
+      "variances": [
+        1.0,
+        0.19245008972987526
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.35,
+      "rho": 0.19245008972987526,
+      "truth_id": "4efde219f0f6c179",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.35,
+          "rho": 0.19245008972987526
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_c4dabe7ded002f85",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.25,
+        -0.25
+      ],
+      "variances": [
+        1.0,
+        0.19245008972987526
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.5,
+      "rho": 0.19245008972987526,
+      "truth_id": "1f97cafcf7bb8ead",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.5,
+          "rho": 0.19245008972987526
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_102d9f4192e88d40",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.01,
+        -0.01
+      ],
+      "variances": [
+        1.0,
+        0.3333333333333333
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.02,
+      "rho": 0.3333333333333333,
+      "truth_id": "efb603e068860159",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.02,
+          "rho": 0.3333333333333333
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_07ead1840cf2f1bc",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.015,
+        -0.015
+      ],
+      "variances": [
+        1.0,
+        0.3333333333333333
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.03,
+      "rho": 0.3333333333333333,
+      "truth_id": "ff9227295c4b381c",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.03,
+          "rho": 0.3333333333333333
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_29331271c0f59299",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.025,
+        -0.025
+      ],
+      "variances": [
+        1.0,
+        0.3333333333333333
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.05,
+      "rho": 0.3333333333333333,
+      "truth_id": "46e244536e8827f4",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.05,
+          "rho": 0.3333333333333333
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_3766c32853c83f43",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.0375,
+        -0.0375
+      ],
+      "variances": [
+        1.0,
+        0.3333333333333333
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.075,
+      "rho": 0.3333333333333333,
+      "truth_id": "28b4a9d436ee7ecb",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.075,
+          "rho": 0.3333333333333333
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_6e420685a04bd04f",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        0.3333333333333333
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.1,
+      "rho": 0.3333333333333333,
+      "truth_id": "391133f3fbbd9278",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.1,
+          "rho": 0.3333333333333333
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_d79df1def69fb979",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.075,
+        -0.075
+      ],
+      "variances": [
+        1.0,
+        0.3333333333333333
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.15,
+      "rho": 0.3333333333333333,
+      "truth_id": "3fdcab25248a92e5",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.15,
+          "rho": 0.3333333333333333
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_2f4f094031de277a",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.1,
+        -0.1
+      ],
+      "variances": [
+        1.0,
+        0.3333333333333333
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.2,
+      "rho": 0.3333333333333333,
+      "truth_id": "fc8013ce2f21ec76",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.2,
+          "rho": 0.3333333333333333
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_229146a84cdd6623",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.175,
+        -0.175
+      ],
+      "variances": [
+        1.0,
+        0.3333333333333333
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.35,
+      "rho": 0.3333333333333333,
+      "truth_id": "3298f22dd8ccaa5e",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.35,
+          "rho": 0.3333333333333333
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_565eb2b95fde4b1e",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.25,
+        -0.25
+      ],
+      "variances": [
+        1.0,
+        0.3333333333333333
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.5,
+      "rho": 0.3333333333333333,
+      "truth_id": "5e4468f08ce9ab21",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.5,
+          "rho": 0.3333333333333333
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_e76fad9d85872049",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.01,
+        -0.01
+      ],
+      "variances": [
+        1.0,
+        0.5773502691896257
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.02,
+      "rho": 0.5773502691896257,
+      "truth_id": "d116f000bf54b8e8",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.02,
+          "rho": 0.5773502691896257
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_ded763c82e5e1ed4",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.015,
+        -0.015
+      ],
+      "variances": [
+        1.0,
+        0.5773502691896257
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.03,
+      "rho": 0.5773502691896257,
+      "truth_id": "fc734881e595d69b",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.03,
+          "rho": 0.5773502691896257
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_ba5980eaa6eca092",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.025,
+        -0.025
+      ],
+      "variances": [
+        1.0,
+        0.5773502691896257
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.05,
+      "rho": 0.5773502691896257,
+      "truth_id": "35449f103c785ccb",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.05,
+          "rho": 0.5773502691896257
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_e97bdd40da2cfc59",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.0375,
+        -0.0375
+      ],
+      "variances": [
+        1.0,
+        0.5773502691896257
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.075,
+      "rho": 0.5773502691896257,
+      "truth_id": "a9145c5efb1988a9",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.075,
+          "rho": 0.5773502691896257
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_eac841f9f9657714",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        0.5773502691896257
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.1,
+      "rho": 0.5773502691896257,
+      "truth_id": "017a48a5f4d26be6",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.1,
+          "rho": 0.5773502691896257
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_1c2c891d770bc2b7",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.075,
+        -0.075
+      ],
+      "variances": [
+        1.0,
+        0.5773502691896257
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.15,
+      "rho": 0.5773502691896257,
+      "truth_id": "81ffac78af0e2665",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.15,
+          "rho": 0.5773502691896257
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_ff76cd7a48d99700",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.1,
+        -0.1
+      ],
+      "variances": [
+        1.0,
+        0.5773502691896257
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.2,
+      "rho": 0.5773502691896257,
+      "truth_id": "72ad95f6cfc08937",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.2,
+          "rho": 0.5773502691896257
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_5e1a47804695c871",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.175,
+        -0.175
+      ],
+      "variances": [
+        1.0,
+        0.5773502691896257
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.35,
+      "rho": 0.5773502691896257,
+      "truth_id": "fecfb4d9bb90fda9",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.35,
+          "rho": 0.5773502691896257
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_fc439660bc0efa73",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.25,
+        -0.25
+      ],
+      "variances": [
+        1.0,
+        0.5773502691896257
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.5,
+      "rho": 0.5773502691896257,
+      "truth_id": "faa4f75a2dc2b42f",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.5,
+          "rho": 0.5773502691896257
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_8278251d0f3f7383",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.01,
+        -0.01
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.02,
+      "rho": 1.0,
+      "truth_id": "59d0331ef6e9450d",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.02,
+          "rho": 1.0
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_323eb2e75fdd37fd",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.015,
+        -0.015
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.03,
+      "rho": 1.0,
+      "truth_id": "3913dc9649b705d8",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.03,
+          "rho": 1.0
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_c84ece4cb1dc04ae",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.025,
+        -0.025
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.05,
+      "rho": 1.0,
+      "truth_id": "f68c80164ca6a8e8",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.05,
+          "rho": 1.0
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_e6d7e6ef3832e853",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.0375,
+        -0.0375
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.075,
+      "rho": 1.0,
+      "truth_id": "5bd04796d1fe3cc7",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.075,
+          "rho": 1.0
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_308e7ab215efd414",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.1,
+      "rho": 1.0,
+      "truth_id": "d8a206dc10385f12",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.1,
+          "rho": 1.0
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_c54e12025bf18bd6",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.075,
+        -0.075
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.15,
+      "rho": 1.0,
+      "truth_id": "d1669fb96e72a3e5",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.15,
+          "rho": 1.0
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_37f01af7c5c6dacc",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.1,
+        -0.1
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.2,
+      "rho": 1.0,
+      "truth_id": "99babfba2e33d857",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.2,
+          "rho": 1.0
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_0ccfb5f16233ff7c",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.175,
+        -0.175
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.35,
+      "rho": 1.0,
+      "truth_id": "8ca25f59a7334eaf",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.35,
+          "rho": 1.0
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_64bc02218a986452",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.25,
+        -0.25
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.5,
+      "rho": 1.0,
+      "truth_id": "e0212f532213b352",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.5,
+          "rho": 1.0
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_ecca451479c4a410",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.01,
+        -0.01
+      ],
+      "variances": [
+        1.0,
+        1.7320508075688772
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.02,
+      "rho": 1.7320508075688772,
+      "truth_id": "2113cc7c11c88cb0",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.02,
+          "rho": 1.7320508075688772
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_9b5a5334e9e3cd55",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.015,
+        -0.015
+      ],
+      "variances": [
+        1.0,
+        1.7320508075688772
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.03,
+      "rho": 1.7320508075688772,
+      "truth_id": "1ea9b763acb3784d",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.03,
+          "rho": 1.7320508075688772
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_49a5d6ab14f2b573",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.025,
+        -0.025
+      ],
+      "variances": [
+        1.0,
+        1.7320508075688772
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.05,
+      "rho": 1.7320508075688772,
+      "truth_id": "6fd991a82f0fc83e",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.05,
+          "rho": 1.7320508075688772
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_f72c4dab6c057bdb",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.0375,
+        -0.0375
+      ],
+      "variances": [
+        1.0,
+        1.7320508075688772
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.075,
+      "rho": 1.7320508075688772,
+      "truth_id": "13441ce00b1a90c9",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.075,
+          "rho": 1.7320508075688772
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_d3288e8de4db7e17",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        1.7320508075688772
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.1,
+      "rho": 1.7320508075688772,
+      "truth_id": "ce07f112dd44ee63",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.1,
+          "rho": 1.7320508075688772
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_5937a513b50ee647",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.075,
+        -0.075
+      ],
+      "variances": [
+        1.0,
+        1.7320508075688772
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.15,
+      "rho": 1.7320508075688772,
+      "truth_id": "726e588b94b5dfe1",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.15,
+          "rho": 1.7320508075688772
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_5d26c6f630b6c2f4",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.1,
+        -0.1
+      ],
+      "variances": [
+        1.0,
+        1.7320508075688772
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.2,
+      "rho": 1.7320508075688772,
+      "truth_id": "739453c5f8520eba",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.2,
+          "rho": 1.7320508075688772
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_83cf7fa73bddddeb",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.175,
+        -0.175
+      ],
+      "variances": [
+        1.0,
+        1.7320508075688772
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.35,
+      "rho": 1.7320508075688772,
+      "truth_id": "2b45c84ea349596e",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.35,
+          "rho": 1.7320508075688772
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_350751baecf9505f",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.25,
+        -0.25
+      ],
+      "variances": [
+        1.0,
+        1.7320508075688772
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.5,
+      "rho": 1.7320508075688772,
+      "truth_id": "40e29080181e05f3",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.5,
+          "rho": 1.7320508075688772
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_dec155a8b49633d9",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.01,
+        -0.01
+      ],
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.02,
+      "rho": 3.0,
+      "truth_id": "f63033f500063cb9",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.02,
+          "rho": 3.0
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_7e4488347d83f01d",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.015,
+        -0.015
+      ],
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.03,
+      "rho": 3.0,
+      "truth_id": "36687581ffc52884",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.03,
+          "rho": 3.0
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_e1e802ea099496a3",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.025,
+        -0.025
+      ],
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.05,
+      "rho": 3.0,
+      "truth_id": "53b0654482b2475a",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.05,
+          "rho": 3.0
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_ded74895318c66e3",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.0375,
+        -0.0375
+      ],
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.075,
+      "rho": 3.0,
+      "truth_id": "5f414459df3f94dd",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.075,
+          "rho": 3.0
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_614a08cc859cde21",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.1,
+      "rho": 3.0,
+      "truth_id": "d06173c566f68478",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.1,
+          "rho": 3.0
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_3c409dc1c05a8dd6",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.075,
+        -0.075
+      ],
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.15,
+      "rho": 3.0,
+      "truth_id": "0358cb6af761da7f",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.15,
+          "rho": 3.0
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_2e081e540a7f0af4",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.1,
+        -0.1
+      ],
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.2,
+      "rho": 3.0,
+      "truth_id": "7a6de0a50c1d123a",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.2,
+          "rho": 3.0
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_884ece7b020626f1",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.175,
+        -0.175
+      ],
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.35,
+      "rho": 3.0,
+      "truth_id": "60858b015c185860",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.35,
+          "rho": 3.0
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_ba4d6cf96c13701b",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.25,
+        -0.25
+      ],
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.5,
+      "rho": 3.0,
+      "truth_id": "0a539351f933e1b6",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.5,
+          "rho": 3.0
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_e21a4c224ded40cf",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.01,
+        -0.01
+      ],
+      "variances": [
+        1.0,
+        5.196152422706632
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.02,
+      "rho": 5.196152422706632,
+      "truth_id": "d249bec5f0bfba88",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.02,
+          "rho": 5.196152422706632
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_714a11aa766390a6",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.015,
+        -0.015
+      ],
+      "variances": [
+        1.0,
+        5.196152422706632
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.03,
+      "rho": 5.196152422706632,
+      "truth_id": "efa303ce28fd8769",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.03,
+          "rho": 5.196152422706632
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_5ef3d0c48a43eb36",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.025,
+        -0.025
+      ],
+      "variances": [
+        1.0,
+        5.196152422706632
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.05,
+      "rho": 5.196152422706632,
+      "truth_id": "5c4eb4b7ba8c98cb",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.05,
+          "rho": 5.196152422706632
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_e9aabe2e47efd9b1",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.0375,
+        -0.0375
+      ],
+      "variances": [
+        1.0,
+        5.196152422706632
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.075,
+      "rho": 5.196152422706632,
+      "truth_id": "91445ac48e3dbc01",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.075,
+          "rho": 5.196152422706632
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_1910a58ad3a9c591",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        5.196152422706632
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.1,
+      "rho": 5.196152422706632,
+      "truth_id": "b67eaab279e6bba8",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.1,
+          "rho": 5.196152422706632
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_ee2f7b7fa5a28dc4",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.075,
+        -0.075
+      ],
+      "variances": [
+        1.0,
+        5.196152422706632
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.15,
+      "rho": 5.196152422706632,
+      "truth_id": "d066068545e2957a",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.15,
+          "rho": 5.196152422706632
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_5e084ba93fd3b1f3",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.1,
+        -0.1
+      ],
+      "variances": [
+        1.0,
+        5.196152422706632
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.2,
+      "rho": 5.196152422706632,
+      "truth_id": "d35d25256e7c473a",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.2,
+          "rho": 5.196152422706632
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_7a8aa3890a2557cb",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.175,
+        -0.175
+      ],
+      "variances": [
+        1.0,
+        5.196152422706632
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.35,
+      "rho": 5.196152422706632,
+      "truth_id": "d484471f1d0d6a43",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.35,
+          "rho": 5.196152422706632
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_7b007816d6eaf09c",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.25,
+        -0.25
+      ],
+      "variances": [
+        1.0,
+        5.196152422706632
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.5,
+      "rho": 5.196152422706632,
+      "truth_id": "88782fca49b9173b",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.5,
+          "rho": 5.196152422706632
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_401ce14a6beb58ed",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.01,
+        -0.01
+      ],
+      "variances": [
+        1.0,
+        9.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.02,
+      "rho": 9.0,
+      "truth_id": "30acff0dc0acef51",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.02,
+          "rho": 9.0
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_77dded272689bd9d",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.015,
+        -0.015
+      ],
+      "variances": [
+        1.0,
+        9.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.03,
+      "rho": 9.0,
+      "truth_id": "d06c164604896a81",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.03,
+          "rho": 9.0
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_636a666cdd6c0799",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.025,
+        -0.025
+      ],
+      "variances": [
+        1.0,
+        9.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.05,
+      "rho": 9.0,
+      "truth_id": "2bef1f554d5d7d61",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.05,
+          "rho": 9.0
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_651ba9df4e865323",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.0375,
+        -0.0375
+      ],
+      "variances": [
+        1.0,
+        9.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.075,
+      "rho": 9.0,
+      "truth_id": "3fa1236b5522675f",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.075,
+          "rho": 9.0
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_dd1d559e6a23109b",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        9.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.1,
+      "rho": 9.0,
+      "truth_id": "401e720c639c2ddc",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.1,
+          "rho": 9.0
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_a443758749ee5b2b",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.075,
+        -0.075
+      ],
+      "variances": [
+        1.0,
+        9.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.15,
+      "rho": 9.0,
+      "truth_id": "2b4df49932ad04a3",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.15,
+          "rho": 9.0
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_72831d3e77576424",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.1,
+        -0.1
+      ],
+      "variances": [
+        1.0,
+        9.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.2,
+      "rho": 9.0,
+      "truth_id": "7b8227e2ef887e56",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.2,
+          "rho": 9.0
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_47cb29fb1b681789",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.175,
+        -0.175
+      ],
+      "variances": [
+        1.0,
+        9.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.35,
+      "rho": 9.0,
+      "truth_id": "8d9043be21012179",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.35,
+          "rho": 9.0
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "id": "nig_d8d087f464084659",
+      "M": 2,
+      "family": "NIG",
+      "theta": [
+        0.25,
+        -0.25
+      ],
+      "variances": [
+        1.0,
+        9.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.5,
+      "rho": 9.0,
+      "truth_id": "57d83093c6c78736",
+      "memberships": [
+        {
+          "normalization": "optimal",
+          "gap": 0.5,
+          "rho": 9.0
+        }
+      ],
+      "source_group": "original81"
+    },
+    {
+      "family": "NIG",
+      "M": 2,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "theta": [
+        0.010519895055086442,
+        -0.010519895055086442
+      ],
+      "gap": 0.021039790110172884,
+      "gap_stratum": 0.02,
+      "truth_id": "33c0e6b47d7adc15",
+      "id": "nig_33c0e6b47d7adc15",
+      "source_group": "added27"
+    },
+    {
+      "family": "NIG",
+      "M": 2,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "theta": [
+        0.01106681919700322,
+        -0.01106681919700322
+      ],
+      "gap": 0.02213363839400644,
+      "gap_stratum": 0.02,
+      "truth_id": "b73a87853ffb4309",
+      "id": "nig_b73a87853ffb4309",
+      "source_group": "added27"
+    },
+    {
+      "family": "NIG",
+      "M": 2,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "theta": [
+        0.011642177654608987,
+        -0.011642177654608987
+      ],
+      "gap": 0.023284355309217974,
+      "gap_stratum": 0.02,
+      "truth_id": "e1895b081890aba2",
+      "id": "nig_e1895b081890aba2",
+      "source_group": "added27"
+    },
+    {
+      "family": "NIG",
+      "M": 2,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "theta": [
+        0.0137337181583299,
+        -0.0137337181583299
+      ],
+      "gap": 0.0274674363166598,
+      "gap_stratum": 0.03,
+      "truth_id": "a888ba00a7bd9e97",
+      "id": "nig_a888ba00a7bd9e97",
+      "source_group": "added27"
+    },
+    {
+      "family": "NIG",
+      "M": 2,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "theta": [
+        0.015400351441205114,
+        -0.015400351441205114
+      ],
+      "gap": 0.030800702882410227,
+      "gap_stratum": 0.03,
+      "truth_id": "76ec2e50da8c3b2d",
+      "id": "nig_76ec2e50da8c3b2d",
+      "source_group": "added27"
+    },
+    {
+      "family": "NIG",
+      "M": 2,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "theta": [
+        0.017269236326127563,
+        -0.017269236326127563
+      ],
+      "gap": 0.034538472652255126,
+      "gap_stratum": 0.03,
+      "truth_id": "f1fb63bd12b371dd",
+      "id": "nig_f1fb63bd12b371dd",
+      "source_group": "added27"
+    },
+    {
+      "family": "NIG",
+      "M": 2,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "theta": [
+        0.02171491506156772,
+        -0.02171491506156772
+      ],
+      "gap": 0.04342983012313544,
+      "gap_stratum": 0.05,
+      "truth_id": "4c41906cd73a2c0f",
+      "id": "nig_4c41906cd73a2c0f",
+      "source_group": "added27"
+    },
+    {
+      "family": "NIG",
+      "M": 2,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "theta": [
+        0.02435009366063242,
+        -0.02435009366063242
+      ],
+      "gap": 0.04870018732126484,
+      "gap_stratum": 0.05,
+      "truth_id": "edeeabf11f28f35c",
+      "id": "nig_edeeabf11f28f35c",
+      "source_group": "added27"
+    },
+    {
+      "family": "NIG",
+      "M": 2,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "theta": [
+        0.027305060121140735,
+        -0.027305060121140735
+      ],
+      "gap": 0.05461012024228147,
+      "gap_stratum": 0.05,
+      "truth_id": "12c5d4ada7db6de7",
+      "id": "nig_12c5d4ada7db6de7",
+      "source_group": "added27"
+    },
+    {
+      "family": "NIG",
+      "M": 2,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "theta": [
+        0.03338984381986612,
+        -0.03338984381986612
+      ],
+      "gap": 0.06677968763973224,
+      "gap_stratum": 0.075,
+      "truth_id": "f65d8fe103ed6372",
+      "id": "nig_f65d8fe103ed6372",
+      "source_group": "added27"
+    },
+    {
+      "family": "NIG",
+      "M": 2,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "theta": [
+        0.036411882878049265,
+        -0.036411882878049265
+      ],
+      "gap": 0.07282376575609853,
+      "gap_stratum": 0.075,
+      "truth_id": "59090a0c3ad6e78b",
+      "id": "nig_59090a0c3ad6e78b",
+      "source_group": "added27"
+    },
+    {
+      "family": "NIG",
+      "M": 2,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "theta": [
+        0.03970743983941442,
+        -0.03970743983941442
+      ],
+      "gap": 0.07941487967882883,
+      "gap_stratum": 0.075,
+      "truth_id": "a73b8f7c9f866dc7",
+      "id": "nig_a73b8f7c9f866dc7",
+      "source_group": "added27"
+    },
+    {
+      "family": "NIG",
+      "M": 2,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "theta": [
+        0.04722036997557415,
+        -0.04722036997557415
+      ],
+      "gap": 0.0944407399511483,
+      "gap_stratum": 0.1,
+      "truth_id": "86fd11f136d0f15c",
+      "id": "nig_86fd11f136d0f15c",
+      "source_group": "added27"
+    },
+    {
+      "family": "NIG",
+      "M": 2,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "theta": [
+        0.05149417859767796,
+        -0.05149417859767796
+      ],
+      "gap": 0.10298835719535591,
+      "gap_stratum": 0.1,
+      "truth_id": "1c0c8d25634366f7",
+      "id": "nig_1c0c8d25634366f7",
+      "source_group": "added27"
+    },
+    {
+      "family": "NIG",
+      "M": 2,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "theta": [
+        0.05615479994801362,
+        -0.05615479994801362
+      ],
+      "gap": 0.11230959989602723,
+      "gap_stratum": 0.1,
+      "truth_id": "ae8f429b84650d89",
+      "id": "nig_ae8f429b84650d89",
+      "source_group": "added27"
+    },
+    {
+      "family": "NIG",
+      "M": 2,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "theta": [
+        0.06677968763973223,
+        -0.06677968763973223
+      ],
+      "gap": 0.13355937527946446,
+      "gap_stratum": 0.15,
+      "truth_id": "6cfa7ca5d70326d7",
+      "id": "nig_6cfa7ca5d70326d7",
+      "source_group": "added27"
+    },
+    {
+      "family": "NIG",
+      "M": 2,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "theta": [
+        0.07282376575609853,
+        -0.07282376575609853
+      ],
+      "gap": 0.14564753151219706,
+      "gap_stratum": 0.15,
+      "truth_id": "3e16936ac12b7f7d",
+      "id": "nig_3e16936ac12b7f7d",
+      "source_group": "added27"
+    },
+    {
+      "family": "NIG",
+      "M": 2,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "theta": [
+        0.07941487967882883,
+        -0.07941487967882883
+      ],
+      "gap": 0.15882975935765767,
+      "gap_stratum": 0.15,
+      "truth_id": "447b4d4dc15b4f2c",
+      "id": "nig_447b4d4dc15b4f2c",
+      "source_group": "added27"
+    },
+    {
+      "family": "NIG",
+      "M": 2,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "theta": [
+        0.09627814849522373,
+        -0.09627814849522373
+      ],
+      "gap": 0.19255629699044746,
+      "gap_stratum": 0.2,
+      "truth_id": "4fc063402f2b5e09",
+      "id": "nig_4fc063402f2b5e09",
+      "source_group": "added27"
+    },
+    {
+      "family": "NIG",
+      "M": 2,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "theta": [
+        0.1070347571464036,
+        -0.1070347571464036
+      ],
+      "gap": 0.2140695142928072,
+      "gap_stratum": 0.2,
+      "truth_id": "95bc3536ba04f5a5",
+      "id": "nig_95bc3536ba04f5a5",
+      "source_group": "added27"
+    },
+    {
+      "family": "NIG",
+      "M": 2,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "theta": [
+        0.11899314035892516,
+        -0.11899314035892516
+      ],
+      "gap": 0.23798628071785033,
+      "gap_stratum": 0.2,
+      "truth_id": "9c4bd8cdcecdf13b",
+      "id": "nig_9c4bd8cdcecdf13b",
+      "source_group": "added27"
+    },
+    {
+      "family": "NIG",
+      "M": 2,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "theta": [
+        0.148341110348586,
+        -0.148341110348586
+      ],
+      "gap": 0.296682220697172,
+      "gap_stratum": 0.35,
+      "truth_id": "73d0b004ca3850d9",
+      "id": "nig_73d0b004ca3850d9",
+      "source_group": "added27"
+    },
+    {
+      "family": "NIG",
+      "M": 2,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "theta": [
+        0.16634280725800352,
+        -0.16634280725800352
+      ],
+      "gap": 0.33268561451600703,
+      "gap_stratum": 0.35,
+      "truth_id": "4155298c8a8ea7ee",
+      "id": "nig_4155298c8a8ea7ee",
+      "source_group": "added27"
+    },
+    {
+      "family": "NIG",
+      "M": 2,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "theta": [
+        0.18652907114859726,
+        -0.18652907114859726
+      ],
+      "gap": 0.37305814229719453,
+      "gap_stratum": 0.35,
+      "truth_id": "cbe25253278fd68c",
+      "id": "nig_cbe25253278fd68c",
+      "source_group": "added27"
+    },
+    {
+      "family": "NIG",
+      "M": 2,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "theta": [
+        0.21870150601767202,
+        -0.21870150601767202
+      ],
+      "gap": 0.43740301203534404,
+      "gap_stratum": 0.5,
+      "truth_id": "01affb769f988a56",
+      "id": "nig_01affb769f988a56",
+      "source_group": "added27"
+    },
+    {
+      "family": "NIG",
+      "M": 2,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "theta": [
+        0.22867280480717359,
+        -0.22867280480717359
+      ],
+      "gap": 0.45734560961434717,
+      "gap_stratum": 0.5,
+      "truth_id": "121fe5d8a1ce1ca2",
+      "id": "nig_121fe5d8a1ce1ca2",
+      "source_group": "added27"
+    },
+    {
+      "family": "NIG",
+      "M": 2,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "theta": [
+        0.23909872689287454,
+        -0.23909872689287454
+      ],
+      "gap": 0.47819745378574907,
+      "gap_stratum": 0.5,
+      "truth_id": "8ec39aa7744f5212",
+      "id": "nig_8ec39aa7744f5212",
+      "source_group": "added27"
+    }
+  ],
+  "evaluation_ids": [
+    "nig_ae206dd84fea4e32",
+    "nig_1b4036ad043cee2b",
+    "nig_d7511f58d3a0b4d2",
+    "nig_5316135d27d2ba95",
+    "nig_27efc914cf8c24f2",
+    "nig_022eec4086998903",
+    "nig_c8a0ba9fce70d56f",
+    "nig_2e31f34038d577c9",
+    "nig_c89cdbaf64b212e6",
+    "nig_612d652a88228d20",
+    "nig_aed67ff1372f3917",
+    "nig_20832ad94fcef768",
+    "nig_7065bf7b96fbe6c0",
+    "nig_6cc954a657d4e820",
+    "nig_d02d8c0bed663db5",
+    "nig_ba5b0439861cd94b",
+    "nig_2568c74b53ebd866",
+    "nig_c4dabe7ded002f85",
+    "nig_102d9f4192e88d40",
+    "nig_07ead1840cf2f1bc",
+    "nig_29331271c0f59299",
+    "nig_3766c32853c83f43",
+    "nig_6e420685a04bd04f",
+    "nig_d79df1def69fb979",
+    "nig_2f4f094031de277a",
+    "nig_229146a84cdd6623",
+    "nig_565eb2b95fde4b1e",
+    "nig_e76fad9d85872049",
+    "nig_ded763c82e5e1ed4",
+    "nig_ba5980eaa6eca092",
+    "nig_e97bdd40da2cfc59",
+    "nig_eac841f9f9657714",
+    "nig_1c2c891d770bc2b7",
+    "nig_ff76cd7a48d99700",
+    "nig_5e1a47804695c871",
+    "nig_fc439660bc0efa73",
+    "nig_8278251d0f3f7383",
+    "nig_323eb2e75fdd37fd",
+    "nig_c84ece4cb1dc04ae",
+    "nig_e6d7e6ef3832e853",
+    "nig_308e7ab215efd414",
+    "nig_c54e12025bf18bd6",
+    "nig_37f01af7c5c6dacc",
+    "nig_0ccfb5f16233ff7c",
+    "nig_64bc02218a986452",
+    "nig_ecca451479c4a410",
+    "nig_9b5a5334e9e3cd55",
+    "nig_49a5d6ab14f2b573",
+    "nig_f72c4dab6c057bdb",
+    "nig_d3288e8de4db7e17",
+    "nig_5937a513b50ee647",
+    "nig_5d26c6f630b6c2f4",
+    "nig_83cf7fa73bddddeb",
+    "nig_350751baecf9505f",
+    "nig_dec155a8b49633d9",
+    "nig_7e4488347d83f01d",
+    "nig_e1e802ea099496a3",
+    "nig_ded74895318c66e3",
+    "nig_614a08cc859cde21",
+    "nig_3c409dc1c05a8dd6",
+    "nig_2e081e540a7f0af4",
+    "nig_884ece7b020626f1",
+    "nig_ba4d6cf96c13701b",
+    "nig_e21a4c224ded40cf",
+    "nig_714a11aa766390a6",
+    "nig_5ef3d0c48a43eb36",
+    "nig_e9aabe2e47efd9b1",
+    "nig_1910a58ad3a9c591",
+    "nig_ee2f7b7fa5a28dc4",
+    "nig_5e084ba93fd3b1f3",
+    "nig_7a8aa3890a2557cb",
+    "nig_7b007816d6eaf09c",
+    "nig_401ce14a6beb58ed",
+    "nig_77dded272689bd9d",
+    "nig_636a666cdd6c0799",
+    "nig_651ba9df4e865323",
+    "nig_dd1d559e6a23109b",
+    "nig_a443758749ee5b2b",
+    "nig_72831d3e77576424",
+    "nig_47cb29fb1b681789",
+    "nig_d8d087f464084659",
+    "nig_33c0e6b47d7adc15",
+    "nig_b73a87853ffb4309",
+    "nig_e1895b081890aba2",
+    "nig_a888ba00a7bd9e97",
+    "nig_76ec2e50da8c3b2d",
+    "nig_f1fb63bd12b371dd",
+    "nig_4c41906cd73a2c0f",
+    "nig_edeeabf11f28f35c",
+    "nig_12c5d4ada7db6de7",
+    "nig_f65d8fe103ed6372",
+    "nig_59090a0c3ad6e78b",
+    "nig_a73b8f7c9f866dc7",
+    "nig_86fd11f136d0f15c",
+    "nig_1c0c8d25634366f7",
+    "nig_ae8f429b84650d89",
+    "nig_6cfa7ca5d70326d7",
+    "nig_3e16936ac12b7f7d",
+    "nig_447b4d4dc15b4f2c",
+    "nig_4fc063402f2b5e09",
+    "nig_95bc3536ba04f5a5",
+    "nig_9c4bd8cdcecdf13b",
+    "nig_73d0b004ca3850d9",
+    "nig_4155298c8a8ea7ee",
+    "nig_cbe25253278fd68c",
+    "nig_01affb769f988a56",
+    "nig_121fe5d8a1ce1ca2",
+    "nig_8ec39aa7744f5212"
+  ],
+  "policies": [
+    {
+      "name": "MPB_N2",
+      "N": 2,
+      "c": 1.125,
+      "sigma_floor": 0.625,
+      "G": 50
+    },
+    {
+      "name": "MPB_N3",
+      "N": 3,
+      "c": 1.125,
+      "sigma_floor": 0.625,
+      "G": 50
+    },
+    {
+      "name": "MPB_N5",
+      "N": 5,
+      "c": 1.125,
+      "sigma_floor": 0.625,
+      "G": 50
+    },
+    {
+      "name": "MPB_N10",
+      "N": 10,
+      "c": 1.125,
+      "sigma_floor": 0.625,
+      "G": 50
+    },
+    {
+      "name": "TS",
+      "N": 0,
+      "c": 0.0,
+      "sigma_floor": 0.625,
+      "G": 0
+    }
+  ],
+  "evaluation": {
+    "replications": 1024,
+    "block_size": 8,
+    "reporting_times": [
+      20000,
+      50000,
+      100000,
+      200000
+    ]
+  },
+  "initialization": "MPB: 50 real observations per arm, included in T and regret. TS: no forced warm-up.",
+  "prior": "MPB and TS, both arms: NIG(mu0=0,kappa0=1,alpha0=3,beta0=2); true means (+Delta/2,-Delta/2).",
+  "formulation": {
+    "reference": "/Users/ffg/Downloads/formulation_proof.tex",
+    "gamma": "c*sqrt(log(k+1))*Z(k)/sigma_hat_i(x(k+n))",
+    "Z": "max(sigma_floor,sigma_hat_a(real state)), a is the first permuted-label posterior-mean leader",
+    "frozen": "Real k, empirical arm means and numerical Z remain fixed within each solve.",
+    "execution": "Fully relaxed N=2 or N=5 planning; largest first allocation with uniform exact first-allocation ties.",
+    "solver": "Named convex-vertex/IPOPT N2/N5 extension: same conservative convexity guard, all 2^N full vertices, same strict plan selector and original fully constrained multistart IPOPT fallback. N2 must reproduce the preceding backend exactly except measured timing.",
+    "clock": "k=completed observations+1; planning horizon fixed throughout."
+  },
+  "randomness_by_group": {
+    "original81": {
+      "seed_base": 20261105251,
+      "phases": {
+        "smoke": 9101,
+        "benchmark": 9202,
+        "pilot": 9303,
+        "evaluation": 9404
+      },
+      "pairing": "New per-environment/replication PCG64 per-arm Gaussian stacks and shared random labels. Both MPB horizons use purpose100 for execution randomization; TS purpose999. Own arm pull counts index each reward stack. Independent phases."
+    },
+    "added27": {
+      "seed_base": 20261117361,
+      "phases": {
+        "smoke": 1,
+        "pilot": 2,
+        "evaluation": 3
+      },
+      "pairing": "One independent Gaussian reward bank and randomized labels per environment and replication, shared across all four MPB policies with the same execution seed."
+    }
+  },
+  "pairing": "Own-pull-count-indexed shared PCG64 arm stacks and shared randomized labels. MPB purpose100; TS purpose999. Replication IDs0..1023 unchanged. Original and added cells retain distinct historical seed schemes.",
+  "prefix_verification": "Every stored 20k action bit, posterior state, count and available mechanism counter must match; all preterminal plans/objectives/C/Z/fallback flags must match. Compare states at20k but omit terminal20k plans, which were undefined in short runs. Original81 includes TS; added27 has four existing MPBs and a new TS baseline.",
+  "checkpoints": [
+    0,
+    100,
+    101,
+    110,
+    120,
+    150,
+    200,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    6000,
+    7000,
+    8000,
+    9000,
+    10000,
+    11000,
+    12000,
+    13000,
+    14000,
+    15000,
+    16000,
+    17000,
+    18000,
+    19000,
+    19999,
+    20000,
+    21780,
+    23719,
+    25831,
+    28131,
+    30635,
+    33362,
+    36332,
+    39566,
+    43089,
+    46925,
+    48000,
+    49999,
+    50000,
+    51102,
+    55651,
+    60605,
+    66001,
+    71876,
+    78275,
+    85243,
+    92832,
+    98000,
+    99999,
+    100000,
+    101096,
+    110096,
+    119897,
+    130570,
+    142194,
+    154853,
+    168638,
+    183651,
+    198000,
+    199999,
+    200000
+  ],
+  "diagnostics": "All historical 20k checkpoints retained; geometric later checkpoints plus reporting times, preceding decisions and last2000 windows. Exact full action paths bit-packed; no float precision reduction. Recovery times are checkpoint-censored; raw reward recipes permit replay.",
+  "inference": {
+    "bootstrap_seed": 20261119211,
+    "bootstrap_draws": 2000,
+    "primary": "At200k, N3/N5/N10-minus-N2 cell mean effects, Holm over108*3=324 tests. Each MPB-minus-TS family separate; earlier reporting times separate descriptive families.",
+    "regional": "Stratified paired bootstrap conditional on fixed cells; report original81, expanded108 and each variance regime separately. Expanded108 equally weights36 cells in each regime; original81 has9 equal-variance cells. Do not compare different weighting schemes as a time effect.",
+    "outcomes": "Cumulative pseudo-regret, regret accrued after20k and its paired differences, marginal medians, six quantiles, ES90, paired win/tie rates, late failure, recovery, actions, beliefs, exploration and runtime.",
+    "scope": "No Nash metrics. The environment grid and N2 calibration remain historical and conditional; no claim of a universally optimal N."
+  },
+  "source_sha256": "411d238a9dbf7dc0651308e16144952417db9f8907daa53713fdb3a21ffa770b",
+  "library_sha256": {
+    "enumeration": "443639537cca4cd3da722235f32e86ced3bdf8c193d14dd0e46432413a430277",
+    "reference": "6022d76241d50008e3c3b3bea9fde737c9c1b49cbae353a4e7231caff4aa888b",
+    "depth10": "774e4fb28d5935cc7edc5c27c755512f2407fa02662931a2d76a5229c097e0be"
+  },
+  "parent_protocol_sha256": {
+    "results/nig_depth5_grid81/20261105_fixed_optimal_N2_N5_c1p125_f0p625_G50": "14e0e5dbb01e5c3f0efbf8c60caefe281e2aeae584224232c2bc098ddb6034cc",
+    "results/nig_depth3_grid81/20261109_paired_N3": "2b4dfe15eeaf5679e9457e1369f56f717e4aca076e473ceae298018f74e1dc9b",
+    "results/nig_depth10_grid81/20261109_paired_N10": "e8f57a68b3c03c2a65fd50db9efdeb05db63a0f75f3a579cc8ebf0591b1e61a6",
+    "empirical_study/NIG/NIG_plan_h/results/nig_equal_variance_extension/20261117": "457e90f62e6105efecfe52732616ac932313d4b5936a27f26c6df9bba3772b81"
+  },
+  "storage": {
+    "format": "Float64 named-array-deduplicated NPZ compressed as a whole Zstandard stream; exact packed actions and seed recipes",
+    "reserve_bytes": 2147483648,
+    "analysis_reserve_bytes": 1073741824
+  },
+  "prefix_T": 20000,
+  "smoke_T": 150,
+  "benchmark_replications": 8
+}

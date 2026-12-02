@@ -1,0 +1,35 @@
+{
+  "status": "complete",
+  "studies": [
+    "variance_prior",
+    "floor_threshold",
+    "variance_assignment"
+  ],
+  "environments": 36,
+  "replications_per_condition": 1024,
+  "policy_episodes": 143360,
+  "pilot_seeds_pooled": false,
+  "all_notebooks_executed": true,
+  "tests_passed": 17,
+  "index_sha256": "cebdab16c6dea4b4d658cbfc3e59203b2d3dfe21254e4c1118d2a43cbeb2f015",
+  "study_receipts": {
+    "variance_prior": "5cc12f94779db56710bcf2046f1ce917b49b84444a63fb730a1a6d86511e47b5",
+    "floor_threshold": "822054e9a475844b5905b56fbec52c8ad3d90e00d9f095e300ca4b8aca185910",
+    "variance_assignment": "a7bce1add0e831b85734168d401fbf753f2a8199d78cba81198a0593f653b564"
+  },
+  "publication_artifacts": {
+    "publication/NIG_appendix_package.zip": "15f21e4701e35709b5b937172ced89c2e1616357665124e2709dfa76599dff93",
+    "publication/NIG_empirical_subsections.tex": "be5c650f6a7409e700f790b22a28c77176c91703f3064f7259c361e14fb0082e",
+    "publication/README.txt": "c8e264040c1470cac3d1ec674c222c3911ccf42f54a555d0b9af00ad62268cda",
+    "publication/fig/NIG_floor_and_noise_R1024.pdf": "86c63f3b7e7546ea95b809ebe2a9de9ce2b5fb60d6c45d4c4576ba3cbf913d3b",
+    "publication/fig/NIG_floor_and_noise_R1024.png": "bc6bb29ed2416ab3d442bf8407a996bf06f4e01ba195b1e11786ff853176d3b1",
+    "publication/fig/NIG_floor_and_noise_R1024.svg": "e57640fbf1de096932ac8b7963b3543bd0f157298537f163a3612cbeffd33605",
+    "publication/fig/NIG_variance_prior_R1024.pdf": "921f9e1c446ab4ce189c0c2046c81047891a668d5606ac9759123e3cebb67239",
+    "publication/fig/NIG_variance_prior_R1024.png": "563896ab9d01fa5935d6b214e894cdeeef2985c37ed99a17d3040db13d571697",
+    "publication/fig/NIG_variance_prior_R1024.svg": "d28b8739a453a81d123db81ec36894744421c06468a8d27e2f1a97a16b8fb6ab",
+    "publication/floor_aggregates.csv": "81b5727ae3e552db2f10bfe937553050235c4d2ef4452626e88e140bed2305ec",
+    "publication/floor_paired_reductions.csv": "3b5d6492f93eb806b643616a65c4e353d567e64feb23326eb8da7322970b9ee0",
+    "publication/numerical_ledger.json": "f8a12e1f937f30884920947068333cbb2a37668d420c0bf3a26b2e01f1c0a810",
+    "publication/publication_validation.json": "d099610b04544e221512426cf0a2e47d196a39a5cc28ab4def1718e48b119343"
+  }
+}

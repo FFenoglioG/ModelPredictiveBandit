@@ -1,0 +1,1334 @@
+{
+  "inputs": {
+    "empirical_study/build_atlas.py": "b1c8c7fa07689e2cd8324c66e51e12b73678104549d66430b7f0d17a4f3ff800",
+    "empirical_study/studies.json": "cfb07a952946ec01dadea2c8dafd85026d0f33b474a26af36b8fb28b48de4e80",
+    "empirical_study/atlas_presentation.py": "3be114dddc748d557a40ecbb9d7490d94d3cc02abbef988899bf985c8bab908e",
+    "empirical_atlas/atlas.css": "6069afda9a186b06a878b2417db149186a99503cf9fd9a0c723597567613f706"
+  },
+  "exports": {
+    "assets/BB_2_arm/BB_gap_and_optimal_mean.png": {
+      "source": "empirical_study/BB/BB_2_arm/results/controlled_sweeps/main_figures_20261126/analysis/BB_gap_and_optimal_mean.png",
+      "sha256": "9172c6a701044aed67dc029bb1b0defb109f451af0cd481a5ce25c0dec4ddf5c"
+    },
+    "assets/BB_2_arm/BB_histogram_mid.png": {
+      "source": "empirical_study/BB/BB_2_arm/results/controlled_sweeps/main_figures_20261126/analysis/BB_histogram_mid.png",
+      "sha256": "529a25265a229aacebb8292a938e68e8da211888b265ca9b35c927d330619369"
+    },
+    "assets/BB_2_arm/mean_median_heatmaps.png": {
+      "source": "empirical_study/BB/BB_2_arm/results/atlas_presentation/20261120_regret/mean_median_heatmaps.png",
+      "sha256": "a06757fa2e10c39e5d83826c1ec39620736ebe10a4430c9746a7c92903b61858"
+    },
+    "assets/BB_2_arm/equal_variance_diagnostics.png": {
+      "source": "empirical_study/BB/BB_2_arm/results/atlas_presentation/20261120_regret/equal_variance_diagnostics.png",
+      "sha256": "d5ec4df41080c748caae29e78a9a2a0977d20eba4882ce5fc6b1ee2d71cc207f"
+    },
+    "assets/BB_2_arm/followup_mean_median.png": {
+      "source": "empirical_study/BB/BB_2_arm/results/controlled_sweeps/followup_20261126_T20000_R2048/analysis/mean_median_followup.png",
+      "sha256": "cfa89d48e04592f7f5352cb50fa28019a673cb0874d5c484fdb984a81c1c2306"
+    },
+    "assets/BB_2_arm/initial_sweep_mean_median_regret.png": {
+      "source": "empirical_study/BB/BB_2_arm/results/controlled_sweeps/20261126_T20000_R2048/analysis/mean_median_regret.png",
+      "sha256": "5e71c98c46d8fd4abd9eca9d035e31c7b3da65d3d68d63dd3fb09c144755c3fd"
+    },
+    "assets/BB_2_arm/sweep_distribution_center_0p5.png": {
+      "source": "empirical_study/BB/BB_2_arm/results/controlled_sweeps/20261126_T20000_R2048/analysis/distribution_center_0p5.png",
+      "sha256": "ef1a619abb0e203973646fa1164432106092871ae4de0099414d89b466b84c6d"
+    },
+    "assets/BB_2_arm/historical_BB_gap_and_optimal_mean.png": {
+      "source": "empirical_study/BB/BB_2_arm/results/atlas_presentation/20261120_regret/BB_gap_and_optimal_mean.png",
+      "sha256": "fae512264c706e8560d28c967a4f6396f819e9427aa6228a41315bbe532e34d9"
+    },
+    "assets/BB_2_arm/BB_histogram_0p525_0p495.png": {
+      "source": "empirical_study/BB/BB_2_arm/results/atlas_figures/BB_histogram_0p525_0p495.png",
+      "sha256": "bef93e977257c87a3ae019ea31c5e4078b60d256ea9b30dcd4523b7769760da7"
+    },
+    "assets/BB_2_arm/historical_BB_histogram_mid.png": {
+      "source": "empirical_study/BB/BB_2_arm/results/atlas_presentation/20261120_regret/BB_histogram_mid.png",
+      "sha256": "f6d489514b2fcd90e14a2dc8a1482292a5cfbaf2db1e8caa4679beb54eb21321"
+    },
+    "assets/BB_2_arm/BB_histogram_0p525_0p450.png": {
+      "source": "empirical_study/BB/BB_2_arm/results/atlas_figures/BB_histogram_0p525_0p450.png",
+      "sha256": "ed90c25cf7c66c6507a6fdf4f0b25b6ebe1502b670198174b734177936d90109"
+    },
+    "assets/BB_2_arm/BB_histogram_0p525_0p425.png": {
+      "source": "empirical_study/BB/BB_2_arm/results/atlas_figures/BB_histogram_0p525_0p425.png",
+      "sha256": "101079d1776035912e394a2d7038ea58bd8f4ddea42a5319c8db24e40aef6f58"
+    },
+    "assets/BB_2_arm/BB_histogram_0p600_0p450.png": {
+      "source": "empirical_study/BB/BB_2_arm/results/atlas_figures/BB_histogram_0p600_0p450.png",
+      "sha256": "216f99b792c245d715ed50cc4dae8f6207ff53469639d75047c6cd33966d431a"
+    },
+    "assets/BB_2_arm/BB_histogram_0p600_0p400.png": {
+      "source": "empirical_study/BB/BB_2_arm/results/atlas_figures/BB_histogram_0p600_0p400.png",
+      "sha256": "7f28828ea22c4532634ba15d8593e00c4e065921c8586b3f37dfee3f29bf4d79"
+    },
+    "assets/BB_2_arm/followup_diagnostics_center_0p5.png": {
+      "source": "empirical_study/BB/BB_2_arm/results/controlled_sweeps/followup_20261126_T20000_R2048/analysis/diagnostics_center_0p5.png",
+      "sha256": "ec4a3b1eedc2d8d9bbc923f2f71189deb6e24150bd86b8087950db31f1e52523"
+    },
+    "assets/BB_2_arm/followup_extremes_center_0p5.png": {
+      "source": "empirical_study/BB/BB_2_arm/results/controlled_sweeps/followup_20261126_T20000_R2048/analysis/extremes_center_0p5.png",
+      "sha256": "8d86ca0563e9f6c19a8322ef9a8264cdce074e928a017142a7bce81c3cb2d324"
+    },
+    "assets/BB_2_arm/initial_diagnostics_center_0p5.png": {
+      "source": "empirical_study/BB/BB_2_arm/results/controlled_sweeps/20261126_T20000_R2048/analysis/diagnostics_center_0p5.png",
+      "sha256": "37ff9db49d13c60d87d55a2cd28183395e29a8c6d0bc5e6a2e361a9972c48daa"
+    },
+    "assets/BB_2_arm/initial_extremes_center_0p5.png": {
+      "source": "empirical_study/BB/BB_2_arm/results/controlled_sweeps/20261126_T20000_R2048/analysis/extremes_center_0p5.png",
+      "sha256": "36dfd2793bb1a15af598b300784b9eefdf620121c5c493686a65f9187f08882e"
+    },
+    "assets/BB_2_arm/bb_warmup_regret.png": {
+      "source": "outputs/atlas_regret_comparisons/bb_warmup_regret.png",
+      "sha256": "ac0946d33e3e8707256c65c1b537a6c61ffba4ab3bacd0969082da0d0a751786"
+    },
+    "assets/BB_2_arm/sweep_axis_profiles.csv": {
+      "source": "empirical_study/BB/BB_2_arm/results/controlled_sweeps/main_figures_20261126/analysis/axis_profiles.csv",
+      "sha256": "2e2a825b0eb8ffe469d4d80d5995147c576edd1002b13cf4b86537a55dd08600"
+    },
+    "assets/BB_2_arm/warmup_decomposition.csv": {
+      "source": "empirical_study/BB/BB_2_arm/results/controlled_sweeps/main_figures_20261126/analysis/warmup_decomposition.csv",
+      "sha256": "e50569beb48129edbd8a6875a79437df88fec8de7dcc39cd6c8531c467d5e14e"
+    },
+    "assets/BB_2_arm/followup_policy_summary.csv": {
+      "source": "empirical_study/BB/BB_2_arm/results/controlled_sweeps/followup_20261126_T20000_R2048/analysis/policy_summary.csv",
+      "sha256": "e1d0ba28f5a41ec9d1b4efb401f30e10da421a1430f835d44df2af20460b19f5"
+    },
+    "assets/BB_2_arm/followup_paired_effects.csv": {
+      "source": "empirical_study/BB/BB_2_arm/results/controlled_sweeps/followup_20261126_T20000_R2048/analysis/paired_effects.csv",
+      "sha256": "a8a8ca515bcca9b33ce5208883abfb2b368977de210ccf3e6ea7bd92f9bae7e1"
+    },
+    "assets/BB_2_arm/followup_regret_samples.npz": {
+      "source": "empirical_study/BB/BB_2_arm/results/controlled_sweeps/followup_20261126_T20000_R2048/analysis/regret_samples.npz",
+      "sha256": "3daf899d9deaa97e03b36e59fb93ba8558905c7b027781004277f859fc680293"
+    },
+    "assets/BB_2_arm/initial_regret_samples.npz": {
+      "source": "empirical_study/BB/BB_2_arm/results/controlled_sweeps/20261126_T20000_R2048/analysis/regret_samples.npz",
+      "sha256": "d9906032f21efd7cc3757a48a0ebebf58f801bc9fe675a78ba546751c8150d39"
+    },
+    "assets/BB_2_arm/initial_sweep_axis_profiles.csv": {
+      "source": "empirical_study/BB/BB_2_arm/results/controlled_sweeps/20261126_T20000_R2048/analysis/axis_profiles.csv",
+      "sha256": "19abfb47036e103da601ba5ff1111f7d99b6fc7f2efb2dbd2d25eab1fa7e8675"
+    },
+    "assets/BB_2_arm/sweep_policy_summary.csv": {
+      "source": "empirical_study/BB/BB_2_arm/results/controlled_sweeps/20261126_T20000_R2048/analysis/policy_summary.csv",
+      "sha256": "2f815dcf8779fc8f903370b003e90e23f0620cb7853d7614610a650d68c1e7e4"
+    },
+    "assets/BB_2_arm/sweep_paired_effects.csv": {
+      "source": "empirical_study/BB/BB_2_arm/results/controlled_sweeps/20261126_T20000_R2048/analysis/paired_effects.csv",
+      "sha256": "e1c387b15a7049f0adb182b7287cdbba75dc754fb693d9bdedc817a89c97ef9a"
+    },
+    "assets/BB_2_arm/by_gap.csv": {
+      "source": "results/bb_article_grid81/20261119_T20000_R2048/analysis/by_gap.csv",
+      "sha256": "fa0017a30d93888ff945b84e3340e9974593fa4588f79edafb5aeb0e8ffecdd6"
+    },
+    "assets/BB_2_arm/by_theta_1.csv": {
+      "source": "results/bb_article_grid81/20261119_T20000_R2048/analysis/by_theta_1.csv",
+      "sha256": "7baf157524ea101afb2ba01a6efba5489bdc3c4b7884e3a1a6e8983a1e6a5253"
+    },
+    "assets/BB_2_arm/histogram_summary.csv": {
+      "source": "results/bb_article_grid81/20261119_T20000_R2048/analysis/tail_histogram_comparisons/theta_0p525_0p475/distribution_summary.csv",
+      "sha256": "a62ab7ab88fc7eccd5d651b6af2227339423a10f549df051697d69ceab1ec0a5"
+    },
+    "assets/BB_2_arm/histogram_bins.csv": {
+      "source": "results/bb_article_grid81/20261119_T20000_R2048/analysis/tail_histogram_comparisons/theta_0p525_0p475/histogram_bins.csv",
+      "sha256": "69ea1a4ec4151a2b1336fadebc2b9a92cb6ad52d72789efbfb721126996327f9"
+    },
+    "assets/BB_2_arm/symmetric_histogram_bins.csv": {
+      "source": "empirical_study/BB/BB_2_arm/results/atlas_figures/symmetric_histogram_bins.csv",
+      "sha256": "baa98b5013009c776a1c5a737f86813732b4d40ca656e699fbb9c5da6f448443"
+    },
+    "assets/BB_2_arm/policy_summary.csv": {
+      "source": "results/bb_article_grid81/20261119_T20000_R2048/analysis/policy_summary.csv",
+      "sha256": "70ce67c2ff9bce406afb8c1dd58708c486435e8a33d7f70c5142b868417ff58a"
+    },
+    "assets/BB_2_arm/paired_comparisons.csv": {
+      "source": "results/bb_article_grid81/20261119_T20000_R2048/analysis/paired_comparisons.csv",
+      "sha256": "e511cd6adf8b3659cdce557e3296fcb89628080a320da6f948a5bc24a861f321"
+    },
+    "assets/BB_2_arm/followup_axis_profiles.csv": {
+      "source": "empirical_study/BB/BB_2_arm/results/controlled_sweeps/followup_20261126_T20000_R2048/analysis/axis_profiles.csv",
+      "sha256": "ae5e892c0ef03c6cfcbfee116388fc0da524a0dedb9d1b9f8a8428d2701e3942"
+    },
+    "assets/BB_2_arm/followup_protocol.json": {
+      "source": "empirical_study/BB/BB_2_arm/results/controlled_sweeps/followup_20261126_T20000_R2048/protocol.json",
+      "sha256": "0a292f49160ac581b89c5b49aba915107ff9dff6af6b838412c27fa30e8ef110"
+    },
+    "assets/BB_2_arm/initial_protocol.json": {
+      "source": "empirical_study/BB/BB_2_arm/results/controlled_sweeps/20261126_T20000_R2048/protocol.json",
+      "sha256": "e919a8a2ba94541db3416b00e2f7995476e380eb3ea03a9e1a2b5aedb773719b"
+    },
+    "assets/BB_2_arm/grid_regret_endpoints.npz": {
+      "source": "results/bb_article_grid81/20261119_T20000_R2048/analysis/regret_endpoints.npz",
+      "sha256": "af7093b1663de9af63334a46879c524ec50bbf73df27c1f17579ed4b4bc0130f"
+    },
+    "code/scripts/run_two_arm_sweeps.py": {
+      "source": "scripts/run_two_arm_sweeps.py",
+      "sha256": "bb605507f2d7a7b582c14fdf2132718595e2aea1500cd0629832f2e7472bf922"
+    },
+    "code/scripts/plot_atlas_regret_comparisons.py": {
+      "source": "scripts/plot_atlas_regret_comparisons.py",
+      "sha256": "6c6e5c23d5e841275ae87278288dbfa50c85f36f831fcc4fa7553d9c068c9e30"
+    },
+    "code/scripts/report_two_arm_sweeps.py": {
+      "source": "scripts/report_two_arm_sweeps.py",
+      "sha256": "a0a6e7dcb66a478cc2eef9a47167f9e621b0ef1c8c43b26dab6008ba61fbb7fc"
+    },
+    "code/scripts/publish_two_arm_sweeps.py": {
+      "source": "scripts/publish_two_arm_sweeps.py",
+      "sha256": "24cec0227fa7d638a1e4b4e1d9d6eb28e8118c2f71f58a407b7995c48d2042e9"
+    },
+    "code/scripts/run_two_arm_followups.py": {
+      "source": "scripts/run_two_arm_followups.py",
+      "sha256": "5aac020f6610fd5b47af49157881f6d45d69692f958fd7d84671f077b076048d"
+    },
+    "code/scripts/report_two_arm_followups.py": {
+      "source": "scripts/report_two_arm_followups.py",
+      "sha256": "37f1c30749449be5ee8f603aa8a6fd737aa7801f4ea8e7669b46d48a768c9216"
+    },
+    "code/scripts/publish_two_arm_main_figures.py": {
+      "source": "scripts/publish_two_arm_main_figures.py",
+      "sha256": "0b9cff230d3540f79cb87a9c1f5ce07d957121434e60925bba27375f9163606b"
+    },
+    "code/scripts/run_bb_cv_heatmap.py": {
+      "source": "scripts/run_bb_cv_heatmap.py",
+      "sha256": "99014a526f09bb15e06b5b8d751029e4c25e2819e82900fba630b18b7927fe61"
+    },
+    "code/scripts/run_bb_article_grid81.py": {
+      "source": "scripts/run_bb_article_grid81.py",
+      "sha256": "0d7209847f52e51e1020a8b4bcb10d1cfe86e186b986e0731158339b8e7d3fa4"
+    },
+    "code/scripts/report_bb_article_grid81.py": {
+      "source": "scripts/report_bb_article_grid81.py",
+      "sha256": "86c88c0a388aa2f8e36bcc19164c9ac49f88f5a12a193bc84fbf13064a687b52"
+    },
+    "code/scripts/plot_bb_article_marginals.py": {
+      "source": "scripts/plot_bb_article_marginals.py",
+      "sha256": "0d52d235e545c31fdba31a730623b99f2de4359b2b8d2c82ec0761b5009b8fc3"
+    },
+    "code/scripts/summarize_bb_grid81_for_article.py": {
+      "source": "scripts/summarize_bb_grid81_for_article.py",
+      "sha256": "453699863d3dc4e1743d511845bd203d94d4d6b6ad4af241b1c7a82c91199a3f"
+    },
+    "code/scripts/plot_bb_tail_histogram.py": {
+      "source": "scripts/plot_bb_tail_histogram.py",
+      "sha256": "0b183419ec539bd4d95e6be6f2e3304c332c1d8262a96655d809adbcbf761d22"
+    },
+    "code/scripts/extend_two_arm_atlas_studies.py": {
+      "source": "scripts/extend_two_arm_atlas_studies.py",
+      "sha256": "82781ab61adb503a7752d10fe99f974a31911bf807ad85f50c314b89efb27063"
+    },
+    "code/scripts/report_two_arm_atlas_extension.py": {
+      "source": "scripts/report_two_arm_atlas_extension.py",
+      "sha256": "6b765e74701e500c62eed842c0ab00464ad62039b6e0d8886ca33ca0da9f1fae"
+    },
+    "code/src/mpb/investigation/bb_article_grid81.py": {
+      "source": "src/mpb/investigation/bb_article_grid81.py",
+      "sha256": "5b8ebea05558b82cfddcf1c83b879ec5dfd529c000cd63bb3a6808d2ba4412c3"
+    },
+    "assets/BB_prior/prior_box_strip.png": {
+      "source": "empirical_study/BB/BB_prior/results/atlas_presentation/20261120_regret/prior_box_strip.png",
+      "sha256": "0332d0a49afbb984a3bc622afa670721013095599f51e88388a81841d2418657"
+    },
+    "assets/BB_prior/MPB_boundemp_res.png": {
+      "source": "empirical_study/BB/BB_prior/results/atlas_presentation/20261120_regret/MPB_boundemp_res.png",
+      "sha256": "7ebe545416721a36ec93c64bda6f662b154fcee59986e059f8bfd265e292578c"
+    },
+    "assets/BB_prior/regret_curves.png": {
+      "source": "empirical_study/BB/BB_prior/results/atlas_presentation/20261120_regret/regret_curves.png",
+      "sha256": "528eb87f831d5db83fd052ed0fe19ba990b2560f17bd96475951c2707e237f56"
+    },
+    "assets/BB_prior/late_failures.png": {
+      "source": "empirical_study/BB/BB_prior/results/atlas_presentation/20261120_regret/late_failures.png",
+      "sha256": "5a211b4b8bd315dd3483df9f006b8865b1d493d67fa671d1007e6f978f489ea9"
+    },
+    "assets/BB_prior/identification.png": {
+      "source": "empirical_study/BB/BB_prior/results/atlas_presentation/20261120_regret/identification.png",
+      "sha256": "1649397ef2edb674d422dd95febd2b68fd94ee631dedd93ba38d7d4a1e22c329"
+    },
+    "assets/BB_prior/strong_prior_distributions.png": {
+      "source": "empirical_study/BB/BB_prior/results/atlas_presentation/20261120_regret/strong_prior_distributions.png",
+      "sha256": "239345d616321cfa96260b1a2d7e0863450a4d15161b7b0858fb308ac055126d"
+    },
+    "assets/BB_prior/paired_differences.png": {
+      "source": "empirical_study/BB/BB_prior/results/atlas_presentation/20261120_regret/paired_differences.png",
+      "sha256": "4f4a06e23182376033feaea7edb66aa5dfcf13c8f03cd4f9863df0c3516b6a28"
+    },
+    "assets/BB_prior/mechanism.png": {
+      "source": "empirical_study/BB/BB_prior/results/atlas_presentation/20261120_regret/mechanism.png",
+      "sha256": "c99f2cd9ed20f00bad26582b91e6a8301538c8226e2fe532c4f399c378ba2dd6"
+    },
+    "assets/BB_prior/policy_summary.csv": {
+      "source": "results/bb_bad_prior_pilot/20261116_G10_T20000_R128/analysis/policy_summary.csv",
+      "sha256": "35e2c8d2a7e211d3e21a680268003c646466b65f245ca40c41390c40881868d4"
+    },
+    "assets/BB_prior/paired_comparisons.csv": {
+      "source": "results/bb_bad_prior_pilot/20261116_G10_T20000_R128/analysis/paired_comparisons.csv",
+      "sha256": "a26a27afa954a8bc38ff049437d04ce7a70a4f6d0cd878a34d6b41629e007428"
+    },
+    "assets/BB_prior/figure_sources.json": {
+      "source": "empirical_study/BB/BB_prior/results/atlas_figures/figure_sources.json",
+      "sha256": "acd5222dda031a124ae4a30cf32d8e03de2e8fc601f9182fefaefe837a366d63"
+    },
+    "assets/BB_prior/endpoints.npz": {
+      "source": "results/bb_bad_prior_pilot/20261116_G10_T20000_R128/analysis/endpoints.npz",
+      "sha256": "d835ab51789f1ff87316d16fb99978a7aeb75165844e87aa30b24f68d22a863b"
+    },
+    "assets/BB_prior/curves.npz": {
+      "source": "results/bb_bad_prior_pilot/20261116_G10_T20000_R128/analysis/curves.npz",
+      "sha256": "9623d2f61775a09200e08a7410a3a0e5d2eb43778e85e92d4e367dfb18ed97cb"
+    },
+    "assets/BB_prior/protocol.json": {
+      "source": "results/bb_bad_prior_pilot/20261116_G10_T20000_R128/protocol.json",
+      "sha256": "37ba8d25335129afe666b6685073f44bdab89182eccfb51cf54675bdb8db5e9b"
+    },
+    "code/scripts/run_bb_bad_prior_pilot.py": {
+      "source": "scripts/run_bb_bad_prior_pilot.py",
+      "sha256": "de2373898472b84640f5c3ac39ce2383d1ace2439762d47e612a05cb1d227f44"
+    },
+    "code/scripts/report_bb_bad_prior_pilot.py": {
+      "source": "scripts/report_bb_bad_prior_pilot.py",
+      "sha256": "fd2943c83c7abca878d32d7b69174de578120adb590189425505f796273a2e67"
+    },
+    "code/scripts/validate_bb_bad_prior_pilot.py": {
+      "source": "scripts/validate_bb_bad_prior_pilot.py",
+      "sha256": "340f5e79884dbb093e52b621ade682b55ad0ecc35c6b1585ae140d049f9c5b96"
+    },
+    "code/src/mpb/investigation/bb_bad_prior_pilot.py": {
+      "source": "src/mpb/investigation/bb_bad_prior_pilot.py",
+      "sha256": "1c5ee7e59fd1831ac45046a99bcbba2bed72382c81f6d8f4c22f8cdb8988719c"
+    },
+    "code/src/mpb/investigation/bb_bad_prior_report.py": {
+      "source": "src/mpb/investigation/bb_bad_prior_report.py",
+      "sha256": "b5599857ae14ae303891b2ad965e0e884828351436a03d35775a8609a9ddf557"
+    },
+    "code/scripts/build_paper_appendix_figures.py": {
+      "source": "scripts/build_paper_appendix_figures.py",
+      "sha256": "89687487c474da07bb50c68db626956e390a293bb89dbec6764bcf498b8daf92"
+    },
+    "assets/NIG_2_arm/NIG_gap_and_variance_ration.png": {
+      "source": "empirical_study/NIG/NIG_2_arm/results/controlled_sweeps/main_figures_20261126/analysis/NIG_gap_and_variance_ration.png",
+      "sha256": "c6168d5df42e51e6570a08da3f9d1cb15af3a15c882cacd0935eb0e47d6b7f1d"
+    },
+    "assets/NIG_2_arm/nig_tail_histogram_preview_2.png": {
+      "source": "empirical_study/NIG/NIG_2_arm/results/controlled_sweeps/main_figures_20261126/analysis/nig_tail_histogram_preview_2.png",
+      "sha256": "67c6eee13d17ee7a1591dfb2ec3a5cf578e498970c4d55a958dfcd506d5ba84b"
+    },
+    "assets/NIG_2_arm/nig_tail_histogram_preview.png": {
+      "source": "empirical_study/NIG/NIG_2_arm/results/controlled_sweeps/main_figures_20261126/analysis/nig_tail_histogram_preview.png",
+      "sha256": "00864700b7481b610279cd539b75d2ac1bf56d6a02a7c15b40c6bcde0f2637a3"
+    },
+    "assets/NIG_2_arm/paired_trajectories.png": {
+      "source": "empirical_study/NIG/NIG_2_arm/results/atlas_presentation/20261120_regret/paired_trajectories.png",
+      "sha256": "171f559cbfe62bb9cde0117be75294d57a6c0258681d51705b4f5d4083c0f7fa"
+    },
+    "assets/NIG_2_arm/adaptive_scale.png": {
+      "source": "empirical_study/NIG/NIG_2_arm/results/atlas_presentation/20261120_regret/adaptive_scale.png",
+      "sha256": "2919ef2862bd3b076a19183f6a1169575cd25866b2452d78ef0a6b53a46280d9"
+    },
+    "assets/NIG_2_arm/nig_mean_median_heatmaps.png": {
+      "source": "empirical_study/NIG/NIG_2_arm/results/atlas_figures/nig_mean_median_heatmaps.png",
+      "sha256": "831d67f05a100fbe45af36e3ba9f8bf130c200e3a30e54a6b54eaecd460b34ec"
+    },
+    "assets/NIG_2_arm/followup_mean_median.png": {
+      "source": "empirical_study/NIG/NIG_2_arm/results/controlled_sweeps/followup_20261126_T20000_R2048/analysis/mean_median_followup.png",
+      "sha256": "c0f04051570eb38427a41243a9dd66822a4dd50327ee39e1dc331c5fe5055d8f"
+    },
+    "assets/NIG_2_arm/initial_sweep_mean_median_regret.png": {
+      "source": "empirical_study/NIG/NIG_2_arm/results/controlled_sweeps/20261126_T20000_R2048/analysis/mean_median_regret.png",
+      "sha256": "29c00563a07f1fd0203babd760869cf2fa940d15dde70b99fb24ad7cba371e6e"
+    },
+    "assets/NIG_2_arm/sweep_distribution_rho_1over9.png": {
+      "source": "empirical_study/NIG/NIG_2_arm/results/controlled_sweeps/20261126_T20000_R2048/analysis/distribution_rho_1over9.png",
+      "sha256": "b6e5bcbfbf1ab0246f327ee4d5226d68db521e4f90a74adb0aaf8716577d2f1c"
+    },
+    "assets/NIG_2_arm/sweep_distribution_rho_9.png": {
+      "source": "empirical_study/NIG/NIG_2_arm/results/controlled_sweeps/20261126_T20000_R2048/analysis/distribution_rho_9.png",
+      "sha256": "f3cbd3b8952148540e2ab025c86a0e014b37e4a097b41e745c31913e6fbc7cbd"
+    },
+    "assets/NIG_2_arm/NIG_gap_and_variance_ratio.png": {
+      "source": "empirical_study/NIG/NIG_2_arm/results/atlas_presentation/20261120_regret/NIG_gap_and_variance_ratio.png",
+      "sha256": "35790bd4c294d896f53a2b7d5ec7f7277b7d632cb7bac96778e8bfa13686782a"
+    },
+    "assets/NIG_2_arm/historical_nig_tail_histogram_preview_2.png": {
+      "source": "empirical_study/NIG/NIG_2_arm/results/atlas_presentation/20261120_regret/nig_tail_histogram_preview_2.png",
+      "sha256": "1e0f8a90983ae30da424d55e81fa04a1de9091e24cf41fed5cfc866210505b27"
+    },
+    "assets/NIG_2_arm/historical_nig_tail_histogram_preview.png": {
+      "source": "empirical_study/NIG/NIG_2_arm/results/atlas_presentation/20261120_regret/nig_tail_histogram_preview.png",
+      "sha256": "4bffb3831793a565513b2e922925c87153c4b615379be8714b2714eaaac592d4"
+    },
+    "assets/NIG_2_arm/followup_diagnostics_rho_1over9.png": {
+      "source": "empirical_study/NIG/NIG_2_arm/results/controlled_sweeps/followup_20261126_T20000_R2048/analysis/diagnostics_rho_1over9.png",
+      "sha256": "02337a3c6571571e09fb0fa7e4f81a0e3d666acb6c3e109c2cfe84013547fdb3"
+    },
+    "assets/NIG_2_arm/followup_diagnostics_rho_9.png": {
+      "source": "empirical_study/NIG/NIG_2_arm/results/controlled_sweeps/followup_20261126_T20000_R2048/analysis/diagnostics_rho_9.png",
+      "sha256": "f9cdb51f8b9f5e08730c047f6cf406c868e243444bce607e78581690f2d8a37c"
+    },
+    "assets/NIG_2_arm/followup_extremes_rho_1over9.png": {
+      "source": "empirical_study/NIG/NIG_2_arm/results/controlled_sweeps/followup_20261126_T20000_R2048/analysis/extremes_rho_1over9.png",
+      "sha256": "dd7667d16a4a44903651a0d94c9a16e631e40444af706f3c1f6b7b63e638a7d9"
+    },
+    "assets/NIG_2_arm/followup_extremes_rho_9.png": {
+      "source": "empirical_study/NIG/NIG_2_arm/results/controlled_sweeps/followup_20261126_T20000_R2048/analysis/extremes_rho_9.png",
+      "sha256": "98671a7cfb5192c1fe1cf5ad63177dbad475f407af58434772bf35a0cb9677eb"
+    },
+    "assets/NIG_2_arm/initial_diagnostics_rho_1over9.png": {
+      "source": "empirical_study/NIG/NIG_2_arm/results/controlled_sweeps/20261126_T20000_R2048/analysis/diagnostics_rho_1over9.png",
+      "sha256": "84c8720865709bacf639dc8394e26cd2fe36ff25d965db93b78371ef72bde974"
+    },
+    "assets/NIG_2_arm/initial_diagnostics_rho_9.png": {
+      "source": "empirical_study/NIG/NIG_2_arm/results/controlled_sweeps/20261126_T20000_R2048/analysis/diagnostics_rho_9.png",
+      "sha256": "240e7b438e852f78bb43d3fd6daf352b17f24459106bc4af0000a4abfb09f5c1"
+    },
+    "assets/NIG_2_arm/initial_extremes_rho_1over9.png": {
+      "source": "empirical_study/NIG/NIG_2_arm/results/controlled_sweeps/20261126_T20000_R2048/analysis/extremes_rho_1over9.png",
+      "sha256": "31fe681e0b01e04e5d4fdd33b69243cee64543cfe9d7d9a10f89cc02ab836b65"
+    },
+    "assets/NIG_2_arm/initial_extremes_rho_9.png": {
+      "source": "empirical_study/NIG/NIG_2_arm/results/controlled_sweeps/20261126_T20000_R2048/analysis/extremes_rho_9.png",
+      "sha256": "168d96daa451eb71c409fccf69b3ebff3233c769088c2a4ae3c33abbe9e24870"
+    },
+    "assets/NIG_2_arm/nig_regret_exceedance.png": {
+      "source": "outputs/journal_empirical_figures/nig_regret_exceedance.png",
+      "sha256": "42cd584eb7ee05408aa77ffbe3ebb1ee5e06fc445155d8913a8b7a309a5b7a91"
+    },
+    "assets/NIG_2_arm/nig_warmup_regret.png": {
+      "source": "outputs/atlas_regret_comparisons/nig_warmup_regret.png",
+      "sha256": "5fa1b1a62619fb2cdf3b9fe752ecbec532c1df3cc9e30281451f7cf91e65924b"
+    },
+    "assets/NIG_2_arm/sweep_axis_profiles.csv": {
+      "source": "empirical_study/NIG/NIG_2_arm/results/controlled_sweeps/main_figures_20261126/analysis/axis_profiles.csv",
+      "sha256": "f8542980d049d568e26680d865e2c20081b52541e0790b00961170414c089c04"
+    },
+    "assets/NIG_2_arm/warmup_decomposition.csv": {
+      "source": "empirical_study/NIG/NIG_2_arm/results/controlled_sweeps/main_figures_20261126/analysis/warmup_decomposition.csv",
+      "sha256": "e49d3205b7626e3b1dd1597e9bad3ac5a22070f7fa59786072bc6d5d858d8d39"
+    },
+    "assets/NIG_2_arm/followup_policy_summary.csv": {
+      "source": "empirical_study/NIG/NIG_2_arm/results/controlled_sweeps/followup_20261126_T20000_R2048/analysis/policy_summary.csv",
+      "sha256": "9fbbae88dc5d9a135046b0d8d29d6ff8c1bae8ccf805177b10e4b9e68ebc0a39"
+    },
+    "assets/NIG_2_arm/followup_paired_effects.csv": {
+      "source": "empirical_study/NIG/NIG_2_arm/results/controlled_sweeps/followup_20261126_T20000_R2048/analysis/paired_effects.csv",
+      "sha256": "b34afa5f42951cb95e917b6cb93c2695e2a97cd7cfd9ea19c0ef2b8c8080be51"
+    },
+    "assets/NIG_2_arm/followup_regret_samples.npz": {
+      "source": "empirical_study/NIG/NIG_2_arm/results/controlled_sweeps/followup_20261126_T20000_R2048/analysis/regret_samples.npz",
+      "sha256": "17a8824b95d42798eff1aef2e1f9276d721e5ff23b418072d6881fd5aab68c74"
+    },
+    "assets/NIG_2_arm/initial_regret_samples.npz": {
+      "source": "empirical_study/NIG/NIG_2_arm/results/controlled_sweeps/20261126_T20000_R2048/analysis/regret_samples.npz",
+      "sha256": "5cd9d75a0a8330d5a11b8beba2776f466cb34c39cf93717eee0e6704b1df58ca"
+    },
+    "assets/NIG_2_arm/initial_sweep_axis_profiles.csv": {
+      "source": "empirical_study/NIG/NIG_2_arm/results/controlled_sweeps/20261126_T20000_R2048/analysis/axis_profiles.csv",
+      "sha256": "bf3c7588b15520baaae498d757cc17595a3ed693b30f8db288671c61c502f725"
+    },
+    "assets/NIG_2_arm/sweep_policy_summary.csv": {
+      "source": "empirical_study/NIG/NIG_2_arm/results/controlled_sweeps/20261126_T20000_R2048/analysis/policy_summary.csv",
+      "sha256": "a48295ef3d4093ecd12da45387e63f7ce5eaa2886f0e04557c8b48130dad1f0a"
+    },
+    "assets/NIG_2_arm/sweep_paired_effects.csv": {
+      "source": "empirical_study/NIG/NIG_2_arm/results/controlled_sweeps/20261126_T20000_R2048/analysis/paired_effects.csv",
+      "sha256": "fa4ac072d32bb1c4372c08210f563ebc09342a3ff4137b56f807891b81e5a495"
+    },
+    "assets/NIG_2_arm/global_summary.csv": {
+      "source": "results/nig_fixed_optimal_grid81/20261119_fixed_optimal_9x9_T20000_R2048/analysis/global_summary.csv",
+      "sha256": "9f6cd8c5dff569e8205738ceab2ecfd85cbca79a6d6f66c1c73b3a9176a24750"
+    },
+    "assets/NIG_2_arm/by_gap.csv": {
+      "source": "results/nig_fixed_optimal_grid81/20261119_fixed_optimal_9x9_T20000_R2048/analysis/axis_profiles/by_gap.csv",
+      "sha256": "46100cd237e127410c7445eef27180b3f742be9ecd9893d137dea244a8b04d63"
+    },
+    "assets/NIG_2_arm/by_variance_ratio.csv": {
+      "source": "results/nig_fixed_optimal_grid81/20261119_fixed_optimal_9x9_T20000_R2048/analysis/axis_profiles/by_variance_ratio.csv",
+      "sha256": "aa69fd3bc155da938eb13a245945615b1e18929c32013da50b57cff9cadd2ca2"
+    },
+    "assets/NIG_2_arm/histogram_summary.csv": {
+      "source": "results/nig_fixed_optimal_grid81/20261119_fixed_optimal_9x9_T20000_R2048/analysis/tail_histograms/distribution_summary.csv",
+      "sha256": "04834ae79a64237c36f5d7bcc81e5996cec0b5b26152e74da010408aa83b7722"
+    },
+    "assets/NIG_2_arm/followup_axis_profiles.csv": {
+      "source": "empirical_study/NIG/NIG_2_arm/results/controlled_sweeps/followup_20261126_T20000_R2048/analysis/axis_profiles.csv",
+      "sha256": "3f579cbd1a1651aebb62834548b8e1abd5650ecd1750ad1ea02190307217b215"
+    },
+    "assets/NIG_2_arm/followup_protocol.json": {
+      "source": "empirical_study/NIG/NIG_2_arm/results/controlled_sweeps/followup_20261126_T20000_R2048/protocol.json",
+      "sha256": "1e6874838b8d89bcc1a87805215ed420266936a177eda4322b10484ed0ae9d98"
+    },
+    "assets/NIG_2_arm/initial_protocol.json": {
+      "source": "empirical_study/NIG/NIG_2_arm/results/controlled_sweeps/20261126_T20000_R2048/protocol.json",
+      "sha256": "2c41efc121e91abd71cc190a83fd46b960a9fb8697303ca7206e0305b6f0671e"
+    },
+    "assets/NIG_2_arm/grid_tail_outcomes.csv.gz": {
+      "source": "results/nig_fixed_optimal_grid81/20261119_fixed_optimal_9x9_T20000_R2048/analysis/tail_histograms/paired_seed_outcomes.csv.gz",
+      "sha256": "c8560b68a6ab531b8ecb45828bf23508374d548abf2d856ead14434f31d4621e"
+    },
+    "assets/NIG_2_arm/grid_map_cells.csv": {
+      "source": "results/nig_fixed_optimal_grid81/20261119_fixed_optimal_9x9_T20000_R2048/analysis/map_cells.csv",
+      "sha256": "383308193a61421d94951416c537d4385fc70cfd018eef3d4e536656aa556144"
+    },
+    "assets/NIG_2_arm/grid_regret_samples.npz": {
+      "source": "results/nig_fixed_optimal_grid81/20261119_fixed_optimal_9x9_T20000_R2048/analysis/regret_samples.npz",
+      "sha256": "4891821395878c4312c9b6e42717a809c3adb7cac25b77eddfec5a568ef9a9b3"
+    },
+    "code/scripts/run_nig_fixed_optimal_grid81.py": {
+      "source": "scripts/run_nig_fixed_optimal_grid81.py",
+      "sha256": "20e85abc92adb7ee716ad4411b211c522239a807b4e9abdc88e08616e9fed89e"
+    },
+    "code/scripts/report_nig_grid81_retuning.py": {
+      "source": "scripts/report_nig_grid81_retuning.py",
+      "sha256": "fda0084251956377ff07635ecb86bd3680af77ec8913e5c84c5b3598c02e7b31"
+    },
+    "code/src/mpb/investigation/nig_fixed_optimal_grid81_report.py": {
+      "source": "src/mpb/investigation/nig_fixed_optimal_grid81_report.py",
+      "sha256": "0c92b89936fe05dd71318c7cec715a0b01c9ef638ba5827ae00353fb4f59669d"
+    },
+    "code/scripts/plot_nig_fixed_optimal_marginals.py": {
+      "source": "scripts/plot_nig_fixed_optimal_marginals.py",
+      "sha256": "e51ade20d88f5792c4da331a02765bdbe4450729432dc6b68c3fd059c31d7211"
+    },
+    "code/scripts/plot_nig_tail_histograms.py": {
+      "source": "scripts/plot_nig_tail_histograms.py",
+      "sha256": "9f85ca4f836c895d9fb86171c70ea2e21e9d5224ff6014a8d1aec67ea3bcbb97"
+    },
+    "code/src/mpb/investigation/nig_fixed_optimal_grid81.py": {
+      "source": "src/mpb/investigation/nig_fixed_optimal_grid81.py",
+      "sha256": "0864e21ad0946fad88bccfc384e6659629c4f27ac19d3851b4ed614024b1987c"
+    },
+    "code/scripts/plot_nig_journal_exceedance.py": {
+      "source": "scripts/plot_nig_journal_exceedance.py",
+      "sha256": "ec9e66ff7925acb965cfa12b1060ea76990df13ca1453bb774713833a31975f7"
+    },
+    "code/scripts/plot_nig_mean_median_heatmaps.py": {
+      "source": "scripts/plot_nig_mean_median_heatmaps.py",
+      "sha256": "224c1540300fa395ad4d95cc9dd4f18a7cc400a52092bb6ad0e2a5c694c99324"
+    },
+    "assets/NIG_10_20/regret_trajectories_noisier_runners_up_10_20.png": {
+      "source": "empirical_study/NIG/NIG_10_20/results/atlas_presentation/20261120_regret/regret_trajectories_noisier_runners_up_10_20.png",
+      "sha256": "36a4c4bfbd86c0ad674e7268ea3c46f58f92170e5bb7150e504855b7de3054d9"
+    },
+    "assets/NIG_10_20/unrestricted_paired_trajectories.png": {
+      "source": "empirical_study/NIG/NIG_10_20/results/nig_multiarm_extension/20261120_R1024/unrestricted/holdout/analysis/paired_trajectories.png",
+      "sha256": "fc7676963957ca282de428696164bd5ec443e90565fa7808103fcfdcf2f8aa72"
+    },
+    "assets/NIG_10_20/unrestricted_final_regret_ecdf.png": {
+      "source": "empirical_study/NIG/NIG_10_20/results/nig_multiarm_extension/20261120_R1024/unrestricted/holdout/analysis/final_regret_ecdf.png",
+      "sha256": "75e344be0d1411d14c6407a2edf1b096046d4c8790fcb3047826736fbdf2a8a7"
+    },
+    "assets/NIG_10_20/noisier_runners_up_10_distributions.png": {
+      "source": "empirical_study/NIG/NIG_10_20/results/atlas_presentation/20261120_regret/noisier_runners_up_10_distributions.png",
+      "sha256": "83cb9351733ceade899afb63f379e03cb34220c74c2b0ebffba74093197a5b85"
+    },
+    "assets/NIG_10_20/noisier_runners_up_20_distributions.png": {
+      "source": "empirical_study/NIG/NIG_10_20/results/nig_multiarm_extension/20261120_R1024/restricted20/analysis/outcome_distributions.png",
+      "sha256": "50d52ac04931a20a0f76335f167074d03d9ff58787a409b453e3d79e2697c2cf"
+    },
+    "assets/NIG_10_20/ensemble_comparison.png": {
+      "source": "empirical_study/NIG/NIG_10_20/results/atlas_presentation/20261120_regret/ensemble_comparison.png",
+      "sha256": "ceb1e96d5569b35b5d98c57d08304dd597016e78295c1f67855a0db2f23297e3"
+    },
+    "assets/NIG_10_20/learning_and_cost.png": {
+      "source": "empirical_study/NIG/NIG_10_20/results/atlas_presentation/20261120_regret/learning_and_cost.png",
+      "sha256": "c450da755723c61f31653a279b5d88080e836cae0032b3dfcc7c93aae278608a"
+    },
+    "assets/NIG_10_20/nig_regret_by_environment.png": {
+      "source": "outputs/atlas_regret_comparisons/nig_regret_by_environment.png",
+      "sha256": "1ed8ff4126e20569a1fd9a14e3715a36072cae506dd7a66a10ecb4c525cd1abe"
+    },
+    "assets/NIG_10_20/restricted10_curves.csv.gz": {
+      "source": "empirical_study/NIG/NIG_10_20/results/nig_multiarm_extension/20261120_R1024/restricted10/analysis/curves.csv.gz",
+      "sha256": "97dd43157390fd4c54c267cd76316cc22f2783f4833f78c754721395a5c1fb13"
+    },
+    "assets/NIG_10_20/restricted20_curves.csv": {
+      "source": "empirical_study/NIG/NIG_10_20/results/nig_multiarm_extension/20261120_R1024/restricted20/analysis/curves.csv",
+      "sha256": "21f6770569ae5ed7fa333989b4158927be873ebb7d190966f04e4d463bea9705"
+    },
+    "assets/NIG_10_20/environment_comparisons.csv": {
+      "source": "empirical_study/NIG/NIG_10_20/results/nig_multiarm_extension/20261120_R1024/analysis/environment_comparisons.csv",
+      "sha256": "a278c88858d21058c0757c718dc835b9a9699cf5f8e069bcca81f665ed8159c1"
+    },
+    "assets/NIG_10_20/unrestricted_policies.csv": {
+      "source": "empirical_study/NIG/NIG_10_20/results/nig_multiarm_extension/20261120_R1024/unrestricted/holdout/analysis/policy_summary.csv",
+      "sha256": "25b53ce814ad292644e3262528fac7ff626da82dd3032e56de4379cc35473d2b"
+    },
+    "assets/NIG_10_20/unrestricted_comparisons.csv": {
+      "source": "empirical_study/NIG/NIG_10_20/results/nig_multiarm_extension/20261120_R1024/unrestricted/holdout/analysis/paired_comparisons.csv",
+      "sha256": "99a3cbe40a0044b47769b1d56e27af445b4d17886fe602a5d0034abb22351f1b"
+    },
+    "assets/NIG_10_20/noisier_runners_up_10.json": {
+      "source": "empirical_study/NIG/NIG_10_20/results/nig_multiarm_extension/20261120_R1024/restricted10/analysis/interpretation.json",
+      "sha256": "36e0fd12bc67524939945ce8d336867f9119e617b21b632b8893552153aea758"
+    },
+    "assets/NIG_10_20/noisier_runners_up_20.json": {
+      "source": "empirical_study/NIG/NIG_10_20/results/nig_multiarm_extension/20261120_R1024/restricted20/analysis/completion.json",
+      "sha256": "0cdab21fceac814cdc8da62f2c17daa23ab7c1a06528a1349c5bec70f5bf1a0d"
+    },
+    "assets/NIG_10_20/policy_summary.csv": {
+      "source": "empirical_study/NIG/NIG_10_20/results/nig_multiarm_extension/20261120_R1024/analysis/policy_summary.csv",
+      "sha256": "5f0ba2162ed1691717eb2fcfed795e6b6c0310076466732266519285539aa134"
+    },
+    "assets/NIG_10_20/paired_comparisons.csv": {
+      "source": "empirical_study/NIG/NIG_10_20/results/nig_multiarm_extension/20261120_R1024/analysis/paired_comparisons.csv",
+      "sha256": "599696ac02a8f14f1e440324ec504dd338ad82d7175f4f2e7642bdcee999c8f4"
+    },
+    "assets/NIG_10_20/computational_cost.csv": {
+      "source": "empirical_study/NIG/NIG_10_20/results/nig_multiarm_extension/20261120_R1024/analysis/computational_cost.csv",
+      "sha256": "d175aa91714f45e02b398e685d3a51f0f6e8a0f71b12ea070641fb59dec8f071"
+    },
+    "assets/NIG_10_20/merge_verification.csv": {
+      "source": "empirical_study/NIG/NIG_10_20/results/nig_multiarm_extension/20261120_R1024/analysis/merge_verification.csv",
+      "sha256": "8a5b6fa374951412d68b06854fbe05ba6c66f8c5f65d7bbc21f2697f0d3041ee"
+    },
+    "assets/NIG_10_20/merge_verification.json": {
+      "source": "empirical_study/NIG/NIG_10_20/results/nig_multiarm_extension/20261120_R1024/analysis/merge_verification.json",
+      "sha256": "321c9c0a636e0ee521d995f8aeaef502dccfb321a8b801b98bded74fb88c852d"
+    },
+    "assets/NIG_10_20/setup.json": {
+      "source": "empirical_study/NIG/NIG_10_20/results/nig_multiarm_extension/20261120_R1024/analysis/setup.json",
+      "sha256": "edde26a567272fe1fdfd9c4548bb6f654b56e354935582e34ef4e34a7f44ec53"
+    },
+    "assets/NIG_10_20/completion.json": {
+      "source": "empirical_study/NIG/NIG_10_20/results/nig_multiarm_extension/20261120_R1024/analysis/completion.json",
+      "sha256": "9019bb08f70b4d192d1cf52b301d80b225b536dd6c24edcf4be4539996618e95"
+    },
+    "assets/NIG_10_20/benchmark.json": {
+      "source": "empirical_study/NIG/NIG_10_20/results/nig_multiarm_extension/20261120_R1024/benchmark.json",
+      "sha256": "0fbddcfe75d5c7e9566d598bc9fece54b414fd110a3e216132414a92f1016f74"
+    },
+    "assets/NIG_10_20/benchmark_audit.json": {
+      "source": "empirical_study/NIG/NIG_10_20/results/nig_multiarm_extension/20261120_R1024/benchmark_audit.json",
+      "sha256": "badebb5a7913d290f4e792042a054a9cd725fe842a6e9f1150c8ed6e70e9d7e1"
+    },
+    "assets/NIG_10_20/execution_runtime.json": {
+      "source": "empirical_study/NIG/NIG_10_20/results/nig_multiarm_extension/20261120_R1024/execution_runtime.json",
+      "sha256": "9fb8a82cf2fdaa48bcc3e57cff1a7834e8c7bdf5a33d4ce6d72b662d967f079c"
+    },
+    "assets/NIG_10_20/interruption_recovery.json": {
+      "source": "empirical_study/NIG/NIG_10_20/results/nig_multiarm_extension/20261120_R1024/interruption_recovery.json",
+      "sha256": "7e9671eb07fa70c23c197d30af33235b16811eca90979c263db9236f1a49909e"
+    },
+    "assets/NIG_10_20/unrestricted_protocol.json": {
+      "source": "empirical_study/NIG/NIG_10_20/results/nig_multiarm_extension/20261120_R1024/unrestricted/holdout/protocol.json",
+      "sha256": "c9fae3c1c029a4ce365e4fc39a04b326ff4142c48e7bd04e2913634ae551f8f6"
+    },
+    "assets/NIG_10_20/restricted10_protocol.json": {
+      "source": "empirical_study/NIG/NIG_10_20/results/nig_multiarm_extension/20261120_R1024/restricted10/protocol.json",
+      "sha256": "350a1571d574a72528769027160b6df0eb3344f1126fbf6094af9456ac425345"
+    },
+    "assets/NIG_10_20/restricted20_protocol.json": {
+      "source": "empirical_study/NIG/NIG_10_20/results/nig_multiarm_extension/20261120_R1024/restricted20/protocol.json",
+      "sha256": "fab716196aaf3697ab5b915e419772a647b73f008ab9662b2c91eb7f4d4fe0c3"
+    },
+    "code/scripts/report_nig_multiarm_extension.py": {
+      "source": "scripts/report_nig_multiarm_extension.py",
+      "sha256": "0b5e3a5ae61f770e5d7fc795d0282a631a5a0436a03da3c42cc731c4ab1f4e93"
+    },
+    "code/scripts/extend_nig_multiarm.py": {
+      "source": "scripts/extend_nig_multiarm.py",
+      "sha256": "3a415a8cd47e8896b0987a3e90982e2dfaa3244cb20eb6509e342c43eed938ca"
+    },
+    "code/scripts/run_nig_appendix.py": {
+      "source": "scripts/run_nig_appendix.py",
+      "sha256": "d1fb1049eda246ef2e7a57934f434756b68633298b3284f8f269935389ef1b86"
+    },
+    "code/scripts/report_nig_appendix.py": {
+      "source": "scripts/report_nig_appendix.py",
+      "sha256": "35aa174f7674850a7ddc40d416c37d2d14613bace74d79db874265190bac643f"
+    },
+    "code/scripts/run_nig_quieter_optimum.py": {
+      "source": "scripts/run_nig_quieter_optimum.py",
+      "sha256": "af76768f78b9c510a8dcf7f6c3b0d62e4318217aa65ac7abea28a8acb40ad101"
+    },
+    "code/src/mpb/investigation/nig_quieter_optimum_report.py": {
+      "source": "src/mpb/investigation/nig_quieter_optimum_report.py",
+      "sha256": "e562dd2f91e89900fb923a526e11c42f08140a73d9e7098f13cf2adf61d5f70c"
+    },
+    "code/scripts/run_nig_quieter_optimum_confirmation.py": {
+      "source": "scripts/run_nig_quieter_optimum_confirmation.py",
+      "sha256": "747eb0545fbc3b06b81af6f6dd2ac2bfbf863d858e73d0dd4d1420a70f35f846"
+    },
+    "code/scripts/run_nig_quieter_optimum_20arms.py": {
+      "source": "scripts/run_nig_quieter_optimum_20arms.py",
+      "sha256": "b89a0269ecebfb3ed5b6e3678288558515d33e8dc3299db6195223b28496390c"
+    },
+    "code/scripts/report_nig_quieter_optimum_confirmation.py": {
+      "source": "scripts/report_nig_quieter_optimum_confirmation.py",
+      "sha256": "911b76150961b390032d860ee80db8620f84a0c52bfeb0bb30d39baa165a88a9"
+    },
+    "code/scripts/publish_nig_multiarm_extension.py": {
+      "source": "scripts/publish_nig_multiarm_extension.py",
+      "sha256": "0fa25714d5ca631d56126786191e4917eefe0a30227d5e9d30cbadb1ad675b74"
+    },
+    "code/scripts/complete_nig_multiarm_extension.py": {
+      "source": "scripts/complete_nig_multiarm_extension.py",
+      "sha256": "ef2669853747815df9dbf4f73c1ae9ff0bff2b391b50a35f78bd7ac38bcb956c"
+    },
+    "code/src/mpb/investigation/nig_multiarm_extension.py": {
+      "source": "src/mpb/investigation/nig_multiarm_extension.py",
+      "sha256": "166533f5713a2e4034c610f53eb727f65a970ab0e5209058bc2612fe4587599a"
+    },
+    "assets/NIG_prior/mean_regret.png": {
+      "source": "empirical_study/NIG/NIG_prior/results/atlas_presentation/20261120_regret/mean_regret.png",
+      "sha256": "820ab4874dd79c20e1241a10dacef708f45285038e4a7f84962c00da97857b0d"
+    },
+    "assets/NIG_prior/regret_curves.png": {
+      "source": "empirical_study/NIG/NIG_prior/results/atlas_presentation/20261120_regret/regret_curves.png",
+      "sha256": "74cf069efbd9f778774c2a896ede2f39026e4017df99e1c2d8026db42f31bcb1"
+    },
+    "assets/NIG_prior/late_failures.png": {
+      "source": "empirical_study/NIG/NIG_prior/results/atlas_presentation/20261120_regret/late_failures.png",
+      "sha256": "cf54a4bdde3aaab9ee18aa4d53b91ea31144784a2ad0945109684a2685e25989"
+    },
+    "assets/NIG_prior/identification.png": {
+      "source": "empirical_study/NIG/NIG_prior/results/atlas_presentation/20261120_regret/identification.png",
+      "sha256": "52622f76fc51a9a2095f09ef2294d68f2b4feea1559024050eaf9e77aa5185ee"
+    },
+    "assets/NIG_prior/regret_distributions.png": {
+      "source": "empirical_study/NIG/NIG_prior/results/atlas_presentation/20261120_regret/regret_distributions.png",
+      "sha256": "b63491481fd4bd7fd567eaf8eddc074aa67d9c961b998967bc3703f1f046770a"
+    },
+    "assets/NIG_prior/paired_distributions.png": {
+      "source": "empirical_study/NIG/NIG_prior/results/atlas_presentation/20261120_regret/paired_distributions.png",
+      "sha256": "1317df0880039ff59d28dbc5cd5edc12548f009e2f8d5308f0cbda648086ee9b"
+    },
+    "assets/NIG_prior/mechanism.png": {
+      "source": "empirical_study/NIG/NIG_prior/results/atlas_presentation/20261120_regret/mechanism.png",
+      "sha256": "6d2969d3b9e6fbde9ae1ffee063a50737a6f472137e6789448a0bbe9e618ee00"
+    },
+    "assets/NIG_prior/policy_summary.csv": {
+      "source": "results/nig_sufficient_prior_pilot/20261116_G50_f0p625_T20000_R128/analysis/policy_summary.csv",
+      "sha256": "a47ce517276be460866b461854420f5fd31100fda2ea1af272e00fb2a14c2248"
+    },
+    "assets/NIG_prior/paired_comparisons.csv": {
+      "source": "results/nig_sufficient_prior_pilot/20261116_G50_f0p625_T20000_R128/analysis/paired_comparisons.csv",
+      "sha256": "e2423f5972285724695120518ee738ab5c56004a6e21f9d23896be999c562bd8"
+    },
+    "assets/NIG_prior/endpoints.npz": {
+      "source": "results/nig_sufficient_prior_pilot/20261116_G50_f0p625_T20000_R128/analysis/endpoints.npz",
+      "sha256": "350cd261d8171b985d4073fd53bcd3e571b734f95f976c1e1bece2d4bc50bfc7"
+    },
+    "assets/NIG_prior/curves.npz": {
+      "source": "results/nig_sufficient_prior_pilot/20261116_G50_f0p625_T20000_R128/analysis/curves.npz",
+      "sha256": "bd5cf9d587d95395d7dd85ec3d53916bfaea5fc7da5ceb01bb14a63f35cd71c6"
+    },
+    "assets/NIG_prior/protocol.json": {
+      "source": "results/nig_sufficient_prior_pilot/20261116_G50_f0p625_T20000_R128/protocol.json",
+      "sha256": "88d58e6f8d54457be4df108f5dd4243ded0ea075eec41b5a367ad9a2131d5bf1"
+    },
+    "code/scripts/run_nig_sufficient_prior_pilot.py": {
+      "source": "scripts/run_nig_sufficient_prior_pilot.py",
+      "sha256": "c7037fe908d464ebb4e90cab34c56bade847f4a95676766e8d405206dff8431d"
+    },
+    "code/scripts/analyze_nig_sufficient_prior_pilot.py": {
+      "source": "scripts/analyze_nig_sufficient_prior_pilot.py",
+      "sha256": "1a6e7972a5d7981592ba66109b28d3dcb82fe76cfe6b6f16933fd12fe41a1155"
+    },
+    "code/scripts/validate_nig_sufficient_prior_pilot.py": {
+      "source": "scripts/validate_nig_sufficient_prior_pilot.py",
+      "sha256": "956afdaa614b80945bbf5aad94f88b5e7d4fa8c6910144df0257f7be46d453fd"
+    },
+    "code/src/mpb/investigation/nig_sufficient_prior_pilot.py": {
+      "source": "src/mpb/investigation/nig_sufficient_prior_pilot.py",
+      "sha256": "bfcb331efb0c55cbbb6b3a4c3342c66f548ef42d6b76899876b9d1b322b78010"
+    },
+    "code/src/mpb/investigation/nig_sufficient_prior_report.py": {
+      "source": "src/mpb/investigation/nig_sufficient_prior_report.py",
+      "sha256": "b227c7b0aa6bd953dce36336c20fcd667d9ee720e05c95c3e7929d43e78e874e"
+    },
+    "assets/NIG_plan_h/depth_environment_box_strip.png": {
+      "source": "empirical_study/NIG/NIG_plan_h/results/atlas_presentation/20261120_regret/depth_environment_box_strip.png",
+      "sha256": "c74537033ba1166ee2086bc289f0adcd5889bf5ffa5632abb23c7e16efcb14ad"
+    },
+    "assets/NIG_plan_h/nig_planning_depth_profiles.png": {
+      "source": "empirical_study/NIG/NIG_plan_h/results/atlas_presentation/20261120_regret/nig_planning_depth_profiles.png",
+      "sha256": "18a99d57b7b258e954e6481db9008c579d4409835c42be0349c15dff8050cb5e"
+    },
+    "assets/NIG_plan_h/regret_diagnostics.png": {
+      "source": "empirical_study/NIG/NIG_plan_h/results/atlas_presentation/20261120_regret/regret_diagnostics.png",
+      "sha256": "82f3615ed99a84544493c4e6d09f6dd884e7faac6179fb860fab3e9f85bd0632"
+    },
+    "assets/NIG_plan_h/mechanism_diagnostics.png": {
+      "source": "empirical_study/NIG/NIG_plan_h/results/atlas_presentation/20261120_regret/mechanism_diagnostics.png",
+      "sha256": "862cf6c18e1700d8c21c879a0d4218f19aaaf8928c3acb91be54ff00a300160f"
+    },
+    "assets/NIG_plan_h/paired_examples.png": {
+      "source": "empirical_study/NIG/NIG_plan_h/results/atlas_presentation/20261120_regret/paired_examples.png",
+      "sha256": "934bf569766a6956fa85a38f9572878b5b525a5f7cce9a023b11c06d9eca19fe"
+    },
+    "assets/NIG_plan_h/belief_diagnostics.png": {
+      "source": "empirical_study/NIG/NIG_plan_h/results/atlas_presentation/20261120_regret/belief_diagnostics.png",
+      "sha256": "78000201524223e593b4e5dfeded78825037b4f0258d916007459076b673b71b"
+    },
+    "assets/NIG_plan_h/duration_effects.png": {
+      "source": "empirical_study/NIG/NIG_plan_h/results/atlas_presentation/20261120_regret/duration_effects.png",
+      "sha256": "b85c21f2429ff02a6c1fb3b07c438c26a59d24d5b131540a117531cb360ba3c9"
+    },
+    "assets/NIG_plan_h/equal_variance_gap_profiles.png": {
+      "source": "empirical_study/NIG/NIG_plan_h/results/atlas_presentation/20261120_regret/equal_variance_gap_profiles.png",
+      "sha256": "f4ebf5ff02bf2db149fb484a44f68d9bebb51608f9a71f4506c64fd045958e8f"
+    },
+    "assets/NIG_plan_h/equal_variance_cost_and_tail.png": {
+      "source": "empirical_study/NIG/NIG_plan_h/results/atlas_presentation/20261120_regret/equal_variance_cost_and_tail.png",
+      "sha256": "08dfbf9bd6f7756413be306fb6056f842115b3dc3d49e0ae23d21a5215998fc4"
+    },
+    "assets/NIG_plan_h/environment_depth_effects.csv": {
+      "source": "empirical_study/NIG/NIG_plan_h/results/nig_depth_long/20261119_T200000_R1024/analysis/environment_depth_effects.csv",
+      "sha256": "ee582a8f905ae78fe0e6611893930762f3bcf0053ea2955478b3c365b2e01a6c"
+    },
+    "assets/NIG_plan_h/region_policy_summary.csv": {
+      "source": "empirical_study/NIG/NIG_plan_h/results/nig_depth_long/20261119_T200000_R1024/analysis/region_policy_summary.csv",
+      "sha256": "50626e6ad9a59ffcc0ca3d85df8822ab4d104f75a2aaf587e7b14d9bd15c0cdf"
+    },
+    "assets/NIG_plan_h/region_comparisons.csv": {
+      "source": "empirical_study/NIG/NIG_plan_h/results/nig_depth_long/20261119_T200000_R1024/analysis/region_comparisons.csv",
+      "sha256": "40d0a7276b01c04726412e5c5d8e0526ba4e2296095d8d6c815742724919e59f"
+    },
+    "assets/NIG_plan_h/protocol.json": {
+      "source": "empirical_study/NIG/NIG_plan_h/results/nig_depth_long/20261119_T200000_R1024/protocol.json",
+      "sha256": "5152fea4104a33c34b9b7c5ceca4051d10c9532a36fc1f2fbd0a6d7feca1aa50"
+    },
+    "assets/NIG_plan_h/first_switch_summary.csv": {
+      "source": "empirical_study/NIG/NIG_plan_h/results/nig_depth_long/20261119_T200000_R1024/analysis/first_switch_summary.csv",
+      "sha256": "4a798810ac9b66b0f3711bd589023e9133187ca3db919b03a1898d3a1853258f"
+    },
+    "assets/NIG_plan_h/recovery_summary.csv": {
+      "source": "empirical_study/NIG/NIG_plan_h/results/nig_depth_long/20261119_T200000_R1024/analysis/recovery_summary.csv",
+      "sha256": "2caba74e8fa9d0f6dd7672fa15ee5d776c635b9f54981bab4b12f9a3760ebb13"
+    },
+    "assets/NIG_plan_h/policy_summary.csv": {
+      "source": "empirical_study/NIG/NIG_plan_h/results/nig_depth_long/20261119_T200000_R1024/analysis/summary.csv",
+      "sha256": "de72d40b56d54c5315c3d6a0165b0900ff4a543fc8271f6b776d1be4242187d4"
+    },
+    "assets/NIG_plan_h/cell_comparisons.csv": {
+      "source": "empirical_study/NIG/NIG_plan_h/results/nig_depth_long/20261119_T200000_R1024/analysis/cell_comparisons.csv",
+      "sha256": "b3993fa43c33fcecdabab67a4339be6e52469e6ddc8fe87bd6ef66540f9d2b50"
+    },
+    "assets/NIG_plan_h/long_horizon_setup.json": {
+      "source": "empirical_study/NIG/NIG_plan_h/results/nig_depth_long/20261119_T200000_R1024/analysis/setup.json",
+      "sha256": "503e50496665caf85b8b00687c3edd749e8be19cebcc34b0da380470f0511863"
+    },
+    "assets/NIG_plan_h/progress.json": {
+      "source": "empirical_study/NIG/NIG_plan_h/results/nig_depth_long/20261119_T200000_R1024/evaluation/progress.json",
+      "sha256": "05745d24b9900d2a8598e58af7c60805bd940a14c10fe2d9ade5d7d6d256b9a0"
+    },
+    "assets/NIG_plan_h/completion.json": {
+      "source": "empirical_study/NIG/NIG_plan_h/results/nig_depth_long/20261119_T200000_R1024/analysis/completion.json",
+      "sha256": "3e4a3b7ace08ef685c3e33aee4ea3b2762e1a05f3150dd30e3f820f057833701"
+    },
+    "assets/NIG_plan_h/regret_samples.npz": {
+      "source": "empirical_study/NIG/NIG_plan_h/results/nig_depth_long/20261119_T200000_R1024/analysis/regret_samples.npz",
+      "sha256": "39a6bd3b006ee933db92d6f49093bf63a7da5ec5f495f4f59f0d4aab5ae3ef97"
+    },
+    "code/scripts/report_nig_depth_long.py": {
+      "source": "scripts/report_nig_depth_long.py",
+      "sha256": "d7cf44056969087890fee4bf59907e524b8528b0a9e60fbc15185fdfc57536df"
+    },
+    "code/scripts/run_nig_depth_long.py": {
+      "source": "scripts/run_nig_depth_long.py",
+      "sha256": "7b07b87d3e19615358e5647824a202919059a3a76c7cfe27f1e8fe7d27948f78"
+    },
+    "code/src/mpb/investigation/nig_depth_long.py": {
+      "source": "src/mpb/investigation/nig_depth_long.py",
+      "sha256": "c0a371c85d400b60f0a3c78b0ec89b0092a8fcede0ef0cc630756c7c32756a22"
+    },
+    "code/scripts/run_nig_depth5_grid81.py": {
+      "source": "scripts/run_nig_depth5_grid81.py",
+      "sha256": "90bc0dbbf9bc503b8b291fce5f6df954b57ff389b4cf0fa2ab867f50ebd4f764"
+    },
+    "code/src/mpb/investigation/nig_depth5_grid81_report.py": {
+      "source": "src/mpb/investigation/nig_depth5_grid81_report.py",
+      "sha256": "975ada4c7b3b6683dab8fb6c532e4a37b284013690457008d4077f531737197d"
+    },
+    "code/scripts/run_nig_depth3_grid81.py": {
+      "source": "scripts/run_nig_depth3_grid81.py",
+      "sha256": "5c218a3dff1873d94d136240197a2367b29141cb54fafbb59ea96991641ccf48"
+    },
+    "code/scripts/report_nig_depth3_grid81.py": {
+      "source": "scripts/report_nig_depth3_grid81.py",
+      "sha256": "e534c0ff32b62914e719ea385997146a05c5a217126c77785d8aec8cc90abc0f"
+    },
+    "code/scripts/run_nig_depth10_grid81.py": {
+      "source": "scripts/run_nig_depth10_grid81.py",
+      "sha256": "05955588396444c0d24a358aa14c6c160f749d3354e3c5e208edf6df99bb8c19"
+    },
+    "code/scripts/report_nig_depth10_grid81.py": {
+      "source": "scripts/report_nig_depth10_grid81.py",
+      "sha256": "d47e07a90796ccbf15d590cf1262be27ac2c0720416300041f5386efce1fb902"
+    },
+    "code/scripts/plot_nig_depth_profiles.py": {
+      "source": "scripts/plot_nig_depth_profiles.py",
+      "sha256": "9f3424ab7fea203da83e82cf59016b1e125c8a1413359081293db7d610f380bd"
+    },
+    "code/scripts/audit_nig_depth10_first_switch.py": {
+      "source": "scripts/audit_nig_depth10_first_switch.py",
+      "sha256": "e833342f70a5b578341a4573e8dbfa3ed489a4671b781ff1a9f3b6bed5dc0ec7"
+    },
+    "code/scripts/run_nig_equal_variance_extension.py": {
+      "source": "scripts/run_nig_equal_variance_extension.py",
+      "sha256": "bba14f771495d6a42faa95721e0f3a866e41fa21dd61a10562dae05e1e44dde9"
+    },
+    "code/scripts/report_nig_equal_variance_extension.py": {
+      "source": "scripts/report_nig_equal_variance_extension.py",
+      "sha256": "bc88611fac589baa0416d084d2ea9d0433dadb7153309cac69c0a807408e2a1d"
+    },
+    "code/scripts/publish_nig_depth_long.py": {
+      "source": "scripts/publish_nig_depth_long.py",
+      "sha256": "f43d93455e160c067957f9b9eb966f4550ab159e99894c15423a379aa28fe243"
+    },
+    "code/src/mpb/nig/convex_depth_dp_native.py": {
+      "source": "src/mpb/nig/convex_depth_dp_native.py",
+      "sha256": "33d1a6847b3fd7161ca07b20742c7408a0e4be9779bbcd9a676051c2a3c49a47"
+    },
+    "code/src/mpb/nig/native/convex_depth_dp_study.cpp": {
+      "source": "src/mpb/nig/native/convex_depth_dp_study.cpp",
+      "sha256": "0707193bad26511af275b8278a05915f561a995e840160a9b5377acbd75798f8"
+    },
+    "assets/NIG_exploration_extensions/NIG_variance_prior_R1024.png": {
+      "source": "empirical_study/NIG/NIG_exploration_extensions/results/atlas_presentation/20261120_regret/NIG_variance_prior_R1024.png",
+      "sha256": "5049cc6a8722b553c9a3210ecfcc1f5d0b6be07649835d0da3c13359a1d3457a"
+    },
+    "assets/NIG_exploration_extensions/NIG_floor_and_noise_R1024.png": {
+      "source": "empirical_study/NIG/NIG_exploration_extensions/results/atlas_presentation/20261120_regret/NIG_floor_and_noise_R1024.png",
+      "sha256": "e230105f53c428ae32954e650a16fd6061d738be450aa8bdb9b5fed157025c05"
+    },
+    "assets/NIG_exploration_extensions/selected_prior_box_strip.png": {
+      "source": "empirical_study/NIG/NIG_exploration_extensions/results/atlas_presentation/20261120_regret/selected_prior_box_strip.png",
+      "sha256": "f6c2aa4bdfb681c97f19679de3340f8d7cffdebb918669cae1a7bce9ce8638b3"
+    },
+    "assets/NIG_exploration_extensions/variance_prior_regret_curves.png": {
+      "source": "empirical_study/NIG/NIG_exploration_extensions/results/atlas_presentation/20261120_regret/variance_prior_regret_curves.png",
+      "sha256": "0fa61a438ba7d79e4852a9470e564c6c9c9d3f6ffa2673f117e60db4b65b5c57"
+    },
+    "assets/NIG_exploration_extensions/variance_prior_regret_difference_curves.png": {
+      "source": "empirical_study/NIG/NIG_exploration_extensions/results/atlas_presentation/20261120_regret/variance_prior_regret_difference_curves.png",
+      "sha256": "19ce6ef580944c1b248ba7d7b941a643bb08c62bff302df98d459e5c4be51851"
+    },
+    "assets/NIG_exploration_extensions/variance_prior_regret_distributions.png": {
+      "source": "empirical_study/NIG/NIG_exploration_extensions/results/atlas_presentation/20261120_regret/variance_prior_regret_distributions.png",
+      "sha256": "b0153ea312d6694ecba495c236c08785686ee6e93ee9771d29491c05990f4198"
+    },
+    "assets/NIG_exploration_extensions/variance_prior_paired_distributions.png": {
+      "source": "empirical_study/NIG/NIG_exploration_extensions/results/atlas_presentation/20261120_regret/variance_prior_paired_distributions.png",
+      "sha256": "2d911bd53b4228134c6c70f1db568b6269c794103827e6353bcf13ffccdb2fb0"
+    },
+    "assets/NIG_exploration_extensions/variance_prior_identification.png": {
+      "source": "empirical_study/NIG/NIG_exploration_extensions/results/atlas_presentation/20261120_regret/variance_prior_identification.png",
+      "sha256": "54481a074c4031b2603cb03352f8fd1c1572b4eb3af190d2e9e2da56715a6ae2"
+    },
+    "assets/NIG_exploration_extensions/variance_prior_mechanism.png": {
+      "source": "empirical_study/NIG/NIG_exploration_extensions/results/atlas_presentation/20261120_regret/variance_prior_mechanism.png",
+      "sha256": "f2a6d917c49afd825942bb15eb7d7e6c74dad8ef3e8eda59cbaf6498cf9e0650"
+    },
+    "assets/NIG_exploration_extensions/floor_disaggregated.png": {
+      "source": "empirical_study/NIG/NIG_exploration_extensions/results/atlas_presentation/20261120_regret/floor_disaggregated.png",
+      "sha256": "26d979d61b3ecc451376098c6ff7e24c650efc0ee9485c044c0fe59dede37dc9"
+    },
+    "assets/NIG_exploration_extensions/floor_threshold_regret_curves.png": {
+      "source": "empirical_study/NIG/NIG_exploration_extensions/results/atlas_presentation/20261120_regret/floor_threshold_regret_curves.png",
+      "sha256": "04c043a47342c12ccc52ca0a4ce4782ef2ec9fe70893b66b9bf8ba32eb08a0fd"
+    },
+    "assets/NIG_exploration_extensions/floor_threshold_regret_difference_curves.png": {
+      "source": "empirical_study/NIG/NIG_exploration_extensions/results/atlas_presentation/20261120_regret/floor_threshold_regret_difference_curves.png",
+      "sha256": "2685db691ac0b949fe1b0c4bdbee959fe8f2a025439f333c5d3a16c66336fbbe"
+    },
+    "assets/NIG_exploration_extensions/floor_threshold_regret_distributions.png": {
+      "source": "empirical_study/NIG/NIG_exploration_extensions/results/atlas_presentation/20261120_regret/floor_threshold_regret_distributions.png",
+      "sha256": "711b874decc53fff84ac20f7dcd7cca6562858e0c3c72c8e1ec2c119d8b292f7"
+    },
+    "assets/NIG_exploration_extensions/floor_threshold_paired_distributions.png": {
+      "source": "empirical_study/NIG/NIG_exploration_extensions/results/atlas_presentation/20261120_regret/floor_threshold_paired_distributions.png",
+      "sha256": "1e91b8184a100acdf5b42d57ecfc8b2be8afcdb98e3b729663425a16cf6ce55e"
+    },
+    "assets/NIG_exploration_extensions/floor_threshold_identification.png": {
+      "source": "empirical_study/NIG/NIG_exploration_extensions/results/atlas_presentation/20261120_regret/floor_threshold_identification.png",
+      "sha256": "422b8731b033e57354b0c6389feab3d7f1325776746840a4be8d51fc6de2b679"
+    },
+    "assets/NIG_exploration_extensions/floor_threshold_mechanism.png": {
+      "source": "empirical_study/NIG/NIG_exploration_extensions/results/atlas_presentation/20261120_regret/floor_threshold_mechanism.png",
+      "sha256": "bede82bf0aa02c29f0611be73cfe77cb5023809769b0a60ebc3b25765627f2ea"
+    },
+    "assets/NIG_exploration_extensions/variance_assignment_regret_curves.png": {
+      "source": "empirical_study/NIG/NIG_exploration_extensions/results/atlas_presentation/20261120_regret/variance_assignment_regret_curves.png",
+      "sha256": "f29b5d2b0e89237e1f35bcd6fe48e20829bb74fbda29d268b8f3111ba815ffa0"
+    },
+    "assets/NIG_exploration_extensions/variance_assignment_regret_difference_curves.png": {
+      "source": "empirical_study/NIG/NIG_exploration_extensions/results/atlas_presentation/20261120_regret/variance_assignment_regret_difference_curves.png",
+      "sha256": "046cb7eeb4284cbf6a84d5352aed3be4d4dc701e6f1e5c97ec93cd9309a47048"
+    },
+    "assets/NIG_exploration_extensions/variance_assignment_regret_distributions.png": {
+      "source": "empirical_study/NIG/NIG_exploration_extensions/results/atlas_presentation/20261120_regret/variance_assignment_regret_distributions.png",
+      "sha256": "566f215cacea6b8dfd49c71ce2a300e2ba2ed9afed0d7be245375140416460ed"
+    },
+    "assets/NIG_exploration_extensions/variance_assignment_paired_distributions.png": {
+      "source": "empirical_study/NIG/NIG_exploration_extensions/results/atlas_presentation/20261120_regret/variance_assignment_paired_distributions.png",
+      "sha256": "ff2f49f7fd25e24b879eb1c28669f71eda62aca903602be04bf85d4c28b12e74"
+    },
+    "assets/NIG_exploration_extensions/variance_assignment_identification.png": {
+      "source": "empirical_study/NIG/NIG_exploration_extensions/results/atlas_presentation/20261120_regret/variance_assignment_identification.png",
+      "sha256": "305521dfbe52a443926f10c248176c3da252f4e79f2c1870a55c5cb2d26f5f72"
+    },
+    "assets/NIG_exploration_extensions/variance_assignment_mechanism.png": {
+      "source": "empirical_study/NIG/NIG_exploration_extensions/results/atlas_presentation/20261120_regret/variance_assignment_mechanism.png",
+      "sha256": "f3b07329ed9e073ad8237624076f8bc55b87dc43b32a2491baa79efb6d69e423"
+    },
+    "assets/NIG_exploration_extensions/NIG_selected_cases.csv": {
+      "source": "empirical_study/NIG/NIG_exploration_extensions/manuscript/NIG_selected_cases.csv",
+      "sha256": "6a25c982fb871498c3b234d4e2b4eb0985f7cfd2a6a2ae1f0509597a40bfe2b1"
+    },
+    "assets/NIG_exploration_extensions/variance_assignment_endpoints.npz": {
+      "source": "results/nig_exploration_extensions/20261116_T20000_R1024_fresh/variance_assignment/analysis/endpoints.npz",
+      "sha256": "b64616b257d7022df2ecf385f38fe181777c10c2b6b8983a6b0af74903cba9d2"
+    },
+    "assets/NIG_exploration_extensions/floor_threshold_endpoints.npz": {
+      "source": "results/nig_exploration_extensions/20261116_T20000_R1024_fresh/floor_threshold/analysis/endpoints.npz",
+      "sha256": "ebd3c5861373fac43439326c2ed0298828ce239a9df545a5ee7fca95d2ddbecf"
+    },
+    "assets/NIG_exploration_extensions/variance_assignment_protocol.json": {
+      "source": "results/nig_exploration_extensions/20261116_T20000_R1024_fresh/variance_assignment/protocol.json",
+      "sha256": "37b1df04c18daac35048be982af0f88fe1dc1124b9d545ae8f62e8595c13e60f"
+    },
+    "assets/NIG_exploration_extensions/floor_threshold_protocol.json": {
+      "source": "results/nig_exploration_extensions/20261116_T20000_R1024_fresh/floor_threshold/protocol.json",
+      "sha256": "8779132b3ba9f323dc63bd432ed7b0151b42305c2c8201bd573745cd37916bc4"
+    },
+    "assets/NIG_exploration_extensions/variance_prior_policy_summary.csv": {
+      "source": "results/nig_exploration_extensions/20261116_T20000_R1024_fresh/variance_prior/analysis/policy_summary.csv",
+      "sha256": "0b8a3c980d91ab2b2db0fafeb61361793b42c288893ebd44d3d04e91891b02bf"
+    },
+    "assets/NIG_exploration_extensions/variance_prior_paired_comparisons.csv": {
+      "source": "results/nig_exploration_extensions/20261116_T20000_R1024_fresh/variance_prior/analysis/paired_comparisons.csv",
+      "sha256": "e27123d64ec7525af6570281ee60ae5f1aa226f3c230e835e95dc82f827be278"
+    },
+    "assets/NIG_exploration_extensions/variance_prior_interpretation.json": {
+      "source": "results/nig_exploration_extensions/20261116_T20000_R1024_fresh/variance_prior/analysis/interpretation.json",
+      "sha256": "dd96b563673f7d7c401c731aa24e7d3c6c90919d3ea86d9e1417f50cb947da06"
+    },
+    "assets/NIG_exploration_extensions/variance_prior_protocol.json": {
+      "source": "results/nig_exploration_extensions/20261116_T20000_R1024_fresh/variance_prior/protocol.json",
+      "sha256": "ac080bbea1652c95458276862dbc14b5311f9cb23c4b35f8a7f180f7ff4ab29c"
+    },
+    "assets/NIG_exploration_extensions/floor_threshold_policy_summary.csv": {
+      "source": "results/nig_exploration_extensions/20261116_T20000_R1024_fresh/floor_threshold/analysis/policy_summary.csv",
+      "sha256": "243ac58f5b1a30eae0f65b9d63ac5c33d1b54e64d05a31509ec2256f2fc18393"
+    },
+    "assets/NIG_exploration_extensions/floor_threshold_paired_comparisons.csv": {
+      "source": "results/nig_exploration_extensions/20261116_T20000_R1024_fresh/floor_threshold/analysis/paired_comparisons.csv",
+      "sha256": "ea6b4ad9ab98222e353080b6fdd18f9aa51c3a3ef3fdbb5ddcfe18efb3d284ea"
+    },
+    "assets/NIG_exploration_extensions/floor_threshold_interpretation.json": {
+      "source": "results/nig_exploration_extensions/20261116_T20000_R1024_fresh/floor_threshold/analysis/interpretation.json",
+      "sha256": "1eb550f9bc7e1731a5b14fa71e95727a36235584516f7ed6cec542e81f25dba7"
+    },
+    "assets/NIG_exploration_extensions/variance_assignment_policy_summary.csv": {
+      "source": "results/nig_exploration_extensions/20261116_T20000_R1024_fresh/variance_assignment/analysis/policy_summary.csv",
+      "sha256": "d5e701a252189e5dd4fa61bdbe380cc97e56519c88f1226bae3e028b0d9fef0e"
+    },
+    "assets/NIG_exploration_extensions/variance_assignment_paired_comparisons.csv": {
+      "source": "results/nig_exploration_extensions/20261116_T20000_R1024_fresh/variance_assignment/analysis/paired_comparisons.csv",
+      "sha256": "1cd2802c84a12f1ee328cdf36b7eb95df8023fa48d20d259a7129fd649ed7069"
+    },
+    "assets/NIG_exploration_extensions/variance_assignment_interpretation.json": {
+      "source": "results/nig_exploration_extensions/20261116_T20000_R1024_fresh/variance_assignment/analysis/interpretation.json",
+      "sha256": "359ba0d59a85c1a477fbe2820e2419da0dfddbcce3f29b659ec1921ab84a19a2"
+    },
+    "assets/NIG_exploration_extensions/floor_aggregates.csv": {
+      "source": "results/nig_exploration_extensions/20261116_T20000_R1024_fresh/publication/floor_aggregates.csv",
+      "sha256": "81b5727ae3e552db2f10bfe937553050235c4d2ef4452626e88e140bed2305ec"
+    },
+    "assets/NIG_exploration_extensions/floor_paired_reductions.csv": {
+      "source": "results/nig_exploration_extensions/20261116_T20000_R1024_fresh/publication/floor_paired_reductions.csv",
+      "sha256": "3b5d6492f93eb806b643616a65c4e353d567e64feb23326eb8da7322970b9ee0"
+    },
+    "assets/NIG_exploration_extensions/completion.json": {
+      "source": "results/nig_exploration_extensions/20261116_T20000_R1024_fresh/completion.json",
+      "sha256": "046fa2b939b829588c9f2c402c58606dba1ae2a961d4856acbb68c055db40d71"
+    },
+    "assets/NIG_exploration_extensions/figure_sources.json": {
+      "source": "empirical_study/NIG/NIG_exploration_extensions/results/atlas_figures/figure_sources.json",
+      "sha256": "acd5222dda031a124ae4a30cf32d8e03de2e8fc601f9182fefaefe837a366d63"
+    },
+    "assets/NIG_exploration_extensions/variance_prior_endpoints.npz": {
+      "source": "results/nig_exploration_extensions/20261116_T20000_R1024_fresh/variance_prior/analysis/endpoints.npz",
+      "sha256": "1a5976c868ca07296f15f1398e490d61ad5bb3dcd61c7e92ca4e055b23c41a64"
+    },
+    "code/scripts/write_nig_combined_subsection.py": {
+      "source": "scripts/write_nig_combined_subsection.py",
+      "sha256": "ae98e712a7297b6ad5d9e8479e40f6c3fc86093eda73e3612bc0fe55f3718044"
+    },
+    "code/scripts/run_nig_extensions_confirmation.py": {
+      "source": "scripts/run_nig_extensions_confirmation.py",
+      "sha256": "9f13ccfe293178e48c4d017a8292d79bc59c5c4433d2348707e016402f4bfa07"
+    },
+    "code/scripts/run_nig_exploration_extensions.py": {
+      "source": "scripts/run_nig_exploration_extensions.py",
+      "sha256": "40239e4577c0205ddab3d2dace1489cb1efab0d1a75a541ca888f54b54997a50"
+    },
+    "code/scripts/analyze_nig_exploration_extensions.py": {
+      "source": "scripts/analyze_nig_exploration_extensions.py",
+      "sha256": "4e8ade0e07fb961012d4f2b8b7e1794c877030a64b0b37be76527d9639e21385"
+    },
+    "code/scripts/validate_nig_exploration_extensions.py": {
+      "source": "scripts/validate_nig_exploration_extensions.py",
+      "sha256": "c521982215aa49873afce1204af95f2be8b5e7e97071b675f534574ab25bb461"
+    },
+    "code/scripts/interpret_nig_exploration_extensions.py": {
+      "source": "scripts/interpret_nig_exploration_extensions.py",
+      "sha256": "461818e1b00c31163de84d024d4c20374d71c1d6c66631060c3e3afe2e841345"
+    },
+    "code/src/mpb/investigation/nig_exploration_extensions.py": {
+      "source": "src/mpb/investigation/nig_exploration_extensions.py",
+      "sha256": "dbbb78883c2fe96164ac8ecf46e4a5ce4bb621ce89f261d295f1651c5329cd6e"
+    },
+    "code/src/mpb/investigation/nig_extensions_confirmation.py": {
+      "source": "src/mpb/investigation/nig_extensions_confirmation.py",
+      "sha256": "3134f297ea6f33f850ad3ccbdd1102721bf6b15bce91e8e768ffd1376eb96a1e"
+    },
+    "assets/BB_arm_count/arm_count_regret.png": {
+      "source": "results/arm_count_benchmark/20261125_T20000/BB/analysis/arm_count_regret.png",
+      "sha256": "6a83aac7fabc51900bdf392708a2e67b19462d7953a44743fa4d0564a5db1b95"
+    },
+    "assets/BB_arm_count/outcome_distributions.png": {
+      "source": "results/arm_count_benchmark/20261125_T20000/BB/analysis/outcome_distributions.png",
+      "sha256": "182a45d878a6e080582a23d0699a87c1e08b18bdcd1be36040f5e7c32d4f99e2"
+    },
+    "assets/BB_arm_count/regret_trajectories.png": {
+      "source": "results/arm_count_benchmark/20261125_T20000/BB/analysis/regret_trajectories.png",
+      "sha256": "9224fc6898fa9c96f675e59d7befa470558f2d99afd694c07c6fc47e044bbc2d"
+    },
+    "assets/BB_arm_count/mpb_replay.png": {
+      "source": "results/arm_count_benchmark/20261125_T20000/BB/analysis/mpb_replay.png",
+      "sha256": "1781f978f5cf4a164c8d4b369989fb3820032fde261ff983fdb230a1752eb832"
+    },
+    "assets/BB_arm_count/policy_summary.csv": {
+      "source": "results/arm_count_benchmark/20261125_T20000/BB/analysis/policy_summary.csv",
+      "sha256": "50467a5afc04b94b633245fb165b62879a4de35756c18d372cf13ca806c5115c"
+    },
+    "assets/BB_arm_count/paired_differences.csv": {
+      "source": "results/arm_count_benchmark/20261125_T20000/BB/analysis/paired_differences.csv",
+      "sha256": "bc9012e03ccacfeb7c45396a5edc6e102852ab2b07e34a16b5cacace7327fadf"
+    },
+    "assets/BB_arm_count/environment_effects.csv": {
+      "source": "results/arm_count_benchmark/20261125_T20000/BB/analysis/environment_effects.csv",
+      "sha256": "11e92442f30d1271a848126740b47a218eaf966686287ebd12de265b66810ea0"
+    },
+    "assets/BB_arm_count/trajectories.csv": {
+      "source": "results/arm_count_benchmark/20261125_T20000/BB/analysis/trajectories.csv",
+      "sha256": "6aa6d868190eea1af4c3c549cd8c2dad20b9738436e365707f25f2705ee14dd5"
+    },
+    "assets/BB_arm_count/mpb_mechanism.csv": {
+      "source": "results/arm_count_benchmark/20261125_T20000/BB/analysis/mpb_mechanism.csv",
+      "sha256": "9561dbdae8926bebbb224f7384767c3a81bddc14d42e029c02a856627015513d"
+    },
+    "assets/BB_arm_count/mpb_replay.csv": {
+      "source": "results/arm_count_benchmark/20261125_T20000/BB/analysis/mpb_replay.csv",
+      "sha256": "adc53408deb46d3c79eea77a15fd17571a40890231e583b70a224d63d4a450be"
+    },
+    "assets/BB_arm_count/protocol.json": {
+      "source": "results/arm_count_benchmark/20261125_T20000/BB/protocol.json",
+      "sha256": "2bb9f4ad953d089be392e9334dfff5e814222a2e3d7369ed1e330aec4a86fe01"
+    },
+    "code/scripts/run_arm_count_benchmark.py": {
+      "source": "scripts/run_arm_count_benchmark.py",
+      "sha256": "228971a3114bd5393dd316873620a314ee99c303f5f6595b470cc9266978116c"
+    },
+    "code/scripts/report_arm_count_benchmark.py": {
+      "source": "scripts/report_arm_count_benchmark.py",
+      "sha256": "b58562621bd3473cd448b93bbf7f4f88fd320e36fa1287c2f5c6c4a8a6c7bfa7"
+    },
+    "code/src/mpb/bb/native/arm_count_baselines.cpp": {
+      "source": "src/mpb/bb/native/arm_count_baselines.cpp",
+      "sha256": "ee5594bab26ed793e611d00c3346dccea468ea10e3969b127fbaee28006db06a"
+    },
+    "assets/NIG_arm_count/arm_count_regret.png": {
+      "source": "results/arm_count_benchmark/20261125_T20000/NIG/analysis/arm_count_regret.png",
+      "sha256": "2799cd94b27858abffafde57277b60b9aaefdf56ed4c0d6f2d0111289aed18a4"
+    },
+    "assets/NIG_arm_count/outcome_distributions.png": {
+      "source": "results/arm_count_benchmark/20261125_T20000/NIG/analysis/outcome_distributions.png",
+      "sha256": "9a8fc81d40d13df24b49ac3ed19ffaadaf8bbe68c5e0ce488585de803cadae71"
+    },
+    "assets/NIG_arm_count/regret_trajectories.png": {
+      "source": "results/arm_count_benchmark/20261125_T20000/NIG/analysis/regret_trajectories.png",
+      "sha256": "23f2057a9fdc2a0922711efa61dabd2e3fe808c28c65aca492b73254c8d8e8a7"
+    },
+    "assets/NIG_arm_count/mpb_replay.png": {
+      "source": "results/arm_count_benchmark/20261125_T20000/NIG/analysis/mpb_replay.png",
+      "sha256": "42f0621a7943eae518809a96d294580e3c3c9572330af7213e9bdf06043d4208"
+    },
+    "assets/NIG_arm_count/policy_summary.csv": {
+      "source": "results/arm_count_benchmark/20261125_T20000/NIG/analysis/policy_summary.csv",
+      "sha256": "706c323409a72e70d34803ef2c2e9a5514058f6e944d3698b256c35c73c2529b"
+    },
+    "assets/NIG_arm_count/paired_differences.csv": {
+      "source": "results/arm_count_benchmark/20261125_T20000/NIG/analysis/paired_differences.csv",
+      "sha256": "4aee84cff610111bc6032250ec55b85f3a97eeb1f26e13d3753ececac72e5fa2"
+    },
+    "assets/NIG_arm_count/protocol.json": {
+      "source": "results/arm_count_benchmark/20261125_T20000/NIG/protocol.json",
+      "sha256": "657c52ee78234336857ce0eaed02818504f125c871bb8066a40760a28b0d4693"
+    },
+    "assets/NIG_arm_count/environment_effects.csv": {
+      "source": "results/arm_count_benchmark/20261125_T20000/NIG/analysis/environment_effects.csv",
+      "sha256": "a49da76558558f010ae1f84a784ce65dd52af78beaf89c8a28946762419604ec"
+    },
+    "assets/NIG_arm_count/trajectories.csv": {
+      "source": "results/arm_count_benchmark/20261125_T20000/NIG/analysis/trajectories.csv",
+      "sha256": "47bb410ba8758537970ea6a50634c30a84e6863d31b5b5dce214d51fcedf89d9"
+    },
+    "assets/NIG_arm_count/mpb_mechanism.csv": {
+      "source": "results/arm_count_benchmark/20261125_T20000/NIG/analysis/mpb_mechanism.csv",
+      "sha256": "70d7672d524390f75a8d059da897a9b82854204f4bed9a7e9f3ac9c355c8f988"
+    },
+    "assets/NIG_arm_count/mpb_replay.csv": {
+      "source": "results/arm_count_benchmark/20261125_T20000/NIG/analysis/mpb_replay.csv",
+      "sha256": "4c00d917c391769b9bdfb423269a95386774e6eec8988fcbc79b3726350724b7"
+    },
+    "code/src/mpb/nig/native/arm_count_baselines.cpp": {
+      "source": "src/mpb/nig/native/arm_count_baselines.cpp",
+      "sha256": "ca9fc845eb6f234a75f1522a47037dc002638687a1737439aac0443c42836af1"
+    },
+    "assets/NIG_late_depth/nig_late_depth20_journal.png": {
+      "source": "outputs/journal_empirical_figures/nig_late_depth20_journal.png",
+      "sha256": "e8a5931ff12aec6d0ad442f8edb1b79174434ed6ba6d06b76c383262e3dc6468"
+    },
+    "assets/NIG_late_depth/nig_late_depth_objective.png": {
+      "source": "outputs/journal_empirical_figures/nig_late_depth_objective.png",
+      "sha256": "90054d3c2f35ba4254767b60704677db7ae00380e40cc3b5bcf368d7c5b54155"
+    },
+    "assets/NIG_late_depth/nig_late_depth_scores.png": {
+      "source": "outputs/journal_empirical_figures/nig_late_depth_scores.png",
+      "sha256": "47094dcdd8d78722fa3052a5d2d3a254f070f276991ebe8cf4fda074c250a7b5"
+    },
+    "assets/NIG_late_depth/late_depth20.png": {
+      "source": "empirical_study/NIG/NIG_plan_h/results/nig_late_depth20/20261125/late_depth20.png",
+      "sha256": "a0da975cc0f282d1ef8e4fd53f7fa4ec9f3e6422c4b827f7ac231047bee39a0f"
+    },
+    "assets/NIG_late_depth/summary.csv": {
+      "source": "empirical_study/NIG/NIG_plan_h/results/nig_late_depth20/20261125/summary.csv",
+      "sha256": "b80b27acfa7a7e28d7918362de4a103e9d7542ccd3c7568d4555fd996d8ddf86"
+    },
+    "assets/NIG_late_depth/switches.csv": {
+      "source": "empirical_study/NIG/NIG_plan_h/results/nig_late_depth20/20261125/switches.csv",
+      "sha256": "8ce890eea18d387fb2115e262d9181b7b35643f4c917e442e20349ee80eea0df"
+    },
+    "assets/NIG_late_depth/checkpoint_states.csv.gz": {
+      "source": "empirical_study/NIG/NIG_plan_h/results/nig_late_depth20/20261125/checkpoint_states.csv.gz",
+      "sha256": "c977f7b5356d384b7b48e925b1aad716c628ffa3fd8a84d3b42595c216f06cdc"
+    },
+    "assets/NIG_late_depth/example_state.json": {
+      "source": "empirical_study/NIG/NIG_plan_h/results/nig_late_depth20/20261125/example_state.json",
+      "sha256": "59f44013ec871eb0d851c442ba1e10744d5b6100f0070a15c4517c36609eefbd"
+    },
+    "assets/NIG_late_depth/example_plans.csv": {
+      "source": "empirical_study/NIG/NIG_plan_h/results/nig_late_depth20/20261125/example_plans.csv",
+      "sha256": "20f03b72dcdacc46622c65790d787f2786354d18d991cba563e5cd1cb1db28ae"
+    },
+    "assets/NIG_late_depth/protocol.json": {
+      "source": "configs/nig_late_depth20/protocol.json",
+      "sha256": "ca0d0b51d505d05edd169197aabcca1de30ff8da2a6c61a3e1a285257a1b8a1f"
+    },
+    "code/scripts/audit_nig_late_depth20.py": {
+      "source": "scripts/audit_nig_late_depth20.py",
+      "sha256": "d365a918e0cc2b021df4d669643b12ec12ab5fbc7caefa0e5a11cf4942ded26b"
+    },
+    "code/src/mpb/nig/late_depth_audit.py": {
+      "source": "src/mpb/nig/late_depth_audit.py",
+      "sha256": "581d7e3be4b824e6323f60c4ac8d125896a924e93b8bc9de60203edf0e884bd1"
+    },
+    "code/scripts/plot_nig_late_depth20_journal.py": {
+      "source": "scripts/plot_nig_late_depth20_journal.py",
+      "sha256": "6632a7afcd6e9af2ab26f4038dd98fbd6076e1a1e531f400f1d4c9ff3f474833"
+    },
+    "code/scripts/plot_nig_late_depth_objective.py": {
+      "source": "scripts/plot_nig_late_depth_objective.py",
+      "sha256": "018f2b4804fc793fb9cb1c842f0850822098fe1a7c6b6b1013bfbaf2a13ec622"
+    },
+    "code/scripts/plot_nig_late_depth_scores.py": {
+      "source": "scripts/plot_nig_late_depth_scores.py",
+      "sha256": "399a61ed007de4fe49665fac9b38d548995eb27279db5dd1ba64bb08780700e1"
+    },
+    "assets/BB-NIG_lookahead/strict_planning_regret.png": {
+      "source": "output/pdf/thesis_two_arm_figures/strict_planning_regret.png",
+      "sha256": "22f7bc488dfefc9d9e2edad83d63bc79b50236b96d06235c177175400f9bc112"
+    },
+    "assets/BB-NIG_lookahead/study.md": {
+      "source": "empirical_study/BB-NIG/BB-NIG_lookahead/study.md",
+      "sha256": "f599295da8827426a69bbb3c5924e559ad4ed7ac0ca528b33d7cbb99ab4df622"
+    },
+    "assets/BB-NIG_lookahead/paper_trajectory.csv": {
+      "source": "results/strict_depth/20261201/paper_trajectory.csv",
+      "sha256": "7bc2367898fe8d24758a8ea924600b51524ecd7d6967f8697503846023bef8ea"
+    },
+    "assets/BB-NIG_lookahead/confirm.csv": {
+      "source": "results/strict_depth/20261201/confirm.csv",
+      "sha256": "d27442128ca6ffd0709afa52ecda5bff7113a1515b486e819f54836319eabc61"
+    },
+    "assets/BB-NIG_lookahead/screen.csv": {
+      "source": "results/strict_depth/20261201/screen.csv",
+      "sha256": "4d7fbb7ac6bc1202198b195176d558a1784d9a86d1cd2c92e23af0c771d4bcc5"
+    },
+    "assets/BB-NIG_lookahead/witnesses.csv": {
+      "source": "results/strict_depth/20261201/witnesses.csv",
+      "sha256": "f13fe588edb784db35724871468c94fb56f8f42191a000e70c1fb677ae1790d8"
+    },
+    "assets/BB-NIG_lookahead/protocol.json": {
+      "source": "results/strict_depth/20261201/protocol.json",
+      "sha256": "cb84f3e366aa18afeb75f56704b6ef6fefb11f48d3b60cdacfc807cf9531f7f3"
+    },
+    "assets/BB-NIG_lookahead/shared_protocol.json": {
+      "source": "results/strict_depth/20261201/shared_protocol.json",
+      "sha256": "48ada28f5dd5b91d202e41798f2530c1642fee3ca63ada2418fd75f5b1b55b34"
+    },
+    "assets/BB-NIG_lookahead/location_result.json": {
+      "source": "results/strict_depth/20261201/location_result.json",
+      "sha256": "efa171821040547aab703a2b57fec6edfefab82e4405e69fa20990f7a7cc9d58"
+    },
+    "code/results/strict_depth/20261201/paper_figure.py": {
+      "source": "results/strict_depth/20261201/paper_figure.py",
+      "sha256": "445cd6614d0dbcd96eca490776b907b53e8d449fd892ece8fa536f108b71f897"
+    },
+    "code/results/strict_depth/20261201/run.py": {
+      "source": "results/strict_depth/20261201/run.py",
+      "sha256": "d9803e154297e9ca6ba1a0017c07d4dcc5bfd8e503a2977b2c194582d144d467"
+    },
+    "code/results/strict_depth/20261201/strict.cpp": {
+      "source": "results/strict_depth/20261201/strict.cpp",
+      "sha256": "03864b7bd8f4dc66097c3096f8808bebde1bb130dc18540d2a6c1234f9712fc1"
+    },
+    "code/results/strict_depth/20261201/report.py": {
+      "source": "results/strict_depth/20261201/report.py",
+      "sha256": "e328561d2986d3097edf205344350fceac52d15b39e1869215e5898a04035089"
+    },
+    "code/results/strict_depth/20261201/controls.py": {
+      "source": "results/strict_depth/20261201/controls.py",
+      "sha256": "cb0729849e27c54b29dac87559db518e555ca90e727ea3b6df9e4f862e8c7c25"
+    },
+    "code/results/strict_depth/20261201/shared_prior.py": {
+      "source": "results/strict_depth/20261201/shared_prior.py",
+      "sha256": "9f98a7fbfe5b061fc0ad82387f15a469f71cd89b45d8776d2872b35fb7471e2e"
+    },
+    "code/results/strict_depth/20261201/location.py": {
+      "source": "results/strict_depth/20261201/location.py",
+      "sha256": "c10953e804a865f224cc6b32b0145a07caf0bfb521c5f4931eefa5fd5088fc4a"
+    }
+  },
+  "solvers": {
+    "solvers/BB_N2.zip": {
+      "sources": {
+        "src/mpb/bb/exact_n2_native.py": "7a1853153214945f2189e4ecb1d5683536e81684f158d43ca4ff0e42bc324fdd",
+        "src/mpb/bb/native/exact_n2_study.cpp": "9ba8038cce486f344bc0e7f830a4c2861746a2a6c19e11a3095c2a4d63887ed1"
+      },
+      "sha256": "aaba9c33196849888c306fa04358507b943cb93261bcc07639b590411f9cbca4"
+    },
+    "solvers/NIG_N2.zip": {
+      "sources": {
+        "src/mpb/nig/exact_n2_native.py": "d48ed0012f1374bf82a9222a1044e08b98b78bdb0cb2f2b7e31bfa00824b55b5",
+        "src/mpb/nig/native/exact_n2_study.cpp": "0a365a9c401ff97f44d7c91ec5004edcd04f9602bb4e65c38210393f74f2de8a"
+      },
+      "sha256": "ea996c4dd72830bbb75fb8f158e096a5b3215e878b35f048aebf800bdeb586c1"
+    }
+  }
+}

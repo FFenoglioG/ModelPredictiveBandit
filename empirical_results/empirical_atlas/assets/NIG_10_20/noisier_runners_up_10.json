@@ -1,0 +1,52 @@
+{
+  "status": "complete",
+  "environments": 10,
+  "paired_replications_per_environment": 1024,
+  "T": 200000,
+  "N": 2,
+  "G": 20,
+  "c": 1.0,
+  "sigma_floor": 0.625,
+  "prior": [
+    0,
+    1,
+    3,
+    2
+  ],
+  "equal_weight_mean_regret_difference": -89.94663805499825,
+  "hierarchical_95_ci": [
+    -148.73371046211724,
+    -28.717137044439255
+  ],
+  "fixed_suite_paired_bootstrap_95_ci": [
+    -93.27385974625177,
+    -86.79834310572568
+  ],
+  "environment_t_95_ci": [
+    -162.76863235359082,
+    -17.12464375640569
+  ],
+  "policy_ensemble_means": {
+    "MPB": 412.32865487918673,
+    "TS": 502.2752929341849
+  },
+  "policy_late_failure_counts": {
+    "MPB": 27,
+    "TS": 6
+  },
+  "tail_accounting": {
+    "either_policy_late_failure_pairs": 31,
+    "late_failure_definition": "At most 10% true-optimal choices in the last 2000 decisions.",
+    "failure_pair_signed_contribution": -1.125075442731649,
+    "other_pair_signed_contribution": -88.8215626122666,
+    "caveat": "Outcome-defined descriptive accounting using all 2560 pairs as denominator; no primary comparison excludes any pair."
+  },
+  "mean_conclusions": {
+    "MPB": 8,
+    "unresolved": 1,
+    "TS": 1
+  },
+  "paired_win_probability": 0.814453125,
+  "floor_over70_environments": 1,
+  "inference_scope": "Fresh-environment transfer within this restricted sampling regime. Optimal variance is sampled uniformly first, unlike rejecting iid triples until the optimum is quietest. No unrestricted-ensemble or isolated causal variance-effect claim."
+}

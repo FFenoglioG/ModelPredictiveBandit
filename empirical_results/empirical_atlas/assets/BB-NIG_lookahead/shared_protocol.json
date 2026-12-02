@@ -1,0 +1,1819 @@
+{
+  "cases": [
+    {
+      "id": 500,
+      "family": "BB",
+      "label": "shared_prior",
+      "means": [
+        0.8,
+        0.798
+      ],
+      "variances": [
+        0.15999999999999998,
+        0.16119599999999998
+      ],
+      "prior": [
+        0.5,
+        0.5
+      ],
+      "mass": 2,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625
+    },
+    {
+      "id": 501,
+      "family": "BB",
+      "label": "shared_prior",
+      "means": [
+        0.8,
+        0.78
+      ],
+      "variances": [
+        0.15999999999999998,
+        0.17159999999999997
+      ],
+      "prior": [
+        0.5,
+        0.5
+      ],
+      "mass": 2,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625
+    },
+    {
+      "id": 502,
+      "family": "BB",
+      "label": "shared_prior",
+      "means": [
+        0.8,
+        0.7000000000000001
+      ],
+      "variances": [
+        0.15999999999999998,
+        0.20999999999999996
+      ],
+      "prior": [
+        0.5,
+        0.5
+      ],
+      "mass": 2,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625
+    },
+    {
+      "id": 503,
+      "family": "BB",
+      "label": "shared_prior",
+      "means": [
+        0.8,
+        0.5
+      ],
+      "variances": [
+        0.15999999999999998,
+        0.25
+      ],
+      "prior": [
+        0.5,
+        0.5
+      ],
+      "mass": 2,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625
+    },
+    {
+      "id": 504,
+      "family": "BB",
+      "label": "shared_prior",
+      "means": [
+        0.96,
+        0.958
+      ],
+      "variances": [
+        0.03840000000000003,
+        0.040236000000000036
+      ],
+      "prior": [
+        0.5,
+        0.5
+      ],
+      "mass": 2,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625
+    },
+    {
+      "id": 505,
+      "family": "BB",
+      "label": "shared_prior",
+      "means": [
+        0.96,
+        0.94
+      ],
+      "variances": [
+        0.03840000000000003,
+        0.05640000000000005
+      ],
+      "prior": [
+        0.5,
+        0.5
+      ],
+      "mass": 2,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625
+    },
+    {
+      "id": 506,
+      "family": "BB",
+      "label": "shared_prior",
+      "means": [
+        0.96,
+        0.86
+      ],
+      "variances": [
+        0.03840000000000003,
+        0.12040000000000001
+      ],
+      "prior": [
+        0.5,
+        0.5
+      ],
+      "mass": 2,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625
+    },
+    {
+      "id": 507,
+      "family": "BB",
+      "label": "shared_prior",
+      "means": [
+        0.96,
+        0.6599999999999999
+      ],
+      "variances": [
+        0.03840000000000003,
+        0.22440000000000002
+      ],
+      "prior": [
+        0.5,
+        0.5
+      ],
+      "mass": 2,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625
+    },
+    {
+      "id": 508,
+      "family": "BB",
+      "label": "shared_prior",
+      "means": [
+        0.985,
+        0.983
+      ],
+      "variances": [
+        0.014775000000000012,
+        0.016711000000000014
+      ],
+      "prior": [
+        0.5,
+        0.5
+      ],
+      "mass": 2,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625
+    },
+    {
+      "id": 509,
+      "family": "BB",
+      "label": "shared_prior",
+      "means": [
+        0.985,
+        0.965
+      ],
+      "variances": [
+        0.014775000000000012,
+        0.03377500000000003
+      ],
+      "prior": [
+        0.5,
+        0.5
+      ],
+      "mass": 2,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625
+    },
+    {
+      "id": 510,
+      "family": "BB",
+      "label": "shared_prior",
+      "means": [
+        0.985,
+        0.885
+      ],
+      "variances": [
+        0.014775000000000012,
+        0.10177499999999999
+      ],
+      "prior": [
+        0.5,
+        0.5
+      ],
+      "mass": 2,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625
+    },
+    {
+      "id": 511,
+      "family": "BB",
+      "label": "shared_prior",
+      "means": [
+        0.985,
+        0.685
+      ],
+      "variances": [
+        0.014775000000000012,
+        0.21577499999999997
+      ],
+      "prior": [
+        0.5,
+        0.5
+      ],
+      "mass": 2,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625
+    },
+    {
+      "id": 512,
+      "family": "BB",
+      "label": "shared_prior",
+      "means": [
+        0.999,
+        0.997
+      ],
+      "variances": [
+        0.000999000000000001,
+        0.0029910000000000028
+      ],
+      "prior": [
+        0.5,
+        0.5
+      ],
+      "mass": 2,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625
+    },
+    {
+      "id": 513,
+      "family": "BB",
+      "label": "shared_prior",
+      "means": [
+        0.999,
+        0.979
+      ],
+      "variances": [
+        0.000999000000000001,
+        0.020559000000000018
+      ],
+      "prior": [
+        0.5,
+        0.5
+      ],
+      "mass": 2,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625
+    },
+    {
+      "id": 514,
+      "family": "BB",
+      "label": "shared_prior",
+      "means": [
+        0.999,
+        0.899
+      ],
+      "variances": [
+        0.000999000000000001,
+        0.09079899999999998
+      ],
+      "prior": [
+        0.5,
+        0.5
+      ],
+      "mass": 2,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625
+    },
+    {
+      "id": 515,
+      "family": "BB",
+      "label": "shared_prior",
+      "means": [
+        0.999,
+        0.6990000000000001
+      ],
+      "variances": [
+        0.000999000000000001,
+        0.21039899999999997
+      ],
+      "prior": [
+        0.5,
+        0.5
+      ],
+      "mass": 2,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625
+    },
+    {
+      "id": 516,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        -9.975,
+        -10.025
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 517,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        -9.975,
+        -10.025
+      ],
+      "variances": [
+        0.01,
+        0.01
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 518,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        -9.975,
+        -10.025
+      ],
+      "variances": [
+        0.01,
+        0.09
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 519,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        -9.975,
+        -10.025
+      ],
+      "variances": [
+        0.09,
+        0.01
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 520,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        -9.975,
+        -10.025
+      ],
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 521,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        -9.85,
+        -10.15
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 522,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        -9.85,
+        -10.15
+      ],
+      "variances": [
+        0.01,
+        0.01
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 523,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        -9.85,
+        -10.15
+      ],
+      "variances": [
+        0.01,
+        0.09
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 524,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        -9.85,
+        -10.15
+      ],
+      "variances": [
+        0.09,
+        0.01
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 525,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        -9.85,
+        -10.15
+      ],
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 526,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        -1.975,
+        -2.025
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 527,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        -1.975,
+        -2.025
+      ],
+      "variances": [
+        0.01,
+        0.01
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 528,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        -1.975,
+        -2.025
+      ],
+      "variances": [
+        0.01,
+        0.09
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 529,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        -1.975,
+        -2.025
+      ],
+      "variances": [
+        0.09,
+        0.01
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 530,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        -1.975,
+        -2.025
+      ],
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 531,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        -1.85,
+        -2.15
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 532,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        -1.85,
+        -2.15
+      ],
+      "variances": [
+        0.01,
+        0.01
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 533,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        -1.85,
+        -2.15
+      ],
+      "variances": [
+        0.01,
+        0.09
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 534,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        -1.85,
+        -2.15
+      ],
+      "variances": [
+        0.09,
+        0.01
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 535,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        -1.85,
+        -2.15
+      ],
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 536,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        2.025,
+        1.975
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 537,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        2.025,
+        1.975
+      ],
+      "variances": [
+        0.01,
+        0.01
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 538,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        2.025,
+        1.975
+      ],
+      "variances": [
+        0.01,
+        0.09
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 539,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        2.025,
+        1.975
+      ],
+      "variances": [
+        0.09,
+        0.01
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 540,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        2.025,
+        1.975
+      ],
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 541,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        2.15,
+        1.85
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 542,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        2.15,
+        1.85
+      ],
+      "variances": [
+        0.01,
+        0.01
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 543,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        2.15,
+        1.85
+      ],
+      "variances": [
+        0.01,
+        0.09
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 544,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        2.15,
+        1.85
+      ],
+      "variances": [
+        0.09,
+        0.01
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 545,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        2.15,
+        1.85
+      ],
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 546,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        5.025,
+        4.975
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 547,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        5.025,
+        4.975
+      ],
+      "variances": [
+        0.01,
+        0.01
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 548,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        5.025,
+        4.975
+      ],
+      "variances": [
+        0.01,
+        0.09
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 549,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        5.025,
+        4.975
+      ],
+      "variances": [
+        0.09,
+        0.01
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 550,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        5.025,
+        4.975
+      ],
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 551,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        5.15,
+        4.85
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 552,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        5.15,
+        4.85
+      ],
+      "variances": [
+        0.01,
+        0.01
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 553,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        5.15,
+        4.85
+      ],
+      "variances": [
+        0.01,
+        0.09
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 554,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        5.15,
+        4.85
+      ],
+      "variances": [
+        0.09,
+        0.01
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 555,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        5.15,
+        4.85
+      ],
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 556,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        10.025,
+        9.975
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 557,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        10.025,
+        9.975
+      ],
+      "variances": [
+        0.01,
+        0.01
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 558,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        10.025,
+        9.975
+      ],
+      "variances": [
+        0.01,
+        0.09
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 559,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        10.025,
+        9.975
+      ],
+      "variances": [
+        0.09,
+        0.01
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 560,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        10.025,
+        9.975
+      ],
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 561,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        10.15,
+        9.85
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 562,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        10.15,
+        9.85
+      ],
+      "variances": [
+        0.01,
+        0.01
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 563,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        10.15,
+        9.85
+      ],
+      "variances": [
+        0.01,
+        0.09
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 564,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        10.15,
+        9.85
+      ],
+      "variances": [
+        0.09,
+        0.01
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 565,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        10.15,
+        9.85
+      ],
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 566,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        25.025,
+        24.975
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 567,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        25.025,
+        24.975
+      ],
+      "variances": [
+        0.01,
+        0.01
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 568,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        25.025,
+        24.975
+      ],
+      "variances": [
+        0.01,
+        0.09
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 569,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        25.025,
+        24.975
+      ],
+      "variances": [
+        0.09,
+        0.01
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 570,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        25.025,
+        24.975
+      ],
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 571,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        25.15,
+        24.85
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 572,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        25.15,
+        24.85
+      ],
+      "variances": [
+        0.01,
+        0.01
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 573,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        25.15,
+        24.85
+      ],
+      "variances": [
+        0.01,
+        0.09
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 574,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        25.15,
+        24.85
+      ],
+      "variances": [
+        0.09,
+        0.01
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 575,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        25.15,
+        24.85
+      ],
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 576,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        50.025,
+        49.975
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 577,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        50.025,
+        49.975
+      ],
+      "variances": [
+        0.01,
+        0.01
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 578,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        50.025,
+        49.975
+      ],
+      "variances": [
+        0.01,
+        0.09
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 579,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        50.025,
+        49.975
+      ],
+      "variances": [
+        0.09,
+        0.01
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 580,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        50.025,
+        49.975
+      ],
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 581,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        50.15,
+        49.85
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 582,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        50.15,
+        49.85
+      ],
+      "variances": [
+        0.01,
+        0.01
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 583,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        50.15,
+        49.85
+      ],
+      "variances": [
+        0.01,
+        0.09
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 584,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        50.15,
+        49.85
+      ],
+      "variances": [
+        0.09,
+        0.01
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 585,
+      "family": "NIG",
+      "label": "shared_prior",
+      "means": [
+        50.15,
+        49.85
+      ],
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    }
+  ],
+  "screen": {
+    "phase": 3,
+    "reps": 256
+  },
+  "confirm": {
+    "phase": 4,
+    "reps": 4096
+  },
+  "rule": "Within each model require at least four runs with a strictly ordered first divergence. Independently retest up to two cells with positive pilot benefit ranked by the one-sided 80% lower paired t bound. If no eligible mean is positive, retest the single most frequently strictly divergent eligible cell, ties by ID. Count all these additions in the adjusted intervals."
+}

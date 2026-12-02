@@ -1,0 +1,1204 @@
+{
+  "schema": "nig-exploration-extensions-confirmation-v1",
+  "date": "2026-11-16",
+  "family": "NIG",
+  "T": 20000,
+  "N": 2,
+  "G": 50,
+  "replications": 1024,
+  "policies": [
+    "MPB_bound",
+    "MPB_calibrated",
+    "TS"
+  ],
+  "environments": [
+    {
+      "id": "correct_a3_v0.25",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "b417fd23dc5baa94",
+      "pattern": "correct",
+      "strength": 10,
+      "alpha": 3,
+      "prior_expected_variances": [
+        0.25,
+        0.25
+      ],
+      "prior": {
+        "mu_0": [
+          0.05,
+          -0.05
+        ],
+        "kappa_0": [
+          10,
+          10
+        ],
+        "alpha_0": [
+          3,
+          3
+        ],
+        "beta_0": [
+          0.5,
+          0.5
+        ]
+      },
+      "x": 0.25,
+      "facet": "correct_a3",
+      "variance_profile": "common",
+      "bounds": [
+        {
+          "a": 2.01,
+          "N": 2,
+          "G": 50,
+          "p": 10.0,
+          "sigma_floor": 0.625,
+          "c": 6.81925934374499,
+          "sigma_max_upper": 1.0,
+          "absolute_prior_mean_error_upper": 1.0,
+          "B0_upper": 10.0,
+          "D_upper": 3.70363736615238,
+          "A_upper": 3.8517828607984756,
+          "C": 1.2,
+          "eta": 0.01,
+          "threshold_decimal": "6.81925934374498974231696751562393149763636100791565574058342",
+          "rounding": "Upward from 60-digit Decimal arithmetic"
+        }
+      ],
+      "control_id": "correct_a3_v0.25"
+    },
+    {
+      "id": "correct_a3_v1",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "b417fd23dc5baa94",
+      "pattern": "correct",
+      "strength": 10,
+      "alpha": 3,
+      "prior_expected_variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.05,
+          -0.05
+        ],
+        "kappa_0": [
+          10,
+          10
+        ],
+        "alpha_0": [
+          3,
+          3
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "x": 1.0,
+      "facet": "correct_a3",
+      "variance_profile": "common",
+      "bounds": [
+        {
+          "a": 2.01,
+          "N": 2,
+          "G": 50,
+          "p": 10.0,
+          "sigma_floor": 0.625,
+          "c": 6.81925934374499,
+          "sigma_max_upper": 1.0,
+          "absolute_prior_mean_error_upper": 1.0,
+          "B0_upper": 10.0,
+          "D_upper": 3.70363736615238,
+          "A_upper": 3.8517828607984756,
+          "C": 1.2,
+          "eta": 0.01,
+          "threshold_decimal": "6.81925934374498974231696751562393149763636100791565574058342",
+          "rounding": "Upward from 60-digit Decimal arithmetic"
+        }
+      ],
+      "control_id": "correct_a3_v1"
+    },
+    {
+      "id": "correct_a3_v4",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "b417fd23dc5baa94",
+      "pattern": "correct",
+      "strength": 10,
+      "alpha": 3,
+      "prior_expected_variances": [
+        4.0,
+        4.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.05,
+          -0.05
+        ],
+        "kappa_0": [
+          10,
+          10
+        ],
+        "alpha_0": [
+          3,
+          3
+        ],
+        "beta_0": [
+          8.0,
+          8.0
+        ]
+      },
+      "x": 4.0,
+      "facet": "correct_a3",
+      "variance_profile": "common",
+      "bounds": [
+        {
+          "a": 2.01,
+          "N": 2,
+          "G": 50,
+          "p": 10.0,
+          "sigma_floor": 0.625,
+          "c": 6.81925934374499,
+          "sigma_max_upper": 1.0,
+          "absolute_prior_mean_error_upper": 1.0,
+          "B0_upper": 10.0,
+          "D_upper": 3.70363736615238,
+          "A_upper": 3.8517828607984756,
+          "C": 1.2,
+          "eta": 0.01,
+          "threshold_decimal": "6.81925934374498974231696751562393149763636100791565574058342",
+          "rounding": "Upward from 60-digit Decimal arithmetic"
+        }
+      ],
+      "control_id": "correct_a3_v4"
+    },
+    {
+      "id": "underestimate_best_a3_v0.25",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "b417fd23dc5baa94",
+      "pattern": "underestimate_best",
+      "strength": 10,
+      "alpha": 3,
+      "prior_expected_variances": [
+        0.25,
+        0.25
+      ],
+      "prior": {
+        "mu_0": [
+          -0.95,
+          -0.05
+        ],
+        "kappa_0": [
+          10,
+          10
+        ],
+        "alpha_0": [
+          3,
+          3
+        ],
+        "beta_0": [
+          0.5,
+          0.5
+        ]
+      },
+      "x": 0.25,
+      "facet": "underestimate_best_a3",
+      "variance_profile": "common",
+      "bounds": [
+        {
+          "a": 2.01,
+          "N": 2,
+          "G": 50,
+          "p": 10.0,
+          "sigma_floor": 0.625,
+          "c": 6.81925934374499,
+          "sigma_max_upper": 1.0,
+          "absolute_prior_mean_error_upper": 1.0,
+          "B0_upper": 10.0,
+          "D_upper": 3.70363736615238,
+          "A_upper": 3.8517828607984756,
+          "C": 1.2,
+          "eta": 0.01,
+          "threshold_decimal": "6.81925934374498974231696751562393149763636100791565574058342",
+          "rounding": "Upward from 60-digit Decimal arithmetic"
+        }
+      ],
+      "control_id": "correct_a3_v0.25"
+    },
+    {
+      "id": "underestimate_best_a3_v1",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "b417fd23dc5baa94",
+      "pattern": "underestimate_best",
+      "strength": 10,
+      "alpha": 3,
+      "prior_expected_variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          -0.95,
+          -0.05
+        ],
+        "kappa_0": [
+          10,
+          10
+        ],
+        "alpha_0": [
+          3,
+          3
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "x": 1.0,
+      "facet": "underestimate_best_a3",
+      "variance_profile": "common",
+      "bounds": [
+        {
+          "a": 2.01,
+          "N": 2,
+          "G": 50,
+          "p": 10.0,
+          "sigma_floor": 0.625,
+          "c": 6.81925934374499,
+          "sigma_max_upper": 1.0,
+          "absolute_prior_mean_error_upper": 1.0,
+          "B0_upper": 10.0,
+          "D_upper": 3.70363736615238,
+          "A_upper": 3.8517828607984756,
+          "C": 1.2,
+          "eta": 0.01,
+          "threshold_decimal": "6.81925934374498974231696751562393149763636100791565574058342",
+          "rounding": "Upward from 60-digit Decimal arithmetic"
+        }
+      ],
+      "control_id": "correct_a3_v1"
+    },
+    {
+      "id": "underestimate_best_a3_v4",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "b417fd23dc5baa94",
+      "pattern": "underestimate_best",
+      "strength": 10,
+      "alpha": 3,
+      "prior_expected_variances": [
+        4.0,
+        4.0
+      ],
+      "prior": {
+        "mu_0": [
+          -0.95,
+          -0.05
+        ],
+        "kappa_0": [
+          10,
+          10
+        ],
+        "alpha_0": [
+          3,
+          3
+        ],
+        "beta_0": [
+          8.0,
+          8.0
+        ]
+      },
+      "x": 4.0,
+      "facet": "underestimate_best_a3",
+      "variance_profile": "common",
+      "bounds": [
+        {
+          "a": 2.01,
+          "N": 2,
+          "G": 50,
+          "p": 10.0,
+          "sigma_floor": 0.625,
+          "c": 6.81925934374499,
+          "sigma_max_upper": 1.0,
+          "absolute_prior_mean_error_upper": 1.0,
+          "B0_upper": 10.0,
+          "D_upper": 3.70363736615238,
+          "A_upper": 3.8517828607984756,
+          "C": 1.2,
+          "eta": 0.01,
+          "threshold_decimal": "6.81925934374498974231696751562393149763636100791565574058342",
+          "rounding": "Upward from 60-digit Decimal arithmetic"
+        }
+      ],
+      "control_id": "correct_a3_v4"
+    },
+    {
+      "id": "correct_a30_v0.25",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "b417fd23dc5baa94",
+      "pattern": "correct",
+      "strength": 10,
+      "alpha": 30,
+      "prior_expected_variances": [
+        0.25,
+        0.25
+      ],
+      "prior": {
+        "mu_0": [
+          0.05,
+          -0.05
+        ],
+        "kappa_0": [
+          10,
+          10
+        ],
+        "alpha_0": [
+          30,
+          30
+        ],
+        "beta_0": [
+          7.25,
+          7.25
+        ]
+      },
+      "x": 0.25,
+      "facet": "correct_a30",
+      "variance_profile": "common",
+      "bounds": [
+        {
+          "a": 2.01,
+          "N": 2,
+          "G": 50,
+          "p": 10.0,
+          "sigma_floor": 0.625,
+          "c": 6.81925934374499,
+          "sigma_max_upper": 1.0,
+          "absolute_prior_mean_error_upper": 1.0,
+          "B0_upper": 10.0,
+          "D_upper": 3.70363736615238,
+          "A_upper": 3.8517828607984756,
+          "C": 1.2,
+          "eta": 0.01,
+          "threshold_decimal": "6.81925934374498974231696751562393149763636100791565574058342",
+          "rounding": "Upward from 60-digit Decimal arithmetic"
+        }
+      ],
+      "control_id": "correct_a30_v0.25"
+    },
+    {
+      "id": "correct_a30_v1",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "b417fd23dc5baa94",
+      "pattern": "correct",
+      "strength": 10,
+      "alpha": 30,
+      "prior_expected_variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.05,
+          -0.05
+        ],
+        "kappa_0": [
+          10,
+          10
+        ],
+        "alpha_0": [
+          30,
+          30
+        ],
+        "beta_0": [
+          29.0,
+          29.0
+        ]
+      },
+      "x": 1.0,
+      "facet": "correct_a30",
+      "variance_profile": "common",
+      "bounds": [
+        {
+          "a": 2.01,
+          "N": 2,
+          "G": 50,
+          "p": 10.0,
+          "sigma_floor": 0.625,
+          "c": 6.81925934374499,
+          "sigma_max_upper": 1.0,
+          "absolute_prior_mean_error_upper": 1.0,
+          "B0_upper": 10.0,
+          "D_upper": 3.70363736615238,
+          "A_upper": 3.8517828607984756,
+          "C": 1.2,
+          "eta": 0.01,
+          "threshold_decimal": "6.81925934374498974231696751562393149763636100791565574058342",
+          "rounding": "Upward from 60-digit Decimal arithmetic"
+        }
+      ],
+      "control_id": "correct_a30_v1"
+    },
+    {
+      "id": "correct_a30_v4",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "b417fd23dc5baa94",
+      "pattern": "correct",
+      "strength": 10,
+      "alpha": 30,
+      "prior_expected_variances": [
+        4.0,
+        4.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.05,
+          -0.05
+        ],
+        "kappa_0": [
+          10,
+          10
+        ],
+        "alpha_0": [
+          30,
+          30
+        ],
+        "beta_0": [
+          116.0,
+          116.0
+        ]
+      },
+      "x": 4.0,
+      "facet": "correct_a30",
+      "variance_profile": "common",
+      "bounds": [
+        {
+          "a": 2.01,
+          "N": 2,
+          "G": 50,
+          "p": 10.0,
+          "sigma_floor": 0.625,
+          "c": 6.81925934374499,
+          "sigma_max_upper": 1.0,
+          "absolute_prior_mean_error_upper": 1.0,
+          "B0_upper": 10.0,
+          "D_upper": 3.70363736615238,
+          "A_upper": 3.8517828607984756,
+          "C": 1.2,
+          "eta": 0.01,
+          "threshold_decimal": "6.81925934374498974231696751562393149763636100791565574058342",
+          "rounding": "Upward from 60-digit Decimal arithmetic"
+        }
+      ],
+      "control_id": "correct_a30_v4"
+    },
+    {
+      "id": "underestimate_best_a30_v0.25",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "b417fd23dc5baa94",
+      "pattern": "underestimate_best",
+      "strength": 10,
+      "alpha": 30,
+      "prior_expected_variances": [
+        0.25,
+        0.25
+      ],
+      "prior": {
+        "mu_0": [
+          -0.95,
+          -0.05
+        ],
+        "kappa_0": [
+          10,
+          10
+        ],
+        "alpha_0": [
+          30,
+          30
+        ],
+        "beta_0": [
+          7.25,
+          7.25
+        ]
+      },
+      "x": 0.25,
+      "facet": "underestimate_best_a30",
+      "variance_profile": "common",
+      "bounds": [
+        {
+          "a": 2.01,
+          "N": 2,
+          "G": 50,
+          "p": 10.0,
+          "sigma_floor": 0.625,
+          "c": 6.81925934374499,
+          "sigma_max_upper": 1.0,
+          "absolute_prior_mean_error_upper": 1.0,
+          "B0_upper": 10.0,
+          "D_upper": 3.70363736615238,
+          "A_upper": 3.8517828607984756,
+          "C": 1.2,
+          "eta": 0.01,
+          "threshold_decimal": "6.81925934374498974231696751562393149763636100791565574058342",
+          "rounding": "Upward from 60-digit Decimal arithmetic"
+        }
+      ],
+      "control_id": "correct_a30_v0.25"
+    },
+    {
+      "id": "underestimate_best_a30_v1",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "b417fd23dc5baa94",
+      "pattern": "underestimate_best",
+      "strength": 10,
+      "alpha": 30,
+      "prior_expected_variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          -0.95,
+          -0.05
+        ],
+        "kappa_0": [
+          10,
+          10
+        ],
+        "alpha_0": [
+          30,
+          30
+        ],
+        "beta_0": [
+          29.0,
+          29.0
+        ]
+      },
+      "x": 1.0,
+      "facet": "underestimate_best_a30",
+      "variance_profile": "common",
+      "bounds": [
+        {
+          "a": 2.01,
+          "N": 2,
+          "G": 50,
+          "p": 10.0,
+          "sigma_floor": 0.625,
+          "c": 6.81925934374499,
+          "sigma_max_upper": 1.0,
+          "absolute_prior_mean_error_upper": 1.0,
+          "B0_upper": 10.0,
+          "D_upper": 3.70363736615238,
+          "A_upper": 3.8517828607984756,
+          "C": 1.2,
+          "eta": 0.01,
+          "threshold_decimal": "6.81925934374498974231696751562393149763636100791565574058342",
+          "rounding": "Upward from 60-digit Decimal arithmetic"
+        }
+      ],
+      "control_id": "correct_a30_v1"
+    },
+    {
+      "id": "underestimate_best_a30_v4",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "b417fd23dc5baa94",
+      "pattern": "underestimate_best",
+      "strength": 10,
+      "alpha": 30,
+      "prior_expected_variances": [
+        4.0,
+        4.0
+      ],
+      "prior": {
+        "mu_0": [
+          -0.95,
+          -0.05
+        ],
+        "kappa_0": [
+          10,
+          10
+        ],
+        "alpha_0": [
+          30,
+          30
+        ],
+        "beta_0": [
+          116.0,
+          116.0
+        ]
+      },
+      "x": 4.0,
+      "facet": "underestimate_best_a30",
+      "variance_profile": "common",
+      "bounds": [
+        {
+          "a": 2.01,
+          "N": 2,
+          "G": 50,
+          "p": 10.0,
+          "sigma_floor": 0.625,
+          "c": 6.81925934374499,
+          "sigma_max_upper": 1.0,
+          "absolute_prior_mean_error_upper": 1.0,
+          "B0_upper": 10.0,
+          "D_upper": 3.70363736615238,
+          "A_upper": 3.8517828607984756,
+          "C": 1.2,
+          "eta": 0.01,
+          "threshold_decimal": "6.81925934374498974231696751562393149763636100791565574058342",
+          "rounding": "Upward from 60-digit Decimal arithmetic"
+        }
+      ],
+      "control_id": "correct_a30_v4"
+    },
+    {
+      "id": "correct_a100_v0.25",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "b417fd23dc5baa94",
+      "pattern": "correct",
+      "strength": 10,
+      "alpha": 100,
+      "prior_expected_variances": [
+        0.25,
+        0.25
+      ],
+      "prior": {
+        "mu_0": [
+          0.05,
+          -0.05
+        ],
+        "kappa_0": [
+          10,
+          10
+        ],
+        "alpha_0": [
+          100,
+          100
+        ],
+        "beta_0": [
+          24.75,
+          24.75
+        ]
+      },
+      "x": 0.25,
+      "facet": "correct_a100",
+      "variance_profile": "common",
+      "bounds": [
+        {
+          "a": 2.01,
+          "N": 2,
+          "G": 50,
+          "p": 10.0,
+          "sigma_floor": 0.625,
+          "c": 6.81925934374499,
+          "sigma_max_upper": 1.0,
+          "absolute_prior_mean_error_upper": 1.0,
+          "B0_upper": 10.0,
+          "D_upper": 3.70363736615238,
+          "A_upper": 3.8517828607984756,
+          "C": 1.2,
+          "eta": 0.01,
+          "threshold_decimal": "6.81925934374498974231696751562393149763636100791565574058342",
+          "rounding": "Upward from 60-digit Decimal arithmetic"
+        }
+      ],
+      "control_id": "correct_a100_v0.25"
+    },
+    {
+      "id": "correct_a100_v1",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "b417fd23dc5baa94",
+      "pattern": "correct",
+      "strength": 10,
+      "alpha": 100,
+      "prior_expected_variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.05,
+          -0.05
+        ],
+        "kappa_0": [
+          10,
+          10
+        ],
+        "alpha_0": [
+          100,
+          100
+        ],
+        "beta_0": [
+          99.0,
+          99.0
+        ]
+      },
+      "x": 1.0,
+      "facet": "correct_a100",
+      "variance_profile": "common",
+      "bounds": [
+        {
+          "a": 2.01,
+          "N": 2,
+          "G": 50,
+          "p": 10.0,
+          "sigma_floor": 0.625,
+          "c": 6.81925934374499,
+          "sigma_max_upper": 1.0,
+          "absolute_prior_mean_error_upper": 1.0,
+          "B0_upper": 10.0,
+          "D_upper": 3.70363736615238,
+          "A_upper": 3.8517828607984756,
+          "C": 1.2,
+          "eta": 0.01,
+          "threshold_decimal": "6.81925934374498974231696751562393149763636100791565574058342",
+          "rounding": "Upward from 60-digit Decimal arithmetic"
+        }
+      ],
+      "control_id": "correct_a100_v1"
+    },
+    {
+      "id": "correct_a100_v4",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "b417fd23dc5baa94",
+      "pattern": "correct",
+      "strength": 10,
+      "alpha": 100,
+      "prior_expected_variances": [
+        4.0,
+        4.0
+      ],
+      "prior": {
+        "mu_0": [
+          0.05,
+          -0.05
+        ],
+        "kappa_0": [
+          10,
+          10
+        ],
+        "alpha_0": [
+          100,
+          100
+        ],
+        "beta_0": [
+          396.0,
+          396.0
+        ]
+      },
+      "x": 4.0,
+      "facet": "correct_a100",
+      "variance_profile": "common",
+      "bounds": [
+        {
+          "a": 2.01,
+          "N": 2,
+          "G": 50,
+          "p": 10.0,
+          "sigma_floor": 0.625,
+          "c": 6.81925934374499,
+          "sigma_max_upper": 1.0,
+          "absolute_prior_mean_error_upper": 1.0,
+          "B0_upper": 10.0,
+          "D_upper": 3.70363736615238,
+          "A_upper": 3.8517828607984756,
+          "C": 1.2,
+          "eta": 0.01,
+          "threshold_decimal": "6.81925934374498974231696751562393149763636100791565574058342",
+          "rounding": "Upward from 60-digit Decimal arithmetic"
+        }
+      ],
+      "control_id": "correct_a100_v4"
+    },
+    {
+      "id": "underestimate_best_a100_v0.25",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "b417fd23dc5baa94",
+      "pattern": "underestimate_best",
+      "strength": 10,
+      "alpha": 100,
+      "prior_expected_variances": [
+        0.25,
+        0.25
+      ],
+      "prior": {
+        "mu_0": [
+          -0.95,
+          -0.05
+        ],
+        "kappa_0": [
+          10,
+          10
+        ],
+        "alpha_0": [
+          100,
+          100
+        ],
+        "beta_0": [
+          24.75,
+          24.75
+        ]
+      },
+      "x": 0.25,
+      "facet": "underestimate_best_a100",
+      "variance_profile": "common",
+      "bounds": [
+        {
+          "a": 2.01,
+          "N": 2,
+          "G": 50,
+          "p": 10.0,
+          "sigma_floor": 0.625,
+          "c": 6.81925934374499,
+          "sigma_max_upper": 1.0,
+          "absolute_prior_mean_error_upper": 1.0,
+          "B0_upper": 10.0,
+          "D_upper": 3.70363736615238,
+          "A_upper": 3.8517828607984756,
+          "C": 1.2,
+          "eta": 0.01,
+          "threshold_decimal": "6.81925934374498974231696751562393149763636100791565574058342",
+          "rounding": "Upward from 60-digit Decimal arithmetic"
+        }
+      ],
+      "control_id": "correct_a100_v0.25"
+    },
+    {
+      "id": "underestimate_best_a100_v1",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "b417fd23dc5baa94",
+      "pattern": "underestimate_best",
+      "strength": 10,
+      "alpha": 100,
+      "prior_expected_variances": [
+        1.0,
+        1.0
+      ],
+      "prior": {
+        "mu_0": [
+          -0.95,
+          -0.05
+        ],
+        "kappa_0": [
+          10,
+          10
+        ],
+        "alpha_0": [
+          100,
+          100
+        ],
+        "beta_0": [
+          99.0,
+          99.0
+        ]
+      },
+      "x": 1.0,
+      "facet": "underestimate_best_a100",
+      "variance_profile": "common",
+      "bounds": [
+        {
+          "a": 2.01,
+          "N": 2,
+          "G": 50,
+          "p": 10.0,
+          "sigma_floor": 0.625,
+          "c": 6.81925934374499,
+          "sigma_max_upper": 1.0,
+          "absolute_prior_mean_error_upper": 1.0,
+          "B0_upper": 10.0,
+          "D_upper": 3.70363736615238,
+          "A_upper": 3.8517828607984756,
+          "C": 1.2,
+          "eta": 0.01,
+          "threshold_decimal": "6.81925934374498974231696751562393149763636100791565574058342",
+          "rounding": "Upward from 60-digit Decimal arithmetic"
+        }
+      ],
+      "control_id": "correct_a100_v1"
+    },
+    {
+      "id": "underestimate_best_a100_v4",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "b417fd23dc5baa94",
+      "pattern": "underestimate_best",
+      "strength": 10,
+      "alpha": 100,
+      "prior_expected_variances": [
+        4.0,
+        4.0
+      ],
+      "prior": {
+        "mu_0": [
+          -0.95,
+          -0.05
+        ],
+        "kappa_0": [
+          10,
+          10
+        ],
+        "alpha_0": [
+          100,
+          100
+        ],
+        "beta_0": [
+          396.0,
+          396.0
+        ]
+      },
+      "x": 4.0,
+      "facet": "underestimate_best_a100",
+      "variance_profile": "common",
+      "bounds": [
+        {
+          "a": 2.01,
+          "N": 2,
+          "G": 50,
+          "p": 10.0,
+          "sigma_floor": 0.625,
+          "c": 6.81925934374499,
+          "sigma_max_upper": 1.0,
+          "absolute_prior_mean_error_upper": 1.0,
+          "B0_upper": 10.0,
+          "D_upper": 3.70363736615238,
+          "A_upper": 3.8517828607984756,
+          "C": 1.2,
+          "eta": 0.01,
+          "threshold_decimal": "6.81925934374498974231696751562393149763636100791565574058342",
+          "rounding": "Upward from 60-digit Decimal arithmetic"
+        }
+      ],
+      "control_id": "correct_a100_v4"
+    }
+  ],
+  "classification": "Fresh evaluation of all three previously explored grids. All environments, algorithms and tuning unchanged; no pilot seeds pooled. Pointwise inference, not a simultaneous claim across the full grid.",
+  "question": "How do variance-prior accuracy and concentration affect protection and exploration cost?",
+  "hypotheses": [
+    "Low variance priors may suppress exploration until corrected or stopped by the floor.",
+    "High variance priors may increase global exploration through the current leader scale.",
+    "Strong variance priors may prolong these effects; no policy ranking is assumed."
+  ],
+  "calibration": {
+    "source": "results/nig_fixed_optimal_grid81/20261105_fixed_optimal_9x9_floor0p625_c_G/selection.json",
+    "sha256": "70fbd88f1a3b2125e7db83aaacd3af5f08a1982194d89d6bf10e2f259870c5fc",
+    "selected": {
+      "name": "MPB_G50_c1.125_f0.625",
+      "N": 2,
+      "G": 50,
+      "c": 1.125,
+      "sigma_floor": 0.625
+    },
+    "transfer": "Original independently calibrated c=1.125,floor=.625,G=50,N=2 retained without prior-specific tuning."
+  },
+  "bound_selection": "a=2.01, N=2, G=50, sufficient c under fixed declared class bounds sigma_max<=1 and absolute mean-prior error<=1; B0<=max kappa_0. c fixed across mean/variance-prior patterns at given kappa and floor. No minimization of E[L^2] or claim of necessary exploration.",
+  "information": "All policies share identical NIG priors. Bound selection additionally assumes valid class-wide noise and mean-error bounds; those bounds are not estimated from evaluation rewards. Correct-mean priors are oracle controls. Their inclusion does not imply practical knowledge of true means.",
+  "prior_design": "Two mean patterns x three prior expected variances {.25,1,4} x alpha {3,30,100}. kappa=10. beta=(alpha-1)*expected variance. True variances both 1. Changing expected variance also changes marginal prior mean variance at fixed kappa; alpha changes concentration while preserving those second moments.",
+  "formulation": {
+    "reference": "/Users/ffg/Downloads/formulation_proof.tex",
+    "variant": "Existing exact native N=2 fully relaxed adaptive NIG planner; canonical implementations unchanged.",
+    "gamma": "c*sqrt(log(k+1))*Z(k)/sigma_hat_i(x(k+n))",
+    "Z": "max(sigma_floor,sigma_hat_a(x(k))); a is real-state posterior-mean leader.",
+    "frozen": "Numerical Z, empirical rewards and real decision clock remain fixed within each solve.",
+    "execution": "Largest first allocation; uniform over exact allocation ties. Existing smallest-permuted-label leader tie rule, allowed by supplied formulation.",
+    "clock": "k=completed observations+1; N fixed through final decision.",
+    "initialization": "Both MPBs: G=50 per arm in common round-robin order, included in T and regret. TS: no forced warm-up.",
+    "TS": "Unchanged native hierarchical Gamma precision / Normal mean posterior sampler."
+  },
+  "randomness": {
+    "seed_base": 2026111696,
+    "phases": {
+      "smoke": 101,
+      "benchmark": 202,
+      "evaluation": 303
+    },
+    "pairing": "One common iid standard-normal bank per replicate, transformed by each true mean and standard deviation. Per-arm stacks indexed by own pull count; shared random labels. Same standard draws across all conditions within a study. Separate seeds between studies and the earlier pilot.",
+    "policy_rng": "Independent bound/calibrated/TS streams; bound-floor variants share a tie RNG seed. Prior conditions share their policy seed. No marginal reward law is changed.",
+    "inference": "Replicates independent; shared-bank conditions are not independent pooled observations."
+  },
+  "diagnostics": {
+    "stride": 100,
+    "late_window": 2000,
+    "late_failure": "At most 10% optimal-arm selections in the final 2000 decisions.",
+    "recovery": "Current posterior leader and first saved correct leader after warm-up; checkpoint-censored, not permanent recovery.",
+    "raw": "Packed actions, checkpoint states and plans, counts/timing; exact standard-normal bank, transform and seeds saved. All episodes independently replayed before receipt."
+  },
+  "inference": {
+    "bootstrap_draws": 2000,
+    "bootstrap_seed": 2026111710,
+    "intervals": "Pointwise paired Student-t mean differences, paired bootstrap check, Wilson failure-rate intervals; exploratory, not simultaneous confirmatory tests.",
+    "caveats": "1,024 fresh paired replications per condition, one gap and one absolute mean-error magnitude. Pilot-informed study questions; coefficients and the complete evaluation grid fixed before fresh evaluation. Pointwise intervals, no joint confidence claim. No population frequency of prior errors assumed."
+  },
+  "exceptions": "No Nash metrics or depth/arm-count sweep. Fully relaxed N=2 exact constrained planner; no one-hot candidate values. Empirical calibration frozen from original independent study. Floor variants are named separately; original policy unchanged.",
+  "source_sha256": "a6e99e0227b0d7a973c937fe99b161c0b14f5b55198139d29f61024de3503499",
+  "library_sha256": "5d163b4cfce393ab3e59dc5587842abd82bda7e960508e0f707cf84c43bd6545",
+  "study": "variance_prior",
+  "title": "Variance-prior accuracy and concentration",
+  "template_paper.tex_sha256": "886c4adcf757dc78c6abbb714ee0ef862985557cb0348bd7eca92ba579720846",
+  "formulation_proof.tex_sha256": "fc920b405270a3724bc51e814c9a1bd8137fd90b0434d16b501b7fc8758f6e00",
+  "pilot_protocol_sha256": "4949814a80bee0113d2211363098f7b4c49c1752075bddd4465d8db79385ce7c",
+  "pilot_path": "/Users/ffg/Desktop/thesis_folder/empirical_study/NIG/NIG_exploration_extensions/results/nig_exploration_extensions/20261116_T20000_R128/variance_prior",
+  "publication_plan": {
+    "figures": 2,
+    "figure_1": "All 18 variance-prior conditions: mean regret, two mean patterns by three alpha values, variance expectation on x-axis.",
+    "figure_2": "Floor sweep: equal-weight mean regret over the two prespecified variance-prior profiles, averaged within replicate before inference, showing both mean patterns at each kappa. Noise assignment: all 10 conditions, mean regret and late-failure probabilities. Full disaggregated floor results remain in the diagnostic report.",
+    "inference": "No algorithm selection from evaluation outcomes. Three short manuscript subsubsections plus common setup, using programmatically generated values."
+  }
+}

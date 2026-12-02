@@ -1,0 +1,23 @@
+{
+  "python": "3.13.1 (main, Dec  3 2024, 17:59:52) [Clang 16.0.0 (clang-1600.0.26.4)]",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "numpy": "2.5.2",
+  "scipy": "1.18.1",
+  "logical_cpus": 8,
+  "workers": 4,
+  "single_threaded_libraries": true,
+  "simulator_libraries": {
+    "unrestricted": "bcd7df1dc3e297b152620d17cb94b5677bcab137db725da19847e34211c8f7b3",
+    "restricted10": "4e4e1806d6165761ed3e356f6884b48044767796cf04dfee78fcf64047fec42b",
+    "restricted20": "c735bf347aa71bbd17c4040c670b35ce671188b842d0dd6e4a9df10937baf48b"
+  },
+  "inherited_runtime_files": "The per-group runtime.json files are original provenance. This file describes the additional-replication execution.",
+  "source_tests": [
+    "tmp/nig_multiarm_extension_tests.log",
+    "tmp/nig_multiarm_extension_additional_tests.log"
+  ],
+  "report_execution": "Socket-free InteractiveShell execution; code cells run top to bottom in fresh report processes.",
+  "dispatch": "Fixed local pool of four workers. Automatic foreign-process accounting was unavailable because the sandbox denied process-list access. No unrelated job was stopped.",
+  "benchmark_audit": "benchmark_audit.json"
+}

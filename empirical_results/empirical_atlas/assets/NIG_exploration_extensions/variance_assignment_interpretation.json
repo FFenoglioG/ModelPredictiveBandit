@@ -1,0 +1,7 @@
+{
+  "paragraphs": [
+    "Five true variance pairs (1,1),(1,.25),(.25,1),(1,.0625),(.0625,1) are crossed with correct/underestimated-best prior means. kappa=10, alpha=3 and variance priors are correctly centered on truth for every policy. The gap and sigma_max stay fixed. Absolute mean error stays at 1, so standardized prior error changes with the best-arm noise scale.",
+    "For an underestimated best-arm mean at variance ratio 16, with the best arm noisier: Bound-selected MPB: mean 590.37, failures 0/1024; Calibrated MPB: mean 313.87, failures 85/1024; TS: mean 355.12, failures 49/1024. With the inferior arm noisier: Bound-selected MPB: mean 420.19, failures 0/1024; Calibrated MPB: mean 30.62, failures 0/1024; TS: mean 1961.87, failures 980/1024.",
+    "The diagnostics are consistent with the leader-scale mechanism of adaptive MPB and the small mean uncertainty of a quiet, underestimated arm in TS. Lower failure risk need not imply lower mean regret. Correct variance priors are oracle controls. The results do not isolate initialization effects or imply a universal ranking."
+  ]
+}

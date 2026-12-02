@@ -1,0 +1,33 @@
+{
+  "status": "complete",
+  "verified_pairs": 30720,
+  "environments": 30,
+  "notebook_executed": true,
+  "expected_cumulative_regret": {
+    "MPB": 962.4883658703062,
+    "TS": 1148.0794964108413
+  },
+  "mean_difference": -185.59113054053518,
+  "hierarchical_95_ci": [
+    -285.6979736735193,
+    -81.16661943563992
+  ],
+  "environment_t_95_ci": [
+    -295.0495990980246,
+    -76.13266198304578
+  ],
+  "paired_win_rate": 0.7151041666666667,
+  "lower_mpb_mean_environments": 22,
+  "floor_binding": 0.1647619953448564,
+  "late_floor_binding": 0.16667822265625,
+  "fully_bound_runs": 145,
+  "varying_Z_runs": 30236,
+  "late_failures": {
+    "MPB": 1658,
+    "TS": 523
+  },
+  "replications_per_environment": 1024,
+  "historical_replications_per_environment": 256,
+  "additional_replications_per_environment": 768,
+  "T": 200000
+}

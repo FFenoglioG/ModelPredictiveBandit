@@ -1,0 +1,99 @@
+{
+  "T": 200000,
+  "replications_per_environment": 1024,
+  "environments": 108,
+  "policies": [
+    {
+      "name": "MPB_N2",
+      "N": 2,
+      "c": 1.125,
+      "sigma_floor": 0.625,
+      "G": 50
+    },
+    {
+      "name": "MPB_N3",
+      "N": 3,
+      "c": 1.125,
+      "sigma_floor": 0.625,
+      "G": 50
+    },
+    {
+      "name": "MPB_N5",
+      "N": 5,
+      "c": 1.125,
+      "sigma_floor": 0.625,
+      "G": 50
+    },
+    {
+      "name": "MPB_N10",
+      "N": 10,
+      "c": 1.125,
+      "sigma_floor": 0.625,
+      "G": 50
+    },
+    {
+      "name": "TS",
+      "N": 0,
+      "c": 0.0,
+      "sigma_floor": 0.625,
+      "G": 0
+    }
+  ],
+  "prior": "MPB and TS, both arms: NIG(mu0=0,kappa0=1,alpha0=3,beta0=2); true means (+Delta/2,-Delta/2).",
+  "initialization": "MPB: 50 real observations per arm, included in T and regret. TS: no forced warm-up.",
+  "randomness_by_group": {
+    "original81": {
+      "seed_base": 20261105251,
+      "phases": {
+        "smoke": 9101,
+        "benchmark": 9202,
+        "pilot": 9303,
+        "evaluation": 9404
+      },
+      "pairing": "New per-environment/replication PCG64 per-arm Gaussian stacks and shared random labels. Both MPB horizons use purpose100 for execution randomization; TS purpose999. Own arm pull counts index each reward stack. Independent phases."
+    },
+    "added27": {
+      "seed_base": 20261117361,
+      "phases": {
+        "smoke": 1,
+        "pilot": 2,
+        "evaluation": 3
+      },
+      "pairing": "One independent Gaussian reward bank and randomized labels per environment and replication, shared across all four MPB policies with the same execution seed."
+    }
+  },
+  "formulation": {
+    "reference": "/Users/ffg/Downloads/formulation_proof.tex",
+    "gamma": "c*sqrt(log(k+1))*Z(k)/sigma_hat_i(x(k+n))",
+    "Z": "max(sigma_floor,sigma_hat_a(real state)), a is the first permuted-label posterior-mean leader",
+    "frozen": "Real k, empirical arm means and numerical Z remain fixed within each solve.",
+    "execution": "Fully relaxed N=2 or N=5 planning; largest first allocation with uniform exact first-allocation ties.",
+    "solver": "Named convex-vertex/IPOPT N2/N5 extension: same conservative convexity guard, all 2^N full vertices, same strict plan selector and original fully constrained multistart IPOPT fallback. N2 must reproduce the preceding backend exactly except measured timing.",
+    "clock": "k=completed observations+1; planning horizon fixed throughout."
+  },
+  "inference": {
+    "bootstrap_seed": 20261119211,
+    "bootstrap_draws": 2000,
+    "primary": "At200k, N3/N5/N10-minus-N2 cell mean effects, Holm over108*3=324 tests. Each MPB-minus-TS family separate; earlier reporting times separate descriptive families.",
+    "regional": "Stratified paired bootstrap conditional on fixed cells; report original81, expanded108 and each variance regime separately. Expanded108 equally weights36 cells in each regime; original81 has9 equal-variance cells. Do not compare different weighting schemes as a time effect.",
+    "outcomes": "Cumulative pseudo-regret, regret accrued after20k and its paired differences, marginal medians, six quantiles, ES90, paired win/tie rates, late failure, recovery, actions, beliefs, exploration and runtime.",
+    "scope": "No Nash metrics. The environment grid and N2 calibration remain historical and conditional; no claim of a universally optimal N."
+  },
+  "preflight": {
+    "status": "passed",
+    "workers": 6,
+    "benchmark_cells": 12,
+    "benchmark_paired_replications": 96,
+    "T": 200000,
+    "all_five_policies": true,
+    "historical_prefix_checks_passed": true,
+    "posterior_objective_action_replay_and_byte_roundtrip_passed": true,
+    "measured_wall_seconds": 4.664924749638885,
+    "conservative_evaluation_seconds": 5587.196976587176,
+    "conservative_evaluation_bytes": 2198854080.0,
+    "free_disk_bytes": 16046800896,
+    "reserve_bytes": 3221225472,
+    "use": "Correctness, runtime and storage only. Fixed cells, sample size and policies; benchmark evaluation blocks reused unchanged."
+  },
+  "prefix_policy_histories_verified": 525312
+}

@@ -1,0 +1,3843 @@
+{
+  "seed": 2026120117,
+  "horizon": 20000,
+  "stages": {
+    "smoke": [
+      0,
+      4
+    ],
+    "screen": [
+      1,
+      128
+    ],
+    "confirm": [
+      2,
+      4096
+    ]
+  },
+  "metric": "Unconditional mean cumulative pseudo-regret saved by N2: gap times (inferior pulls under N1 minus inferior pulls under N2).",
+  "policy": "All stages relaxed. On the N2 trajectory compare maximum planning objective on each closed half of the first-stage simplex. Use current N1 arm whenever its half ties within relative/absolute tolerance 1e-10. Uniform exact N1 ties with synchronized per-round randomness and randomized internal labels.",
+  "design": "Reference environments are the 62 distinct paper-panel environments. Targeted stress tests change prior centers and strengths, reward distributions and (for a separate stratum) warm-up length. Both policies use identical inputs in each comparison. No conditioned runs. NIG prior shape/scale (3,2) and exploration parameters unchanged.",
+  "selection": "For each family and each warm-up stratum, select one targeted environment with positive mean benefit and first uniquely strict divergence in at least 8 of 128 runs. Rank by largest one-sided 80% lower paired t bound (screen only). Also test the opposite prior orientation for each selected case on independent seeds. No reference cell excluded from reporting.",
+  "inference": "Bonferroni two-sided paired t intervals across all selected and orientation-control tests for 95% joint coverage (Monte Carlo approximation). Secondary pointwise percentile-bootstrap and largest-positive-pair deletion for tail sensitivity.",
+  "randomization": "Physical arm 0 optimal. SeedSequence([master,stage,eid,rep,purpose]); PCG64 per-arm bank, internal labels and tie seed use distinct purposes. Each policy consumes the same tie variate at each planning round.",
+  "outputs": {
+    "counts": [
+      "strict_overrides",
+      "unique_overrides",
+      "overrides_toward_optimal",
+      "late_inferior",
+      "inferior500",
+      "inferior2000",
+      "inferior10000",
+      "inferior_final"
+    ],
+    "witness": [
+      "round",
+      "n1_arm",
+      "unique",
+      "index0",
+      "index1",
+      "value0",
+      "value1",
+      "post0",
+      "post1",
+      "mass0",
+      "mass1",
+      "emp0",
+      "emp1",
+      "C"
+    ]
+  },
+  "build": "clang++ -O3 -std=c++17 -ffp-contract=off -dynamiclib strict.cpp -o strict.dylib",
+  "cases": [
+    {
+      "id": 0,
+      "family": "BB",
+      "label": "paper",
+      "means": [
+        0.505,
+        0.495
+      ],
+      "variances": [
+        0.249975,
+        0.249975
+      ],
+      "prior": [
+        0.5,
+        0.5
+      ],
+      "mass": 2,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625
+    },
+    {
+      "id": 1,
+      "family": "BB",
+      "label": "paper",
+      "means": [
+        0.525,
+        0.475
+      ],
+      "variances": [
+        0.24937499999999999,
+        0.24937499999999999
+      ],
+      "prior": [
+        0.5,
+        0.5
+      ],
+      "mass": 2,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625
+    },
+    {
+      "id": 2,
+      "family": "BB",
+      "label": "paper",
+      "means": [
+        0.55,
+        0.45
+      ],
+      "variances": [
+        0.2475,
+        0.24750000000000003
+      ],
+      "prior": [
+        0.5,
+        0.5
+      ],
+      "mass": 2,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625
+    },
+    {
+      "id": 3,
+      "family": "BB",
+      "label": "paper",
+      "means": [
+        0.6,
+        0.4
+      ],
+      "variances": [
+        0.24,
+        0.24
+      ],
+      "prior": [
+        0.5,
+        0.5
+      ],
+      "mass": 2,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625
+    },
+    {
+      "id": 4,
+      "family": "BB",
+      "label": "paper",
+      "means": [
+        0.65,
+        0.35
+      ],
+      "variances": [
+        0.22749999999999998,
+        0.22749999999999998
+      ],
+      "prior": [
+        0.5,
+        0.5
+      ],
+      "mass": 2,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625
+    },
+    {
+      "id": 5,
+      "family": "BB",
+      "label": "paper",
+      "means": [
+        0.7,
+        0.3
+      ],
+      "variances": [
+        0.21000000000000002,
+        0.21
+      ],
+      "prior": [
+        0.5,
+        0.5
+      ],
+      "mass": 2,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625
+    },
+    {
+      "id": 6,
+      "family": "BB",
+      "label": "paper",
+      "means": [
+        0.75,
+        0.25
+      ],
+      "variances": [
+        0.1875,
+        0.1875
+      ],
+      "prior": [
+        0.5,
+        0.5
+      ],
+      "mass": 2,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625
+    },
+    {
+      "id": 7,
+      "family": "BB",
+      "label": "paper",
+      "means": [
+        0.8,
+        0.2
+      ],
+      "variances": [
+        0.15999999999999998,
+        0.16000000000000003
+      ],
+      "prior": [
+        0.5,
+        0.5
+      ],
+      "mass": 2,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625
+    },
+    {
+      "id": 8,
+      "family": "BB",
+      "label": "paper",
+      "means": [
+        0.85,
+        0.15
+      ],
+      "variances": [
+        0.1275,
+        0.1275
+      ],
+      "prior": [
+        0.5,
+        0.5
+      ],
+      "mass": 2,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625
+    },
+    {
+      "id": 9,
+      "family": "BB",
+      "label": "paper",
+      "means": [
+        0.9,
+        0.1
+      ],
+      "variances": [
+        0.08999999999999998,
+        0.09000000000000001
+      ],
+      "prior": [
+        0.5,
+        0.5
+      ],
+      "mass": 2,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625
+    },
+    {
+      "id": 10,
+      "family": "BB",
+      "label": "paper",
+      "means": [
+        0.95,
+        0.05
+      ],
+      "variances": [
+        0.04750000000000004,
+        0.0475
+      ],
+      "prior": [
+        0.5,
+        0.5
+      ],
+      "mass": 2,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625
+    },
+    {
+      "id": 11,
+      "family": "BB",
+      "label": "paper",
+      "means": [
+        0.225,
+        0.025
+      ],
+      "variances": [
+        0.174375,
+        0.024375
+      ],
+      "prior": [
+        0.5,
+        0.5
+      ],
+      "mass": 2,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625
+    },
+    {
+      "id": 12,
+      "family": "BB",
+      "label": "paper",
+      "means": [
+        0.24,
+        0.04
+      ],
+      "variances": [
+        0.1824,
+        0.0384
+      ],
+      "prior": [
+        0.5,
+        0.5
+      ],
+      "mass": 2,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625
+    },
+    {
+      "id": 13,
+      "family": "BB",
+      "label": "paper",
+      "means": [
+        0.33,
+        0.13
+      ],
+      "variances": [
+        0.2211,
+        0.1131
+      ],
+      "prior": [
+        0.5,
+        0.5
+      ],
+      "mass": 2,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625
+    },
+    {
+      "id": 14,
+      "family": "BB",
+      "label": "paper",
+      "means": [
+        0.42,
+        0.22
+      ],
+      "variances": [
+        0.2436,
+        0.1716
+      ],
+      "prior": [
+        0.5,
+        0.5
+      ],
+      "mass": 2,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625
+    },
+    {
+      "id": 15,
+      "family": "BB",
+      "label": "paper",
+      "means": [
+        0.51,
+        0.31
+      ],
+      "variances": [
+        0.2499,
+        0.21389999999999998
+      ],
+      "prior": [
+        0.5,
+        0.5
+      ],
+      "mass": 2,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625
+    },
+    {
+      "id": 16,
+      "family": "BB",
+      "label": "paper",
+      "means": [
+        0.69,
+        0.49
+      ],
+      "variances": [
+        0.2139,
+        0.2499
+      ],
+      "prior": [
+        0.5,
+        0.5
+      ],
+      "mass": 2,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625
+    },
+    {
+      "id": 17,
+      "family": "BB",
+      "label": "paper",
+      "means": [
+        0.78,
+        0.58
+      ],
+      "variances": [
+        0.17159999999999997,
+        0.2436
+      ],
+      "prior": [
+        0.5,
+        0.5
+      ],
+      "mass": 2,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625
+    },
+    {
+      "id": 18,
+      "family": "BB",
+      "label": "paper",
+      "means": [
+        0.87,
+        0.67
+      ],
+      "variances": [
+        0.1131,
+        0.2211
+      ],
+      "prior": [
+        0.5,
+        0.5
+      ],
+      "mass": 2,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625
+    },
+    {
+      "id": 19,
+      "family": "BB",
+      "label": "paper",
+      "means": [
+        0.96,
+        0.76
+      ],
+      "variances": [
+        0.03840000000000003,
+        0.1824
+      ],
+      "prior": [
+        0.5,
+        0.5
+      ],
+      "mass": 2,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625
+    },
+    {
+      "id": 20,
+      "family": "BB",
+      "label": "paper",
+      "means": [
+        0.975,
+        0.775
+      ],
+      "variances": [
+        0.02437500000000002,
+        0.17437499999999997
+      ],
+      "prior": [
+        0.5,
+        0.5
+      ],
+      "mass": 2,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625
+    },
+    {
+      "id": 21,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.005,
+        -0.005
+      ],
+      "variances": [
+        1.0,
+        0.3333333333333333
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 22,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.005,
+        -0.005
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 23,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.005,
+        -0.005
+      ],
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 24,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.025,
+        -0.025
+      ],
+      "variances": [
+        1.0,
+        0.3333333333333333
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 25,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.025,
+        -0.025
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 26,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.025,
+        -0.025
+      ],
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 27,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        0.3333333333333333
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 28,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 29,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 30,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.1,
+        -0.1
+      ],
+      "variances": [
+        1.0,
+        0.3333333333333333
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 31,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.1,
+        -0.1
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 32,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.1,
+        -0.1
+      ],
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 33,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        1.0,
+        0.3333333333333333
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 34,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 35,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 36,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.2,
+        -0.2
+      ],
+      "variances": [
+        1.0,
+        0.3333333333333333
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 37,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.2,
+        -0.2
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 38,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.2,
+        -0.2
+      ],
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 39,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.25,
+        -0.25
+      ],
+      "variances": [
+        1.0,
+        0.3333333333333333
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 40,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.25,
+        -0.25
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 41,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.25,
+        -0.25
+      ],
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 42,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.3,
+        -0.3
+      ],
+      "variances": [
+        1.0,
+        0.3333333333333333
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 43,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.3,
+        -0.3
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 44,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.3,
+        -0.3
+      ],
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 45,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.35,
+        -0.35
+      ],
+      "variances": [
+        1.0,
+        0.3333333333333333
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 46,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.35,
+        -0.35
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 47,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.35,
+        -0.35
+      ],
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 48,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.4,
+        -0.4
+      ],
+      "variances": [
+        1.0,
+        0.3333333333333333
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 49,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.4,
+        -0.4
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 50,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.4,
+        -0.4
+      ],
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 51,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.45,
+        -0.45
+      ],
+      "variances": [
+        1.0,
+        0.3333333333333333
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 52,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.45,
+        -0.45
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 53,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.45,
+        -0.45
+      ],
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 54,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        1.0,
+        0.1111111111111111
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 55,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        1.0,
+        0.19245008972987526
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 56,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        1.0,
+        0.5
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 57,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        1.0,
+        0.5773502691896257
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 58,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        1.0,
+        1.7320508075688772
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 59,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        1.0,
+        2.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 60,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        1.0,
+        5.196152422706632
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 61,
+      "family": "NIG",
+      "label": "paper",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        1.0,
+        9.0
+      ],
+      "prior": [
+        0.0,
+        0.0
+      ],
+      "mass": 1,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625
+    },
+    {
+      "id": 62,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.6,
+        0.4
+      ],
+      "variances": [
+        0.24,
+        0.24
+      ],
+      "prior": [
+        0.14500000000000007,
+        0.4
+      ],
+      "mass": 8,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 62,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 63,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.6,
+        0.4
+      ],
+      "variances": [
+        0.24,
+        0.24
+      ],
+      "prior": [
+        0.4,
+        0.14500000000000007
+      ],
+      "mass": 8,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 62,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 64,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.6,
+        0.4
+      ],
+      "variances": [
+        0.24,
+        0.24
+      ],
+      "prior": [
+        0.1312500000000001,
+        0.4
+      ],
+      "mass": 8,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 64,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 65,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.6,
+        0.4
+      ],
+      "variances": [
+        0.24,
+        0.24
+      ],
+      "prior": [
+        0.4,
+        0.1312500000000001
+      ],
+      "mass": 8,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 64,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 66,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.6,
+        0.4
+      ],
+      "variances": [
+        0.24,
+        0.24
+      ],
+      "prior": [
+        0.31500000000000006,
+        0.4
+      ],
+      "mass": 24,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 66,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 67,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.6,
+        0.4
+      ],
+      "variances": [
+        0.24,
+        0.24
+      ],
+      "prior": [
+        0.4,
+        0.31500000000000006
+      ],
+      "mass": 24,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 66,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 68,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.6,
+        0.4
+      ],
+      "variances": [
+        0.24,
+        0.24
+      ],
+      "prior": [
+        0.31041666666666673,
+        0.4
+      ],
+      "mass": 24,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 68,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 69,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.6,
+        0.4
+      ],
+      "variances": [
+        0.24,
+        0.24
+      ],
+      "prior": [
+        0.4,
+        0.31041666666666673
+      ],
+      "mass": 24,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 68,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 70,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.8,
+        0.4
+      ],
+      "variances": [
+        0.15999999999999998,
+        0.24
+      ],
+      "prior": [
+        0.2316666666666667,
+        0.4
+      ],
+      "mass": 24,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 70,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 71,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.8,
+        0.4
+      ],
+      "variances": [
+        0.15999999999999998,
+        0.24
+      ],
+      "prior": [
+        0.4,
+        0.2316666666666667
+      ],
+      "mass": 24,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 70,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 72,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.8,
+        0.4
+      ],
+      "variances": [
+        0.15999999999999998,
+        0.24
+      ],
+      "prior": [
+        0.22708333333333333,
+        0.4
+      ],
+      "mass": 24,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 72,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 73,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.8,
+        0.4
+      ],
+      "variances": [
+        0.15999999999999998,
+        0.24
+      ],
+      "prior": [
+        0.4,
+        0.22708333333333333
+      ],
+      "mass": 24,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 72,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 74,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.9,
+        0.65
+      ],
+      "variances": [
+        0.08999999999999998,
+        0.22749999999999998
+      ],
+      "prior": [
+        0.3325,
+        0.65
+      ],
+      "mass": 8,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 74,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 75,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.9,
+        0.65
+      ],
+      "variances": [
+        0.08999999999999998,
+        0.22749999999999998
+      ],
+      "prior": [
+        0.65,
+        0.3325
+      ],
+      "mass": 8,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 74,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 76,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.9,
+        0.65
+      ],
+      "variances": [
+        0.08999999999999998,
+        0.22749999999999998
+      ],
+      "prior": [
+        0.31875000000000003,
+        0.65
+      ],
+      "mass": 8,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 76,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 77,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.9,
+        0.65
+      ],
+      "variances": [
+        0.08999999999999998,
+        0.22749999999999998
+      ],
+      "prior": [
+        0.65,
+        0.31875000000000003
+      ],
+      "mass": 8,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 76,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 78,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.9,
+        0.65
+      ],
+      "variances": [
+        0.08999999999999998,
+        0.22749999999999998
+      ],
+      "prior": [
+        0.5441666666666667,
+        0.65
+      ],
+      "mass": 24,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 78,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 79,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.9,
+        0.65
+      ],
+      "variances": [
+        0.08999999999999998,
+        0.22749999999999998
+      ],
+      "prior": [
+        0.65,
+        0.5441666666666667
+      ],
+      "mass": 24,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 78,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 80,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.9,
+        0.65
+      ],
+      "variances": [
+        0.08999999999999998,
+        0.22749999999999998
+      ],
+      "prior": [
+        0.5395833333333333,
+        0.65
+      ],
+      "mass": 24,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 80,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 81,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.9,
+        0.65
+      ],
+      "variances": [
+        0.08999999999999998,
+        0.22749999999999998
+      ],
+      "prior": [
+        0.65,
+        0.5395833333333333
+      ],
+      "mass": 24,
+      "G": 10,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 80,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 82,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.6,
+        0.4
+      ],
+      "variances": [
+        0.24,
+        0.24
+      ],
+      "prior": [
+        0.34500000000000003,
+        0.4
+      ],
+      "mass": 8,
+      "G": 2,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 82,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 83,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.6,
+        0.4
+      ],
+      "variances": [
+        0.24,
+        0.24
+      ],
+      "prior": [
+        0.4,
+        0.34500000000000003
+      ],
+      "mass": 8,
+      "G": 2,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 82,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 84,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.6,
+        0.4
+      ],
+      "variances": [
+        0.24,
+        0.24
+      ],
+      "prior": [
+        0.33125000000000004,
+        0.4
+      ],
+      "mass": 8,
+      "G": 2,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 84,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 85,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.6,
+        0.4
+      ],
+      "variances": [
+        0.24,
+        0.24
+      ],
+      "prior": [
+        0.4,
+        0.33125000000000004
+      ],
+      "mass": 8,
+      "G": 2,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 84,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 86,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.6,
+        0.4
+      ],
+      "variances": [
+        0.24,
+        0.24
+      ],
+      "prior": [
+        0.3816666666666667,
+        0.4
+      ],
+      "mass": 24,
+      "G": 2,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 86,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 87,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.6,
+        0.4
+      ],
+      "variances": [
+        0.24,
+        0.24
+      ],
+      "prior": [
+        0.4,
+        0.3816666666666667
+      ],
+      "mass": 24,
+      "G": 2,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 86,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 88,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.6,
+        0.4
+      ],
+      "variances": [
+        0.24,
+        0.24
+      ],
+      "prior": [
+        0.3770833333333334,
+        0.4
+      ],
+      "mass": 24,
+      "G": 2,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 88,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 89,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.6,
+        0.4
+      ],
+      "variances": [
+        0.24,
+        0.24
+      ],
+      "prior": [
+        0.4,
+        0.3770833333333334
+      ],
+      "mass": 24,
+      "G": 2,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 88,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 90,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.8,
+        0.4
+      ],
+      "variances": [
+        0.15999999999999998,
+        0.24
+      ],
+      "prior": [
+        0.29500000000000004,
+        0.4
+      ],
+      "mass": 8,
+      "G": 2,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 90,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 91,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.8,
+        0.4
+      ],
+      "variances": [
+        0.15999999999999998,
+        0.24
+      ],
+      "prior": [
+        0.4,
+        0.29500000000000004
+      ],
+      "mass": 8,
+      "G": 2,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 90,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 92,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.8,
+        0.4
+      ],
+      "variances": [
+        0.15999999999999998,
+        0.24
+      ],
+      "prior": [
+        0.28125,
+        0.4
+      ],
+      "mass": 8,
+      "G": 2,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 92,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 93,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.8,
+        0.4
+      ],
+      "variances": [
+        0.15999999999999998,
+        0.24
+      ],
+      "prior": [
+        0.4,
+        0.28125
+      ],
+      "mass": 8,
+      "G": 2,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 92,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 94,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.8,
+        0.4
+      ],
+      "variances": [
+        0.15999999999999998,
+        0.24
+      ],
+      "prior": [
+        0.365,
+        0.4
+      ],
+      "mass": 24,
+      "G": 2,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 94,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 95,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.8,
+        0.4
+      ],
+      "variances": [
+        0.15999999999999998,
+        0.24
+      ],
+      "prior": [
+        0.4,
+        0.365
+      ],
+      "mass": 24,
+      "G": 2,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 94,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 96,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.8,
+        0.4
+      ],
+      "variances": [
+        0.15999999999999998,
+        0.24
+      ],
+      "prior": [
+        0.36041666666666666,
+        0.4
+      ],
+      "mass": 24,
+      "G": 2,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 96,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 97,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.8,
+        0.4
+      ],
+      "variances": [
+        0.15999999999999998,
+        0.24
+      ],
+      "prior": [
+        0.4,
+        0.36041666666666666
+      ],
+      "mass": 24,
+      "G": 2,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 96,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 98,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.9,
+        0.65
+      ],
+      "variances": [
+        0.08999999999999998,
+        0.22749999999999998
+      ],
+      "prior": [
+        0.5825,
+        0.65
+      ],
+      "mass": 8,
+      "G": 2,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 98,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 99,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.9,
+        0.65
+      ],
+      "variances": [
+        0.08999999999999998,
+        0.22749999999999998
+      ],
+      "prior": [
+        0.65,
+        0.5825
+      ],
+      "mass": 8,
+      "G": 2,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 98,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 100,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.9,
+        0.65
+      ],
+      "variances": [
+        0.08999999999999998,
+        0.22749999999999998
+      ],
+      "prior": [
+        0.56875,
+        0.65
+      ],
+      "mass": 8,
+      "G": 2,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 100,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 101,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.9,
+        0.65
+      ],
+      "variances": [
+        0.08999999999999998,
+        0.22749999999999998
+      ],
+      "prior": [
+        0.65,
+        0.56875
+      ],
+      "mass": 8,
+      "G": 2,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 100,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 102,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.9,
+        0.65
+      ],
+      "variances": [
+        0.08999999999999998,
+        0.22749999999999998
+      ],
+      "prior": [
+        0.6275000000000001,
+        0.65
+      ],
+      "mass": 24,
+      "G": 2,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 102,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 103,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.9,
+        0.65
+      ],
+      "variances": [
+        0.08999999999999998,
+        0.22749999999999998
+      ],
+      "prior": [
+        0.65,
+        0.6275000000000001
+      ],
+      "mass": 24,
+      "G": 2,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 102,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 104,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.9,
+        0.65
+      ],
+      "variances": [
+        0.08999999999999998,
+        0.22749999999999998
+      ],
+      "prior": [
+        0.6229166666666667,
+        0.65
+      ],
+      "mass": 24,
+      "G": 2,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 104,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 105,
+      "family": "BB",
+      "label": "targeted",
+      "means": [
+        0.9,
+        0.65
+      ],
+      "variances": [
+        0.08999999999999998,
+        0.22749999999999998
+      ],
+      "prior": [
+        0.65,
+        0.6229166666666667
+      ],
+      "mass": 24,
+      "G": 2,
+      "c": 0.375,
+      "floor": 0.625,
+      "pair": 104,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 106,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        -1.6544999999999999,
+        -0.15
+      ],
+      "mass": 10,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 106,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 107,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        -0.15,
+        -1.6544999999999999
+      ],
+      "mass": 10,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 106,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 108,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        0.0625,
+        0.0625
+      ],
+      "prior": [
+        -1.6544999999999999,
+        -0.15
+      ],
+      "mass": 10,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 108,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 109,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        0.0625,
+        0.0625
+      ],
+      "prior": [
+        -0.15,
+        -1.6544999999999999
+      ],
+      "mass": 10,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 108,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 110,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        0.0004,
+        0.0004
+      ],
+      "prior": [
+        -1.6544999999999999,
+        -0.15
+      ],
+      "mass": 10,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 110,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 111,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        0.0004,
+        0.0004
+      ],
+      "prior": [
+        -0.15,
+        -1.6544999999999999
+      ],
+      "mass": 10,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 110,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 112,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        0.0625,
+        1.0
+      ],
+      "prior": [
+        -1.6544999999999999,
+        -0.15
+      ],
+      "mass": 10,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 112,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 113,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        0.0625,
+        1.0
+      ],
+      "prior": [
+        -0.15,
+        -1.6544999999999999
+      ],
+      "mass": 10,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 112,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 114,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        -0.45089999999999997,
+        -0.15
+      ],
+      "mass": 50,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 114,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 115,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        -0.15,
+        -0.45089999999999997
+      ],
+      "mass": 50,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 114,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 116,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        0.0625,
+        0.0625
+      ],
+      "prior": [
+        -0.45089999999999997,
+        -0.15
+      ],
+      "mass": 50,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 116,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 117,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        0.0625,
+        0.0625
+      ],
+      "prior": [
+        -0.15,
+        -0.45089999999999997
+      ],
+      "mass": 50,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 116,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 118,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        0.0004,
+        0.0004
+      ],
+      "prior": [
+        -0.45089999999999997,
+        -0.15
+      ],
+      "mass": 50,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 118,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 119,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        0.0004,
+        0.0004
+      ],
+      "prior": [
+        -0.15,
+        -0.45089999999999997
+      ],
+      "mass": 50,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 118,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 120,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        0.0625,
+        1.0
+      ],
+      "prior": [
+        -0.45089999999999997,
+        -0.15
+      ],
+      "mass": 50,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 120,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 121,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        0.0625,
+        1.0
+      ],
+      "prior": [
+        -0.15,
+        -0.45089999999999997
+      ],
+      "mass": 50,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 120,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 122,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.4,
+        -0.4
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        -4.412,
+        -0.4
+      ],
+      "mass": 10,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 122,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 123,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.4,
+        -0.4
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        -0.4,
+        -4.412
+      ],
+      "mass": 10,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 122,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 124,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.4,
+        -0.4
+      ],
+      "variances": [
+        0.0625,
+        0.0625
+      ],
+      "prior": [
+        -4.412,
+        -0.4
+      ],
+      "mass": 10,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 124,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 125,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.4,
+        -0.4
+      ],
+      "variances": [
+        0.0625,
+        0.0625
+      ],
+      "prior": [
+        -0.4,
+        -4.412
+      ],
+      "mass": 10,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 124,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 126,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.4,
+        -0.4
+      ],
+      "variances": [
+        0.0004,
+        0.0004
+      ],
+      "prior": [
+        -4.412,
+        -0.4
+      ],
+      "mass": 10,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 126,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 127,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.4,
+        -0.4
+      ],
+      "variances": [
+        0.0004,
+        0.0004
+      ],
+      "prior": [
+        -0.4,
+        -4.412
+      ],
+      "mass": 10,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 126,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 128,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.4,
+        -0.4
+      ],
+      "variances": [
+        0.0625,
+        1.0
+      ],
+      "prior": [
+        -4.412,
+        -0.4
+      ],
+      "mass": 10,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 128,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 129,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.4,
+        -0.4
+      ],
+      "variances": [
+        0.0625,
+        1.0
+      ],
+      "prior": [
+        -0.4,
+        -4.412
+      ],
+      "mass": 10,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 128,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 130,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.4,
+        -0.4
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        -1.2024,
+        -0.4
+      ],
+      "mass": 50,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 130,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 131,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.4,
+        -0.4
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        -0.4,
+        -1.2024
+      ],
+      "mass": 50,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 130,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 132,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.4,
+        -0.4
+      ],
+      "variances": [
+        0.0625,
+        0.0625
+      ],
+      "prior": [
+        -1.2024,
+        -0.4
+      ],
+      "mass": 50,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 132,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 133,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.4,
+        -0.4
+      ],
+      "variances": [
+        0.0625,
+        0.0625
+      ],
+      "prior": [
+        -0.4,
+        -1.2024
+      ],
+      "mass": 50,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 132,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 134,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.4,
+        -0.4
+      ],
+      "variances": [
+        0.0004,
+        0.0004
+      ],
+      "prior": [
+        -1.2024,
+        -0.4
+      ],
+      "mass": 50,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 134,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 135,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.4,
+        -0.4
+      ],
+      "variances": [
+        0.0004,
+        0.0004
+      ],
+      "prior": [
+        -0.4,
+        -1.2024
+      ],
+      "mass": 50,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 134,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 136,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.4,
+        -0.4
+      ],
+      "variances": [
+        0.0625,
+        1.0
+      ],
+      "prior": [
+        -1.2024,
+        -0.4
+      ],
+      "mass": 50,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 136,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 137,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.4,
+        -0.4
+      ],
+      "variances": [
+        0.0625,
+        1.0
+      ],
+      "prior": [
+        -0.4,
+        -1.2024
+      ],
+      "mass": 50,
+      "G": 50,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 136,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 138,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        -0.3045,
+        -0.15
+      ],
+      "mass": 10,
+      "G": 5,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 138,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 139,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        -0.15,
+        -0.3045
+      ],
+      "mass": 10,
+      "G": 5,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 138,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 140,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        0.0625,
+        0.0625
+      ],
+      "prior": [
+        -0.3045,
+        -0.15
+      ],
+      "mass": 10,
+      "G": 5,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 140,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 141,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        0.0625,
+        0.0625
+      ],
+      "prior": [
+        -0.15,
+        -0.3045
+      ],
+      "mass": 10,
+      "G": 5,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 140,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 142,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        0.0004,
+        0.0004
+      ],
+      "prior": [
+        -0.3045,
+        -0.15
+      ],
+      "mass": 10,
+      "G": 5,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 142,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 143,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        0.0004,
+        0.0004
+      ],
+      "prior": [
+        -0.15,
+        -0.3045
+      ],
+      "mass": 10,
+      "G": 5,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 142,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 144,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        0.0625,
+        1.0
+      ],
+      "prior": [
+        -0.3045,
+        -0.15
+      ],
+      "mass": 10,
+      "G": 5,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 144,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 145,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        0.0625,
+        1.0
+      ],
+      "prior": [
+        -0.15,
+        -0.3045
+      ],
+      "mass": 10,
+      "G": 5,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 144,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 146,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        -0.1809,
+        -0.15
+      ],
+      "mass": 50,
+      "G": 5,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 146,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 147,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        -0.15,
+        -0.1809
+      ],
+      "mass": 50,
+      "G": 5,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 146,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 148,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        0.0625,
+        0.0625
+      ],
+      "prior": [
+        -0.1809,
+        -0.15
+      ],
+      "mass": 50,
+      "G": 5,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 148,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 149,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        0.0625,
+        0.0625
+      ],
+      "prior": [
+        -0.15,
+        -0.1809
+      ],
+      "mass": 50,
+      "G": 5,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 148,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 150,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        0.0004,
+        0.0004
+      ],
+      "prior": [
+        -0.1809,
+        -0.15
+      ],
+      "mass": 50,
+      "G": 5,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 150,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 151,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        0.0004,
+        0.0004
+      ],
+      "prior": [
+        -0.15,
+        -0.1809
+      ],
+      "mass": 50,
+      "G": 5,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 150,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 152,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        0.0625,
+        1.0
+      ],
+      "prior": [
+        -0.1809,
+        -0.15
+      ],
+      "mass": 50,
+      "G": 5,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 152,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 153,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.15,
+        -0.15
+      ],
+      "variances": [
+        0.0625,
+        1.0
+      ],
+      "prior": [
+        -0.15,
+        -0.1809
+      ],
+      "mass": 50,
+      "G": 5,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 152,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 154,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.4,
+        -0.4
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        -0.812,
+        -0.4
+      ],
+      "mass": 10,
+      "G": 5,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 154,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 155,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.4,
+        -0.4
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        -0.4,
+        -0.812
+      ],
+      "mass": 10,
+      "G": 5,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 154,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 156,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.4,
+        -0.4
+      ],
+      "variances": [
+        0.0625,
+        0.0625
+      ],
+      "prior": [
+        -0.812,
+        -0.4
+      ],
+      "mass": 10,
+      "G": 5,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 156,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 157,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.4,
+        -0.4
+      ],
+      "variances": [
+        0.0625,
+        0.0625
+      ],
+      "prior": [
+        -0.4,
+        -0.812
+      ],
+      "mass": 10,
+      "G": 5,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 156,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 158,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.4,
+        -0.4
+      ],
+      "variances": [
+        0.0004,
+        0.0004
+      ],
+      "prior": [
+        -0.812,
+        -0.4
+      ],
+      "mass": 10,
+      "G": 5,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 158,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 159,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.4,
+        -0.4
+      ],
+      "variances": [
+        0.0004,
+        0.0004
+      ],
+      "prior": [
+        -0.4,
+        -0.812
+      ],
+      "mass": 10,
+      "G": 5,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 158,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 160,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.4,
+        -0.4
+      ],
+      "variances": [
+        0.0625,
+        1.0
+      ],
+      "prior": [
+        -0.812,
+        -0.4
+      ],
+      "mass": 10,
+      "G": 5,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 160,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 161,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.4,
+        -0.4
+      ],
+      "variances": [
+        0.0625,
+        1.0
+      ],
+      "prior": [
+        -0.4,
+        -0.812
+      ],
+      "mass": 10,
+      "G": 5,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 160,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 162,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.4,
+        -0.4
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        -0.48240000000000005,
+        -0.4
+      ],
+      "mass": 50,
+      "G": 5,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 162,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 163,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.4,
+        -0.4
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "prior": [
+        -0.4,
+        -0.48240000000000005
+      ],
+      "mass": 50,
+      "G": 5,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 162,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 164,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.4,
+        -0.4
+      ],
+      "variances": [
+        0.0625,
+        0.0625
+      ],
+      "prior": [
+        -0.48240000000000005,
+        -0.4
+      ],
+      "mass": 50,
+      "G": 5,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 164,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 165,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.4,
+        -0.4
+      ],
+      "variances": [
+        0.0625,
+        0.0625
+      ],
+      "prior": [
+        -0.4,
+        -0.48240000000000005
+      ],
+      "mass": 50,
+      "G": 5,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 164,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 166,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.4,
+        -0.4
+      ],
+      "variances": [
+        0.0004,
+        0.0004
+      ],
+      "prior": [
+        -0.48240000000000005,
+        -0.4
+      ],
+      "mass": 50,
+      "G": 5,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 166,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 167,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.4,
+        -0.4
+      ],
+      "variances": [
+        0.0004,
+        0.0004
+      ],
+      "prior": [
+        -0.4,
+        -0.48240000000000005
+      ],
+      "mass": 50,
+      "G": 5,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 166,
+      "orientation": "reversed_prior"
+    },
+    {
+      "id": 168,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.4,
+        -0.4
+      ],
+      "variances": [
+        0.0625,
+        1.0
+      ],
+      "prior": [
+        -0.48240000000000005,
+        -0.4
+      ],
+      "mass": 50,
+      "G": 5,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 168,
+      "orientation": "underestimated_best"
+    },
+    {
+      "id": 169,
+      "family": "NIG",
+      "label": "targeted",
+      "means": [
+        0.4,
+        -0.4
+      ],
+      "variances": [
+        0.0625,
+        1.0
+      ],
+      "prior": [
+        -0.4,
+        -0.48240000000000005
+      ],
+      "mass": 50,
+      "G": 5,
+      "c": 1.125,
+      "floor": 0.625,
+      "pair": 168,
+      "orientation": "reversed_prior"
+    }
+  ],
+  "engine_sha256": "03864b7bd8f4dc66097c3096f8808bebde1bb130dc18540d2a6c1234f9712fc1",
+  "numpy": "2.3.2"
+}

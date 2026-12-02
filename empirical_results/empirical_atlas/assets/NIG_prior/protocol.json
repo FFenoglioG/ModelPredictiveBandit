@@ -1,0 +1,696 @@
+{
+  "schema": "nig-sufficient-prior-pilot-v1",
+  "date": "2026-11-16",
+  "family": "NIG",
+  "T": 20000,
+  "N": 2,
+  "G": 50,
+  "replications": 128,
+  "policies": [
+    "MPB_bound",
+    "MPB_calibrated",
+    "TS"
+  ],
+  "environments": [
+    {
+      "id": "correct_k1",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "b417fd23dc5baa94",
+      "pattern": "correct",
+      "strength": 1,
+      "prior": {
+        "mu_0": [
+          0.05,
+          -0.05
+        ],
+        "kappa_0": [
+          1,
+          1
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "bound": {
+        "a": 2.01,
+        "G": 50,
+        "N": 2,
+        "sigma_floor": 0.625,
+        "c": 3.6918933325705066,
+        "p": 1.0,
+        "sigma_max_upper": 1.0,
+        "absolute_prior_mean_error_upper": 1.0,
+        "B0_upper": 1.0,
+        "D_upper": 2.174858125633946,
+        "A_upper": 2.261852450659304,
+        "C": 1.02,
+        "eta": 0.01,
+        "threshold_decimal": "3.69189333257050614976684953649462901733455030277642883203871",
+        "rounding": "Upward from 60-digit Decimal arithmetic"
+      }
+    },
+    {
+      "id": "underestimate_best_k1",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "b417fd23dc5baa94",
+      "pattern": "underestimate_best",
+      "strength": 1,
+      "prior": {
+        "mu_0": [
+          -0.95,
+          -0.05
+        ],
+        "kappa_0": [
+          1,
+          1
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "bound": {
+        "a": 2.01,
+        "G": 50,
+        "N": 2,
+        "sigma_floor": 0.625,
+        "c": 3.6918933325705066,
+        "p": 1.0,
+        "sigma_max_upper": 1.0,
+        "absolute_prior_mean_error_upper": 1.0,
+        "B0_upper": 1.0,
+        "D_upper": 2.174858125633946,
+        "A_upper": 2.261852450659304,
+        "C": 1.02,
+        "eta": 0.01,
+        "threshold_decimal": "3.69189333257050614976684953649462901733455030277642883203871",
+        "rounding": "Upward from 60-digit Decimal arithmetic"
+      }
+    },
+    {
+      "id": "overestimate_inferior_k1",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "b417fd23dc5baa94",
+      "pattern": "overestimate_inferior",
+      "strength": 1,
+      "prior": {
+        "mu_0": [
+          0.05,
+          0.95
+        ],
+        "kappa_0": [
+          1,
+          1
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "bound": {
+        "a": 2.01,
+        "G": 50,
+        "N": 2,
+        "sigma_floor": 0.625,
+        "c": 3.6918933325705066,
+        "p": 1.0,
+        "sigma_max_upper": 1.0,
+        "absolute_prior_mean_error_upper": 1.0,
+        "B0_upper": 1.0,
+        "D_upper": 2.174858125633946,
+        "A_upper": 2.261852450659304,
+        "C": 1.02,
+        "eta": 0.01,
+        "threshold_decimal": "3.69189333257050614976684953649462901733455030277642883203871",
+        "rounding": "Upward from 60-digit Decimal arithmetic"
+      }
+    },
+    {
+      "id": "both_wrong_k1",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "b417fd23dc5baa94",
+      "pattern": "both_wrong",
+      "strength": 1,
+      "prior": {
+        "mu_0": [
+          -0.95,
+          0.95
+        ],
+        "kappa_0": [
+          1,
+          1
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "bound": {
+        "a": 2.01,
+        "G": 50,
+        "N": 2,
+        "sigma_floor": 0.625,
+        "c": 3.6918933325705066,
+        "p": 1.0,
+        "sigma_max_upper": 1.0,
+        "absolute_prior_mean_error_upper": 1.0,
+        "B0_upper": 1.0,
+        "D_upper": 2.174858125633946,
+        "A_upper": 2.261852450659304,
+        "C": 1.02,
+        "eta": 0.01,
+        "threshold_decimal": "3.69189333257050614976684953649462901733455030277642883203871",
+        "rounding": "Upward from 60-digit Decimal arithmetic"
+      }
+    },
+    {
+      "id": "correct_k10",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "b417fd23dc5baa94",
+      "pattern": "correct",
+      "strength": 10,
+      "prior": {
+        "mu_0": [
+          0.05,
+          -0.05
+        ],
+        "kappa_0": [
+          10,
+          10
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "bound": {
+        "a": 2.01,
+        "G": 50,
+        "N": 2,
+        "sigma_floor": 0.625,
+        "c": 6.81925934374499,
+        "p": 10.0,
+        "sigma_max_upper": 1.0,
+        "absolute_prior_mean_error_upper": 1.0,
+        "B0_upper": 10.0,
+        "D_upper": 3.70363736615238,
+        "A_upper": 3.8517828607984756,
+        "C": 1.2,
+        "eta": 0.01,
+        "threshold_decimal": "6.81925934374498974231696751562393149763636100791565574058342",
+        "rounding": "Upward from 60-digit Decimal arithmetic"
+      }
+    },
+    {
+      "id": "underestimate_best_k10",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "b417fd23dc5baa94",
+      "pattern": "underestimate_best",
+      "strength": 10,
+      "prior": {
+        "mu_0": [
+          -0.95,
+          -0.05
+        ],
+        "kappa_0": [
+          10,
+          10
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "bound": {
+        "a": 2.01,
+        "G": 50,
+        "N": 2,
+        "sigma_floor": 0.625,
+        "c": 6.81925934374499,
+        "p": 10.0,
+        "sigma_max_upper": 1.0,
+        "absolute_prior_mean_error_upper": 1.0,
+        "B0_upper": 10.0,
+        "D_upper": 3.70363736615238,
+        "A_upper": 3.8517828607984756,
+        "C": 1.2,
+        "eta": 0.01,
+        "threshold_decimal": "6.81925934374498974231696751562393149763636100791565574058342",
+        "rounding": "Upward from 60-digit Decimal arithmetic"
+      }
+    },
+    {
+      "id": "overestimate_inferior_k10",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "b417fd23dc5baa94",
+      "pattern": "overestimate_inferior",
+      "strength": 10,
+      "prior": {
+        "mu_0": [
+          0.05,
+          0.95
+        ],
+        "kappa_0": [
+          10,
+          10
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "bound": {
+        "a": 2.01,
+        "G": 50,
+        "N": 2,
+        "sigma_floor": 0.625,
+        "c": 6.81925934374499,
+        "p": 10.0,
+        "sigma_max_upper": 1.0,
+        "absolute_prior_mean_error_upper": 1.0,
+        "B0_upper": 10.0,
+        "D_upper": 3.70363736615238,
+        "A_upper": 3.8517828607984756,
+        "C": 1.2,
+        "eta": 0.01,
+        "threshold_decimal": "6.81925934374498974231696751562393149763636100791565574058342",
+        "rounding": "Upward from 60-digit Decimal arithmetic"
+      }
+    },
+    {
+      "id": "both_wrong_k10",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "b417fd23dc5baa94",
+      "pattern": "both_wrong",
+      "strength": 10,
+      "prior": {
+        "mu_0": [
+          -0.95,
+          0.95
+        ],
+        "kappa_0": [
+          10,
+          10
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "bound": {
+        "a": 2.01,
+        "G": 50,
+        "N": 2,
+        "sigma_floor": 0.625,
+        "c": 6.81925934374499,
+        "p": 10.0,
+        "sigma_max_upper": 1.0,
+        "absolute_prior_mean_error_upper": 1.0,
+        "B0_upper": 10.0,
+        "D_upper": 3.70363736615238,
+        "A_upper": 3.8517828607984756,
+        "C": 1.2,
+        "eta": 0.01,
+        "threshold_decimal": "6.81925934374498974231696751562393149763636100791565574058342",
+        "rounding": "Upward from 60-digit Decimal arithmetic"
+      }
+    },
+    {
+      "id": "correct_k100",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "b417fd23dc5baa94",
+      "pattern": "correct",
+      "strength": 100,
+      "prior": {
+        "mu_0": [
+          0.05,
+          -0.05
+        ],
+        "kappa_0": [
+          100,
+          100
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "bound": {
+        "a": 2.01,
+        "G": 50,
+        "N": 2,
+        "sigma_floor": 0.625,
+        "c": 55.28870484561559,
+        "p": 100.0,
+        "sigma_max_upper": 1.0,
+        "absolute_prior_mean_error_upper": 1.0,
+        "B0_upper": 100.0,
+        "D_upper": 18.991429771336723,
+        "A_upper": 19.751086962190193,
+        "C": 3.0,
+        "eta": 0.01,
+        "threshold_decimal": "55.2887048456155883295249386238621628247271291951538319955173",
+        "rounding": "Upward from 60-digit Decimal arithmetic"
+      }
+    },
+    {
+      "id": "underestimate_best_k100",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "b417fd23dc5baa94",
+      "pattern": "underestimate_best",
+      "strength": 100,
+      "prior": {
+        "mu_0": [
+          -0.95,
+          -0.05
+        ],
+        "kappa_0": [
+          100,
+          100
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "bound": {
+        "a": 2.01,
+        "G": 50,
+        "N": 2,
+        "sigma_floor": 0.625,
+        "c": 55.28870484561559,
+        "p": 100.0,
+        "sigma_max_upper": 1.0,
+        "absolute_prior_mean_error_upper": 1.0,
+        "B0_upper": 100.0,
+        "D_upper": 18.991429771336723,
+        "A_upper": 19.751086962190193,
+        "C": 3.0,
+        "eta": 0.01,
+        "threshold_decimal": "55.2887048456155883295249386238621628247271291951538319955173",
+        "rounding": "Upward from 60-digit Decimal arithmetic"
+      }
+    },
+    {
+      "id": "overestimate_inferior_k100",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "b417fd23dc5baa94",
+      "pattern": "overestimate_inferior",
+      "strength": 100,
+      "prior": {
+        "mu_0": [
+          0.05,
+          0.95
+        ],
+        "kappa_0": [
+          100,
+          100
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "bound": {
+        "a": 2.01,
+        "G": 50,
+        "N": 2,
+        "sigma_floor": 0.625,
+        "c": 55.28870484561559,
+        "p": 100.0,
+        "sigma_max_upper": 1.0,
+        "absolute_prior_mean_error_upper": 1.0,
+        "B0_upper": 100.0,
+        "D_upper": 18.991429771336723,
+        "A_upper": 19.751086962190193,
+        "C": 3.0,
+        "eta": 0.01,
+        "threshold_decimal": "55.2887048456155883295249386238621628247271291951538319955173",
+        "rounding": "Upward from 60-digit Decimal arithmetic"
+      }
+    },
+    {
+      "id": "both_wrong_k100",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "b417fd23dc5baa94",
+      "pattern": "both_wrong",
+      "strength": 100,
+      "prior": {
+        "mu_0": [
+          -0.95,
+          0.95
+        ],
+        "kappa_0": [
+          100,
+          100
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "bound": {
+        "a": 2.01,
+        "G": 50,
+        "N": 2,
+        "sigma_floor": 0.625,
+        "c": 55.28870484561559,
+        "p": 100.0,
+        "sigma_max_upper": 1.0,
+        "absolute_prior_mean_error_upper": 1.0,
+        "B0_upper": 100.0,
+        "D_upper": 18.991429771336723,
+        "A_upper": 19.751086962190193,
+        "C": 3.0,
+        "eta": 0.01,
+        "threshold_decimal": "55.2887048456155883295249386238621628247271291951538319955173",
+        "rounding": "Upward from 60-digit Decimal arithmetic"
+      }
+    }
+  ],
+  "classification": "Prospective exploratory NIG pilot following BB findings. No prior-condition filtering, no new empirical coefficient tuning, no assumed superiority.",
+  "question": "Does finite sufficient exploration reduce failures from wrong NIG prior means, and what regret cost does it impose under correct and incorrect priors?",
+  "hypotheses": [
+    "A strong underestimated best-arm prior may suppress corrective observations.",
+    "The NIG variance update may change recovery relative to BB; no cross-family equivalence is assumed.",
+    "Sufficient exploration may improve recovery while increasing ordinary exploration cost."
+  ],
+  "calibration": {
+    "source": "results/nig_fixed_optimal_grid81/20261105_fixed_optimal_9x9_floor0p625_c_G/selection.json",
+    "sha256": "70fbd88f1a3b2125e7db83aaacd3af5f08a1982194d89d6bf10e2f259870c5fc",
+    "selected": {
+      "name": "MPB_G50_c1.125_f0.625",
+      "N": 2,
+      "G": 50,
+      "c": 1.125,
+      "sigma_floor": 0.625
+    },
+    "transfer": "Original independently calibrated c=1.125,floor=.625,G=50,N=2 retained without prior-specific tuning."
+  },
+  "bound_selection": "Finite sufficient condition at a=2.01,N=2,G=50,floor=.625, using declared class bounds sigma_max<=1 and max_i |mu_0,i-theta_i|<=1. Hence B0<=p; c is fixed across all four mean patterns at a given kappa. This uses valid scale/error bounds; it is not parameter-free or an exact per-instance C1 minimum.",
+  "information": "All policies share identical NIG priors. Bound selection additionally assumes valid class-wide noise and mean-error bounds; those bounds are not estimated from evaluation rewards. Correct-mean priors are oracle controls. Their inclusion does not imply practical knowledge of true means.",
+  "prior_design": "Vary mean locations and kappa_0 only; alpha_0=3,beta_0=2 remain fixed, with prior expected observation variance 1. Kappa is mean precision, not joint mean/variance prior strength. Mean errors have magnitude 1 (one observation standard deviation, ten gaps).",
+  "formulation": {
+    "reference": "/Users/ffg/Downloads/formulation_proof.tex",
+    "variant": "Existing exact native N=2 fully relaxed adaptive NIG planner; canonical implementations unchanged.",
+    "gamma": "c*sqrt(log(k+1))*Z(k)/sigma_hat_i(x(k+n))",
+    "Z": "max(sigma_floor,sigma_hat_a(x(k))); a is real-state posterior-mean leader.",
+    "frozen": "Numerical Z, empirical rewards and real decision clock remain fixed within each solve.",
+    "execution": "Largest first allocation; uniform over exact allocation ties. Existing smallest-permuted-label leader tie rule, allowed by supplied formulation.",
+    "clock": "k=completed observations+1; N fixed through final decision.",
+    "initialization": "Both MPBs: G=50 per arm in common round-robin order, included in T and regret. TS: no forced warm-up.",
+    "TS": "Unchanged native hierarchical Gamma precision / Normal mean posterior sampler."
+  },
+  "randomness": {
+    "seed_base": 2026111661,
+    "phases": {
+      "smoke": 101,
+      "benchmark": 202,
+      "evaluation": 303
+    },
+    "pairing": "Shared Gaussian per-arm stacks indexed by own pull count, shared randomized labels, independent policy RNG streams. Same truth and replicate share banks across all 12 prior conditions.",
+    "purpose": {
+      "bank": 0,
+      "permutation": 1,
+      "MPB_bound": 100,
+      "MPB_calibrated": 101,
+      "TS": 999
+    },
+    "inference": "Replicate is independent; prior conditions sharing a bank are not independent pooled observations."
+  },
+  "diagnostics": {
+    "stride": 100,
+    "late_window": 2000,
+    "late_failure": "At most 10% optimal-arm selections in the final 2000 decisions.",
+    "recovery": "Current posterior leader and first saved correct leader after warm-up; checkpoint-censored, not permanent recovery.",
+    "raw": "Lossless packed actions, float64 checkpoint states and plans, counts, timing, and exact bank recipe/checksum. Full reward bank stored once per phase/replicate."
+  },
+  "inference": {
+    "bootstrap_draws": 2000,
+    "bootstrap_seed": 2026111662,
+    "intervals": "Pointwise paired Student-t mean differences, paired bootstrap check, Wilson failure-rate intervals; exploratory, not simultaneous confirmatory tests.",
+    "caveats": "One gap, one noise setting, one error magnitude, 128 replicates. No estimated frequency of bad priors and no variance-prior misspecification sweep."
+  },
+  "exceptions": "No Nash metrics. No depth or arm-count sweep. Fully relaxed planning has no one-hot current candidate values. Fixed floor and G deliberately isolate exploration calibration; corollary approaches also require changing these quantities.",
+  "source_sha256": "82218a169a4819f1d772176cccf4c4a2008ef308aa2561a64e0b4074b21d0196",
+  "library_sha256": "480b200bc62e327cc4ced1b1437a172c7a997551382fac9244795190edfd111d",
+  "template_paper.tex_sha256": "886c4adcf757dc78c6abbb714ee0ef862985557cb0348bd7eca92ba579720846",
+  "formulation_proof.tex_sha256": "fc920b405270a3724bc51e814c9a1bd8137fd90b0434d16b501b7fc8758f6e00"
+}

@@ -1,0 +1,69 @@
+{
+  "pages": {
+    "NIG_plan_h.html": {
+      "figures": 7,
+      "tables": 3,
+      "links": 38
+    },
+    "index.html": {
+      "figures": 0,
+      "tables": 0,
+      "links": 19
+    },
+    "NIG_prior.html": {
+      "figures": 7,
+      "tables": 1,
+      "links": 26
+    },
+    "NIG_exploration_extensions.html": {
+      "figures": 22,
+      "tables": 6,
+      "links": 83
+    },
+    "BB_2_arm.html": {
+      "figures": 4,
+      "tables": 1,
+      "links": 21
+    },
+    "NIG_10_20.html": {
+      "figures": 4,
+      "tables": 2,
+      "links": 23
+    },
+    "BB_prior.html": {
+      "figures": 8,
+      "tables": 1,
+      "links": 30
+    },
+    "NIG_2_arm.html": {
+      "figures": 6,
+      "tables": 2,
+      "links": 26
+    }
+  },
+  "total_figures": 58,
+  "verified_exports": 108,
+  "all_links_and_anchors_valid": true,
+  "issues": [],
+  "fresh_evaluation_validation": {
+    "policy_rows_checked_against_saved_endpoints": 140,
+    "paired_comparisons_checked": 252,
+    "statistics": [
+      "mean",
+      "95% mean intervals",
+      "median",
+      "q95",
+      "late-failure counts",
+      "paired mean differences",
+      "paired 95% intervals",
+      "paired win rates"
+    ]
+  },
+  "browser_checks": {
+    "home_and_updated_pages_loaded": true,
+    "new_figures_visually_reviewed": true,
+    "complete_condition_table_expands": true,
+    "no_document_overflow_at_default_viewport": true,
+    "preview": "preview.png"
+  }
+}

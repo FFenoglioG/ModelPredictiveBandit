@@ -1,0 +1,14 @@
+{
+  "status": "verified",
+  "environments": 88,
+  "paired_contexts": 90112,
+  "inherited_pairs": 22528,
+  "new_pairs": 67584,
+  "original_raw_bytes_unchanged": true,
+  "all_raw_and_receipt_hashes_verified": true,
+  "all_replication_ids_unique_and_contiguous": true,
+  "all_algorithm_settings_unchanged": true,
+  "frozen_simulation_sources_unchanged": true,
+  "benchmark_historical_replay": true,
+  "all_policies_exercised_at_full_T_before_new_evaluation": true
+}

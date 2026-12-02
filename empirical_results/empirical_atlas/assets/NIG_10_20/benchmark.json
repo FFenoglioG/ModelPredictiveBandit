@@ -1,0 +1,71 @@
+{
+  "passed": true,
+  "historical_replay_exact": true,
+  "records": [
+    {
+      "study": "unrestricted",
+      "M": 10,
+      "environment": "nig_df0b9bddd2e53d07",
+      "seconds_per_pair": 0.30216222908347845,
+      "bytes_per_pair": 56196.0
+    },
+    {
+      "study": "unrestricted",
+      "M": 10,
+      "environment": "nig_6e2632e39e0b93e3",
+      "seconds_per_pair": 0.27344814594835043,
+      "bytes_per_pair": 30750.5
+    },
+    {
+      "study": "unrestricted",
+      "M": 20,
+      "environment": "nig_d3b9359bae09103e",
+      "seconds_per_pair": 0.6869291039183736,
+      "bytes_per_pair": 80768.5
+    },
+    {
+      "study": "unrestricted",
+      "M": 20,
+      "environment": "nig_a1b6e11eedf9b245",
+      "seconds_per_pair": 0.6603517499752343,
+      "bytes_per_pair": 82185.0
+    },
+    {
+      "study": "restricted10",
+      "M": 10,
+      "environment": "nig_cae689c427f0059d",
+      "seconds_per_pair": 0.2870502704754472,
+      "bytes_per_pair": 49320.5
+    },
+    {
+      "study": "restricted10",
+      "M": 10,
+      "environment": "nig_1ab022320a11420c",
+      "seconds_per_pair": 0.2735246461816132,
+      "bytes_per_pair": 51221.0
+    },
+    {
+      "study": "restricted20",
+      "M": 20,
+      "environment": "nig_33cd8f72e9365877",
+      "seconds_per_pair": 0.6637443960644305,
+      "bytes_per_pair": 89060.0
+    },
+    {
+      "study": "restricted20",
+      "M": 20,
+      "environment": "nig_649bdcf8d9070258",
+      "seconds_per_pair": 0.6560851039830595,
+      "bytes_per_pair": 84757.0
+    }
+  ],
+  "estimated_worker_seconds": 35078.40908628702,
+  "estimated_additional_bytes": 4691529600.0,
+  "free_bytes": 7569158144,
+  "disk_margin_bytes": 2877628544.0,
+  "smoke_T": 2000,
+  "benchmark_T": 200000,
+  "new_pairs": 67584,
+  "historical_pairs": 22528,
+  "merged_pairs": 90112
+}

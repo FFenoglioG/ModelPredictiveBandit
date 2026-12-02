@@ -1,0 +1,19 @@
+{
+  "question": "How often does extending planning from N=2 to N=20 change the first arm at later NIG checkpoints, and when is a change required by the planning objective?",
+  "hypothesis": "When empirical means are close to truth, predicted mean movement is small, particularly for well-sampled arms. Longer plans can still change the first arm at close acquisition scores or through the ordering of equally valuable plans.",
+  "classification": "Retrospective same-state audit of previously evaluated N=2 prefixes",
+  "source": "empirical_study/NIG/NIG_plan_h/results/nig_depth_long/20261119_T200000_R1024",
+  "source_policy": "MPB_N2",
+  "gap": 0.05,
+  "variance_ratios": [0.1111111111111111, 1, 9],
+  "completed_pulls": [50000, 100000],
+  "replications_per_cell": 1024,
+  "planning_horizons": [2, 20],
+  "selection": "Use every replication ID 0 through 1023 in each fixed cell and checkpoint. Preserve true means, priors, initialisation, the empirical reward estimate, decision clock, archived leader scale and the permutation of arm labels.",
+  "plan_selection": "Use the same lexicographic binary64 maximizing-plan convention in permuted arm order as the archived N=2 solver and the N=10 extension. Validate archived N=2 values and actions and smoke-test parity with the native N=10 solver on the same states. The convexity guard certifies reduction of the fully relaxed problem to vertices for these states.",
+  "objective_comparison": "Use the independently computed count-based objective and first-stage dominance constraints q_0,i >= q_0,j with an absolute tolerance of 1e-10 total objective units. With the certified separately convex objective, the first row can be fixed at a pure arm or equal allocation, and the remaining rows can be fixed at vertices. Distinguish strict opposite preferences, a tie at N=2 only, a tie at N=20 only and a tie at both horizons.",
+  "accuracy_diagnostic": "Record pull counts and absolute empirical reward errors relative to the true gap, the immediate acquisition gap, predicted mean and bonus movement at 19 cumulative predicted pulls, and leader correctness. For switched cases, check how freezing the predicted means at the real posterior means affects the first-arm result, with the exploration bonus otherwise unchanged.",
+  "inference": "Report pointwise Wilson 95% intervals for switch and strict-reversal frequencies within each fixed cell and checkpoint. Checkpoints from the same replication are dependent. Describe one-decision pseudo-regret and its full discrete distribution. This audit has no post-checkpoint rollout or external policy arm.",
+  "example_selection": "If switches exist, plot the smallest replication ID among switches in ascending variance-ratio and checkpoint order. Also retain all switching state rows for inspection. If there are no switches, plot the state closest to a change in the N=20 first-arm dominance-constrained values, using the same order to break ties.",
+  "smoke": "First block of eight replications in every cell and both checkpoints. Verify archived hashes, reward replay, first-arm and objective consistency, historical N=10 solver parity, and output tables before the full audit."
+}

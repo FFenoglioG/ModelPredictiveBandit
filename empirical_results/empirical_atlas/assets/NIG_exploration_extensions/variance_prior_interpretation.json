@@ -1,0 +1,7 @@
+{
+  "paragraphs": [
+    "This fresh evaluation retains all 18 pilot conditions: two prior-mean patterns, three common prior expected variances (.25,1,4), and alpha in {3,30,100}; kappa=10 and true variances (1,1). Increasing alpha at fixed expected variance changes concentration and tail shape while preserving marginal prior mean variance. Changing expected variance changes marginal prior mean variance too.",
+    "At alpha=100, prior expected variance .25, and an underestimated best-arm mean: Bound-selected MPB: mean regret 588.36, 0/1024 late failures; Calibrated MPB: mean regret 96.41, 2/1024 late failures; TS: mean regret 1998.23, 1023/1024 late failures.",
+    "Calibrated MPB has lower mean regret in all 18 conditions. The variance-prior study therefore does not establish that the sufficient coefficient is necessary for the observed protection. Both MPBs have 50 warm-up pulls per arm; TS is unforced. Their comparison evaluates full policies, not exploration alone."
+  ]
+}

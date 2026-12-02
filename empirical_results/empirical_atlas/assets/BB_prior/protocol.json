@@ -1,0 +1,508 @@
+{
+  "schema": "bb-bad-prior-pilot-v1",
+  "date": "2026-11-16",
+  "family": "BB",
+  "T": 20000,
+  "replications": 128,
+  "environments": [
+    {
+      "id": "correct_p2",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.6,
+        0.5
+      ],
+      "truth_id": "6b09d79a19666651",
+      "pattern": "correct",
+      "strength": 2,
+      "prior_means": [
+        0.6,
+        0.5
+      ],
+      "prior": {
+        "alpha": [
+          1.2,
+          1.0
+        ],
+        "beta": [
+          0.8,
+          1.0
+        ]
+      },
+      "bound": {
+        "cv": 2.59289225203184,
+        "threshold_decimal": "2.59289225203183959549536057735245711007148243252188523408116",
+        "denominator": 0.8270580193070293,
+        "a": 1.01,
+        "N": 2,
+        "G": 10,
+        "p_max": 2.0,
+        "rounding": "Upward from 60-digit Decimal threshold"
+      }
+    },
+    {
+      "id": "underestimate_best_p2",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.6,
+        0.5
+      ],
+      "truth_id": "6b09d79a19666651",
+      "pattern": "underestimate_best",
+      "strength": 2,
+      "prior_means": [
+        0.2,
+        0.5
+      ],
+      "prior": {
+        "alpha": [
+          0.4,
+          1.0
+        ],
+        "beta": [
+          1.6,
+          1.0
+        ]
+      },
+      "bound": {
+        "cv": 2.59289225203184,
+        "threshold_decimal": "2.59289225203183959549536057735245711007148243252188523408116",
+        "denominator": 0.8270580193070293,
+        "a": 1.01,
+        "N": 2,
+        "G": 10,
+        "p_max": 2.0,
+        "rounding": "Upward from 60-digit Decimal threshold"
+      }
+    },
+    {
+      "id": "overestimate_inferior_p2",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.6,
+        0.5
+      ],
+      "truth_id": "6b09d79a19666651",
+      "pattern": "overestimate_inferior",
+      "strength": 2,
+      "prior_means": [
+        0.6,
+        0.9
+      ],
+      "prior": {
+        "alpha": [
+          1.2,
+          1.8
+        ],
+        "beta": [
+          0.8,
+          0.19999999999999996
+        ]
+      },
+      "bound": {
+        "cv": 2.59289225203184,
+        "threshold_decimal": "2.59289225203183959549536057735245711007148243252188523408116",
+        "denominator": 0.8270580193070293,
+        "a": 1.01,
+        "N": 2,
+        "G": 10,
+        "p_max": 2.0,
+        "rounding": "Upward from 60-digit Decimal threshold"
+      }
+    },
+    {
+      "id": "both_wrong_p2",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.6,
+        0.5
+      ],
+      "truth_id": "6b09d79a19666651",
+      "pattern": "both_wrong",
+      "strength": 2,
+      "prior_means": [
+        0.2,
+        0.9
+      ],
+      "prior": {
+        "alpha": [
+          0.4,
+          1.8
+        ],
+        "beta": [
+          1.6,
+          0.19999999999999996
+        ]
+      },
+      "bound": {
+        "cv": 2.59289225203184,
+        "threshold_decimal": "2.59289225203183959549536057735245711007148243252188523408116",
+        "denominator": 0.8270580193070293,
+        "a": 1.01,
+        "N": 2,
+        "G": 10,
+        "p_max": 2.0,
+        "rounding": "Upward from 60-digit Decimal threshold"
+      }
+    },
+    {
+      "id": "correct_p10",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.6,
+        0.5
+      ],
+      "truth_id": "6b09d79a19666651",
+      "pattern": "correct",
+      "strength": 10,
+      "prior_means": [
+        0.6,
+        0.5
+      ],
+      "prior": {
+        "alpha": [
+          6.0,
+          5.0
+        ],
+        "beta": [
+          4.0,
+          5.0
+        ]
+      },
+      "bound": {
+        "cv": 8.097761710400217,
+        "threshold_decimal": "8.09776171040021612094315252333524953794765062645137921916291",
+        "denominator": 0.6400655593423542,
+        "a": 1.01,
+        "N": 2,
+        "G": 10,
+        "p_max": 10.0,
+        "rounding": "Upward from 60-digit Decimal threshold"
+      }
+    },
+    {
+      "id": "underestimate_best_p10",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.6,
+        0.5
+      ],
+      "truth_id": "6b09d79a19666651",
+      "pattern": "underestimate_best",
+      "strength": 10,
+      "prior_means": [
+        0.2,
+        0.5
+      ],
+      "prior": {
+        "alpha": [
+          2.0,
+          5.0
+        ],
+        "beta": [
+          8.0,
+          5.0
+        ]
+      },
+      "bound": {
+        "cv": 8.097761710400217,
+        "threshold_decimal": "8.09776171040021612094315252333524953794765062645137921916291",
+        "denominator": 0.6400655593423542,
+        "a": 1.01,
+        "N": 2,
+        "G": 10,
+        "p_max": 10.0,
+        "rounding": "Upward from 60-digit Decimal threshold"
+      }
+    },
+    {
+      "id": "overestimate_inferior_p10",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.6,
+        0.5
+      ],
+      "truth_id": "6b09d79a19666651",
+      "pattern": "overestimate_inferior",
+      "strength": 10,
+      "prior_means": [
+        0.6,
+        0.9
+      ],
+      "prior": {
+        "alpha": [
+          6.0,
+          9.0
+        ],
+        "beta": [
+          4.0,
+          1.0
+        ]
+      },
+      "bound": {
+        "cv": 8.097761710400217,
+        "threshold_decimal": "8.09776171040021612094315252333524953794765062645137921916291",
+        "denominator": 0.6400655593423542,
+        "a": 1.01,
+        "N": 2,
+        "G": 10,
+        "p_max": 10.0,
+        "rounding": "Upward from 60-digit Decimal threshold"
+      }
+    },
+    {
+      "id": "both_wrong_p10",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.6,
+        0.5
+      ],
+      "truth_id": "6b09d79a19666651",
+      "pattern": "both_wrong",
+      "strength": 10,
+      "prior_means": [
+        0.2,
+        0.9
+      ],
+      "prior": {
+        "alpha": [
+          2.0,
+          9.0
+        ],
+        "beta": [
+          8.0,
+          1.0
+        ]
+      },
+      "bound": {
+        "cv": 8.097761710400217,
+        "threshold_decimal": "8.09776171040021612094315252333524953794765062645137921916291",
+        "denominator": 0.6400655593423542,
+        "a": 1.01,
+        "N": 2,
+        "G": 10,
+        "p_max": 10.0,
+        "rounding": "Upward from 60-digit Decimal threshold"
+      }
+    },
+    {
+      "id": "correct_p100",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.6,
+        0.5
+      ],
+      "truth_id": "6b09d79a19666651",
+      "pattern": "correct",
+      "strength": 100,
+      "prior_means": [
+        0.6,
+        0.5
+      ],
+      "prior": {
+        "alpha": [
+          60.0,
+          50.0
+        ],
+        "beta": [
+          40.0,
+          50.0
+        ]
+      },
+      "bound": {
+        "cv": 157.37606917014153,
+        "threshold_decimal": "157.376069170141525417452509152551647128307698213766358439794",
+        "denominator": 0.25015011259383213,
+        "a": 1.01,
+        "N": 2,
+        "G": 10,
+        "p_max": 100.0,
+        "rounding": "Upward from 60-digit Decimal threshold"
+      }
+    },
+    {
+      "id": "underestimate_best_p100",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.6,
+        0.5
+      ],
+      "truth_id": "6b09d79a19666651",
+      "pattern": "underestimate_best",
+      "strength": 100,
+      "prior_means": [
+        0.2,
+        0.5
+      ],
+      "prior": {
+        "alpha": [
+          20.0,
+          50.0
+        ],
+        "beta": [
+          80.0,
+          50.0
+        ]
+      },
+      "bound": {
+        "cv": 157.37606917014153,
+        "threshold_decimal": "157.376069170141525417452509152551647128307698213766358439794",
+        "denominator": 0.25015011259383213,
+        "a": 1.01,
+        "N": 2,
+        "G": 10,
+        "p_max": 100.0,
+        "rounding": "Upward from 60-digit Decimal threshold"
+      }
+    },
+    {
+      "id": "overestimate_inferior_p100",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.6,
+        0.5
+      ],
+      "truth_id": "6b09d79a19666651",
+      "pattern": "overestimate_inferior",
+      "strength": 100,
+      "prior_means": [
+        0.6,
+        0.9
+      ],
+      "prior": {
+        "alpha": [
+          60.0,
+          90.0
+        ],
+        "beta": [
+          40.0,
+          10.0
+        ]
+      },
+      "bound": {
+        "cv": 157.37606917014153,
+        "threshold_decimal": "157.376069170141525417452509152551647128307698213766358439794",
+        "denominator": 0.25015011259383213,
+        "a": 1.01,
+        "N": 2,
+        "G": 10,
+        "p_max": 100.0,
+        "rounding": "Upward from 60-digit Decimal threshold"
+      }
+    },
+    {
+      "id": "both_wrong_p100",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.6,
+        0.5
+      ],
+      "truth_id": "6b09d79a19666651",
+      "pattern": "both_wrong",
+      "strength": 100,
+      "prior_means": [
+        0.2,
+        0.9
+      ],
+      "prior": {
+        "alpha": [
+          20.0,
+          90.0
+        ],
+        "beta": [
+          80.0,
+          10.0
+        ]
+      },
+      "bound": {
+        "cv": 157.37606917014153,
+        "threshold_decimal": "157.376069170141525417452509152551647128307698213766358439794",
+        "denominator": 0.25015011259383213,
+        "a": 1.01,
+        "N": 2,
+        "G": 10,
+        "p_max": 100.0,
+        "rounding": "Upward from 60-digit Decimal threshold"
+      }
+    }
+  ],
+  "policies": [
+    "MPB_bound",
+    "MPB_calibrated",
+    "TS"
+  ],
+  "planning": {
+    "N": 2,
+    "Gs": [
+      10,
+      10
+    ],
+    "calibrated_cv": 0.375
+  },
+  "classification": "Prospective exploratory pilot; one truth, 12 prior conditions; no retuning or outcome-based filtering.",
+  "user_scope": "User explicitly corrected the family to BB on 2026-11-16; supersedes older NIG-only prior-study note.",
+  "research_question": "Can bound-selected exploration recover from confidently wrong Beta priors, and what does it cost with correct prior means?",
+  "hypotheses": [
+    "Underestimating the best arm can suppress corrective observations.",
+    "Overestimating the inferior arm can be corrected through its repeated observations.",
+    "Increasing prior strength can increase persistence, while bound selection also increases exploration cost.",
+    "No policy superiority is assumed. Correct-mean controls occur at every strength."
+  ],
+  "prior_design": "alpha_i=strength*prior_mean_i; beta_i=strength*(1-prior_mean_i). Equal total mass on both arms. Wrong mean errors have magnitude 0.4. Correct means use simulator truth as an oracle control, shared by all policies.",
+  "calibration": {
+    "source": "results/bb_cv_heatmap/20261102_T20000/selection.json",
+    "sha256": "f6e42fce2c55dd9e55677b8e03b9eb4a4f268ae0e0829bc492978ba1ba778456",
+    "cv": 0.375,
+    "G": 10,
+    "N": 2,
+    "T": 20000,
+    "transfer": "Existing independent uniform-prior calibration transferred unchanged; no bad-prior-specific retuning."
+  },
+  "bound_selection": "The theorem threshold at a=1.01,N=2,G=10 for each known prior mass. Held fixed across all prior-mean patterns at that strength. No true means are used in coefficient selection.",
+  "formulation": {
+    "variant": "Existing fully relaxed N=2 BB reference/article planner, exact finite branch reduction, largest-first-allocation execution.",
+    "index": "mu_i(x)+cv*sqrt(log(k+1)/(alpha_i+beta_i+1))",
+    "prediction": "Empirical reward means and real decision index fixed throughout each constrained solve.",
+    "initialization": "Both MPBs: identical G=10 round-robin observations per arm, included in regret and T. TS: no forced warm-up, acts from decision one.",
+    "TS": "Existing log-Gamma Beta-logit sampler, unchanged.",
+    "clock": "k=completed observations+1"
+  },
+  "randomness": {
+    "seed_base": 2026111691,
+    "phases": {
+      "smoke": 101,
+      "benchmark": 202,
+      "evaluation": 303
+    },
+    "pairing": "Shared Bernoulli per-arm stacks by own pull count and randomized labels. Same reward stacks and policy seeds across all 12 prior conditions for each replicate. Independent RNGs across policies.",
+    "inference": "Replication is the independent unit; conditions within a replication are paired, never treated as independent pooled runs."
+  },
+  "diagnostics": {
+    "late_window": 2000,
+    "late_failure": "At most 10% optimal selections in final 2000 decisions.",
+    "recovery": "Current posterior leader and first saved correct leader at or after 20; checkpoint-censored, not permanent recovery.",
+    "raw": "Existing lossless packed actions and observed reward prefixes, checkpoint counts/successes, full N=2 plans and timings."
+  },
+  "inference": {
+    "intervals": "Pointwise paired t intervals; Wilson event-rate intervals; paired bootstrap checks for mean differences.",
+    "bootstrap_draws": 2000,
+    "bootstrap_seed": 2026111692,
+    "caveats": "Pilot intervals are not simultaneous. q99 and rare-failure estimates are imprecise at 128 replications. One truth and one error magnitude; no frequency-of-bad-priors claim."
+  },
+  "exceptions": "No Nash metrics; N and M fixed. No one-hot candidate values because all planning stages are relaxed. No claims about independent effects of depth or arbitrary-prior optimal calibration.",
+  "source_sha256": "6a6ebe6771aef1a1ec021c1b5872b660f3f2af4d25dc062c50e213a1a0c5b666",
+  "library_sha256": "427253a48163d73460ecbb46a7f253613a5dac45ed14eeaea83558732f8e70ed",
+  "paper_reference_sha256": "de71e524aa91c35265c33bd9f36067bf95b68ddbefea97649d07208714d5094a"
+}

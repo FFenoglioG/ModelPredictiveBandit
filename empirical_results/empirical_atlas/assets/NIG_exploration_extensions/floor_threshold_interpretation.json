@@ -1,0 +1,7 @@
+{
+  "paragraphs": [
+    "Eight contexts cross kappa {10,100}, correct/underestimated-best prior means, and variance priors (alpha,beta)=(3,2) or (100,396). Bound floors {.3125,.625,1.25,2.5,5} follow the sufficient c threshold; calibrated MPB and TS remain fixed. Both true variances are 1. The publication plot averages the two variance-prior profiles within each replication; the diagnostic figure and tables retain each separately.",
+    "Under underestimated best-arm means at kappa=10, the paired mean-regret reduction from floor .625 to 1.25 is 166.85, with pointwise 95% CI [164.97,168.74]. Full floor means and intervals are saved in publication/floor_aggregates.csv.",
+    "The product c*floor is fixed along the chosen threshold, and cZ=c*floor*max(1,sigma_hat_leader/floor). Raising the floor keeps minimum effective exploration fixed and limits scale-driven increases. This changes c and floor together. With G fixed, it does not attain the corollary infimum or establish a universally best floor."
+  ]
+}

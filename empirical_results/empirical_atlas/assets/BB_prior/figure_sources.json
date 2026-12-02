@@ -1,0 +1,18 @@
+{
+  "empirical_study/atlas_figures.py": "e338a200796d37db4dcba605b790e3cac4b754e022cbe7ac02e5164dcc98a5ba",
+  "scripts/build_paper_appendix_figures.py": "89687487c474da07bb50c68db626956e390a293bb89dbec6764bcf498b8daf92",
+  "scripts/write_nig_combined_subsection.py": "ae98e712a7297b6ad5d9e8479e40f6c3fc86093eda73e3612bc0fe55f3718044",
+  "empirical_study/NIG/NIG_plan_h/results/nig_equal_variance_extension/20261117/protocol.json": "457e90f62e6105efecfe52732616ac932313d4b5936a27f26c6df9bba3772b81",
+  "empirical_study/NIG/NIG_plan_h/results/nig_equal_variance_extension/20261117/progress.json": "ae44a2137871bd48958b810946e4fa66a5274f9939285cebca9de746f5063eca",
+  "empirical_study/NIG/NIG_plan_h/results/nig_equal_variance_extension/20261117/environment_depth_effects.csv": "ef970a0ecd648e9cbe8d70128affe3cb62c36524493969d58ae4f7cf0856f0c9",
+  "empirical_study/NIG/NIG_plan_h/results/nig_equal_variance_extension/20261117/extension_policy_summary.csv": "4431984fc80f0f84e03c53640f1d2ae5cecf844316086cb666f1e0e950220cf5",
+  "results/bb_bad_prior_pilot/20261116_G10_T20000_R128/protocol.json": "37ba8d25335129afe666b6685073f44bdab89182eccfb51cf54675bdb8db5e9b",
+  "results/bb_bad_prior_pilot/20261116_G10_T20000_R128/analysis/policy_summary.csv": "35e2c8d2a7e211d3e21a680268003c646466b65f245ca40c41390c40881868d4",
+  "results/bb_bad_prior_pilot/20261116_G10_T20000_R128/analysis/endpoints.npz": "d835ab51789f1ff87316d16fb99978a7aeb75165844e87aa30b24f68d22a863b",
+  "results/nig_exploration_extensions/20261116_T20000_R1024_fresh/variance_assignment/protocol.json": "37b1df04c18daac35048be982af0f88fe1dc1124b9d545ae8f62e8595c13e60f",
+  "results/nig_exploration_extensions/20261116_T20000_R1024_fresh/variance_assignment/analysis/policy_summary.csv": "d5e701a252189e5dd4fa61bdbe380cc97e56519c88f1226bae3e028b0d9fef0e",
+  "results/nig_exploration_extensions/20261116_T20000_R1024_fresh/variance_assignment/analysis/endpoints.npz": "b64616b257d7022df2ecf385f38fe181777c10c2b6b8983a6b0af74903cba9d2",
+  "results/nig_exploration_extensions/20261116_T20000_R1024_fresh/floor_threshold/protocol.json": "8779132b3ba9f323dc63bd432ed7b0151b42305c2c8201bd573745cd37916bc4",
+  "results/nig_exploration_extensions/20261116_T20000_R1024_fresh/floor_threshold/analysis/policy_summary.csv": "243ac58f5b1a30eae0f65b9d63ac5c33d1b54e64d05a31509ec2256f2fc18393",
+  "results/nig_exploration_extensions/20261116_T20000_R1024_fresh/floor_threshold/analysis/endpoints.npz": "ebd3c5861373fac43439326c2ed0298828ce239a9df545a5ee7fca95d2ddbecf"
+}
