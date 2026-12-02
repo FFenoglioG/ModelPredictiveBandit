@@ -1,6 +1,6 @@
 # Model Predictive Bandit
 
-Research materials for *Model Predictive Bandit: A non-myopic Multi-Armed Bandit algorithm*.
+Research materials for *Model Predictive Bandit: a Non-Myopic Policy with Regret Analysis*.
 
 ## Check the proofs
 
