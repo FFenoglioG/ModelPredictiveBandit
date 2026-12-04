@@ -1,7 +1,7 @@
 {
   "inputs": {
-    "empirical_study/build_atlas.py": "b1c8c7fa07689e2cd8324c66e51e12b73678104549d66430b7f0d17a4f3ff800",
-    "empirical_study/studies.json": "cfb07a952946ec01dadea2c8dafd85026d0f33b474a26af36b8fb28b48de4e80",
+    "empirical_study/build_atlas.py": "a2cd7ca1916096c0e9960c4c5b8106e39f4efc527e412e9c4164666b856e53d6",
+    "empirical_study/studies.json": "ded420c2f6e65d27e095cb2d06f84de837b3df63d11974783373a7b827400ca4",
     "empirical_study/atlas_presentation.py": "3be114dddc748d557a40ecbb9d7490d94d3cc02abbef988899bf985c8bab908e",
     "empirical_atlas/atlas.css": "6069afda9a186b06a878b2417db149186a99503cf9fd9a0c723597567613f706"
   },
@@ -226,85 +226,13 @@
       "source": "src/mpb/investigation/bb_article_grid81.py",
       "sha256": "5b8ebea05558b82cfddcf1c83b879ec5dfd529c000cd63bb3a6808d2ba4412c3"
     },
-    "assets/BB_prior/prior_box_strip.png": {
-      "source": "empirical_study/BB/BB_prior/results/atlas_presentation/20261120_regret/prior_box_strip.png",
-      "sha256": "0332d0a49afbb984a3bc622afa670721013095599f51e88388a81841d2418657"
-    },
-    "assets/BB_prior/MPB_boundemp_res.png": {
-      "source": "empirical_study/BB/BB_prior/results/atlas_presentation/20261120_regret/MPB_boundemp_res.png",
-      "sha256": "7ebe545416721a36ec93c64bda6f662b154fcee59986e059f8bfd265e292578c"
-    },
-    "assets/BB_prior/regret_curves.png": {
-      "source": "empirical_study/BB/BB_prior/results/atlas_presentation/20261120_regret/regret_curves.png",
-      "sha256": "528eb87f831d5db83fd052ed0fe19ba990b2560f17bd96475951c2707e237f56"
-    },
-    "assets/BB_prior/late_failures.png": {
-      "source": "empirical_study/BB/BB_prior/results/atlas_presentation/20261120_regret/late_failures.png",
-      "sha256": "5a211b4b8bd315dd3483df9f006b8865b1d493d67fa671d1007e6f978f489ea9"
-    },
-    "assets/BB_prior/identification.png": {
-      "source": "empirical_study/BB/BB_prior/results/atlas_presentation/20261120_regret/identification.png",
-      "sha256": "1649397ef2edb674d422dd95febd2b68fd94ee631dedd93ba38d7d4a1e22c329"
-    },
-    "assets/BB_prior/strong_prior_distributions.png": {
-      "source": "empirical_study/BB/BB_prior/results/atlas_presentation/20261120_regret/strong_prior_distributions.png",
-      "sha256": "239345d616321cfa96260b1a2d7e0863450a4d15161b7b0858fb308ac055126d"
-    },
-    "assets/BB_prior/paired_differences.png": {
-      "source": "empirical_study/BB/BB_prior/results/atlas_presentation/20261120_regret/paired_differences.png",
-      "sha256": "4f4a06e23182376033feaea7edb66aa5dfcf13c8f03cd4f9863df0c3516b6a28"
-    },
-    "assets/BB_prior/mechanism.png": {
-      "source": "empirical_study/BB/BB_prior/results/atlas_presentation/20261120_regret/mechanism.png",
-      "sha256": "c99f2cd9ed20f00bad26582b91e6a8301538c8226e2fe532c4f399c378ba2dd6"
-    },
-    "assets/BB_prior/policy_summary.csv": {
-      "source": "results/bb_bad_prior_pilot/20261116_G10_T20000_R128/analysis/policy_summary.csv",
-      "sha256": "35e2c8d2a7e211d3e21a680268003c646466b65f245ca40c41390c40881868d4"
-    },
-    "assets/BB_prior/paired_comparisons.csv": {
-      "source": "results/bb_bad_prior_pilot/20261116_G10_T20000_R128/analysis/paired_comparisons.csv",
-      "sha256": "a26a27afa954a8bc38ff049437d04ce7a70a4f6d0cd878a34d6b41629e007428"
-    },
-    "assets/BB_prior/figure_sources.json": {
-      "source": "empirical_study/BB/BB_prior/results/atlas_figures/figure_sources.json",
-      "sha256": "acd5222dda031a124ae4a30cf32d8e03de2e8fc601f9182fefaefe837a366d63"
-    },
-    "assets/BB_prior/endpoints.npz": {
-      "source": "results/bb_bad_prior_pilot/20261116_G10_T20000_R128/analysis/endpoints.npz",
-      "sha256": "d835ab51789f1ff87316d16fb99978a7aeb75165844e87aa30b24f68d22a863b"
-    },
-    "assets/BB_prior/curves.npz": {
-      "source": "results/bb_bad_prior_pilot/20261116_G10_T20000_R128/analysis/curves.npz",
-      "sha256": "9623d2f61775a09200e08a7410a3a0e5d2eb43778e85e92d4e367dfb18ed97cb"
-    },
     "assets/BB_prior/protocol.json": {
-      "source": "results/bb_bad_prior_pilot/20261116_G10_T20000_R128/protocol.json",
-      "sha256": "37ba8d25335129afe666b6685073f44bdab89182eccfb51cf54675bdb8db5e9b"
-    },
-    "code/scripts/run_bb_bad_prior_pilot.py": {
-      "source": "scripts/run_bb_bad_prior_pilot.py",
-      "sha256": "de2373898472b84640f5c3ac39ce2383d1ace2439762d47e612a05cb1d227f44"
-    },
-    "code/scripts/report_bb_bad_prior_pilot.py": {
-      "source": "scripts/report_bb_bad_prior_pilot.py",
-      "sha256": "fd2943c83c7abca878d32d7b69174de578120adb590189425505f796273a2e67"
-    },
-    "code/scripts/validate_bb_bad_prior_pilot.py": {
-      "source": "scripts/validate_bb_bad_prior_pilot.py",
-      "sha256": "340f5e79884dbb093e52b621ade682b55ad0ecc35c6b1585ae140d049f9c5b96"
-    },
-    "code/src/mpb/investigation/bb_bad_prior_pilot.py": {
-      "source": "src/mpb/investigation/bb_bad_prior_pilot.py",
-      "sha256": "1c5ee7e59fd1831ac45046a99bcbba2bed72382c81f6d8f4c22f8cdb8988719c"
-    },
-    "code/src/mpb/investigation/bb_bad_prior_report.py": {
-      "source": "src/mpb/investigation/bb_bad_prior_report.py",
-      "sha256": "b5599857ae14ae303891b2ad965e0e884828351436a03d35775a8609a9ddf557"
+      "source": "empirical_study/BB/BB_prior/results/recovery_200k/protocol.json",
+      "sha256": "1c2ca11b4adf8a344cf6bb1ed2cac682c7c5fe351da0e018956a7d291f59e295"
     },
     "code/scripts/build_paper_appendix_figures.py": {
       "source": "scripts/build_paper_appendix_figures.py",
-      "sha256": "89687487c474da07bb50c68db626956e390a293bb89dbec6764bcf498b8daf92"
+      "sha256": "4ea2294e15ca8cb6018a17836909b6e1a741f4aea3e3aed7a0aadcb623b4460f"
     },
     "assets/NIG_2_arm/NIG_gap_and_variance_ration.png": {
       "source": "empirical_study/NIG/NIG_2_arm/results/controlled_sweeps/main_figures_20261126/analysis/NIG_gap_and_variance_ration.png",
@@ -1313,6 +1241,50 @@
     "code/results/strict_depth/20261201/location.py": {
       "source": "results/strict_depth/20261201/location.py",
       "sha256": "c10953e804a865f224cc6b32b0145a07caf0bfb521c5f4931eefa5fd5088fc4a"
+    },
+    "assets/BB_prior/bb-recovery-box-strip-mass75.png": {
+      "source": "empirical_study/BB/BB_prior/results/recovery_200k/bb-recovery-box-strip-mass75.png",
+      "sha256": "867227e7d3ff7749fc721a8af3f759961299e50865e8352f9c2d18226f69c6c3"
+    },
+    "assets/BB_prior/summary.csv": {
+      "source": "empirical_study/BB/BB_prior/results/recovery_200k/summary.csv",
+      "sha256": "626449c5557f4e480d454349010b398277ca328921ec1c4084ccb82fc1424a2a"
+    },
+    "assets/BB_prior/confirmation-replicates.csv": {
+      "source": "empirical_study/BB/BB_prior/results/recovery_200k/confirmation-replicates.csv",
+      "sha256": "55bfe340e5ac1dde2653ab70fb91447853cb04cbdef49ed9789bb0afc04b753a"
+    },
+    "assets/BB_prior/screen-replicates.csv": {
+      "source": "empirical_study/BB/BB_prior/results/recovery_200k/screen-replicates.csv",
+      "sha256": "2c961e9270cd5e90ccd852290c02d364b1be23649604178d23544b791d795815"
+    },
+    "assets/BB_prior/reproduce-recovery.zip": {
+      "source": "empirical_study/BB/BB_prior/results/recovery_200k/reproduce-recovery.zip",
+      "sha256": "e595124e75a50f168ee9cdaeaeb98c791e7d45be8380cc66432b73913d33c707"
+    },
+    "assets/BB_prior/README.md": {
+      "source": "empirical_study/BB/BB_prior/results/recovery_200k/README.md",
+      "sha256": "bca550f0307c2b595fb09d5ff9c4ed570239cc49a0209d9bbc2cbd8a35ede577"
+    },
+    "code/empirical_study/BB/BB_prior/results/recovery_200k/reproduce/plot_recovery.py": {
+      "source": "empirical_study/BB/BB_prior/results/recovery_200k/reproduce/plot_recovery.py",
+      "sha256": "74425a4434da3c20751f0e16c083ae9b834bd15b7d8af96bed3d9b6873648fe6"
+    },
+    "code/empirical_study/BB/BB_prior/results/recovery_200k/reproduce/run_recovery.py": {
+      "source": "empirical_study/BB/BB_prior/results/recovery_200k/reproduce/run_recovery.py",
+      "sha256": "83f454103cf1bbcd213ed2e1f3e9d883f1dcceaad0db428dad04dbc3272a4240"
+    },
+    "code/empirical_study/BB/BB_prior/results/recovery_200k/reproduce/uniform_comparison_native.py": {
+      "source": "empirical_study/BB/BB_prior/results/recovery_200k/reproduce/uniform_comparison_native.py",
+      "sha256": "cba6b03699861e26877ee3842bb4557388ecd7203aaa7a7c2663e1521ae2de14"
+    },
+    "code/empirical_study/BB/BB_prior/results/recovery_200k/reproduce/native/uniform_comparison.cpp": {
+      "source": "empirical_study/BB/BB_prior/results/recovery_200k/reproduce/native/uniform_comparison.cpp",
+      "sha256": "5ae4c936e8fc9e3a06b71aaab05300ae281fff2bfb17cb0b672af247d078cdb0"
+    },
+    "code/empirical_study/BB/BB_prior/results/recovery_200k/reproduce/native/kb_optimal_study.cpp": {
+      "source": "empirical_study/BB/BB_prior/results/recovery_200k/reproduce/native/kb_optimal_study.cpp",
+      "sha256": "490ee529d0d282c5d88e71019225a18e324b245d8a1def04ee60451a4157fe45"
     }
   },
   "solvers": {

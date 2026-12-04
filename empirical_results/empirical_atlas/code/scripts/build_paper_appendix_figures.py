@@ -2,6 +2,7 @@
 
 import argparse
 import json
+import shutil
 from pathlib import Path
 
 import matplotlib
@@ -504,7 +505,6 @@ def main():
     })
     box_strip = not args.point_interval_figures
     figures = (
-        ("bb_sufficient_exploration", lambda: plot_bb(box_strip=box_strip)),
         ("nig_multiarm_regret", plot_multiarm),
         ("nig_planning_horizon_effect", plot_depth_boxes if box_strip else plot_depth),
         ("nig_sufficient_exploration", lambda: plot_nig_prior(box_strip=box_strip)),
@@ -513,9 +513,14 @@ def main():
         figures = (("nig_planning_horizon_regimes", plot_depth_regimes),)
     elif args.prior_box_strips:
         figures = (
-            ("bb_sufficient_exploration_box_strip", lambda: plot_bb(box_strip=True)),
             ("nig_sufficient_exploration_box_strip", lambda: plot_nig_prior(box_strip=True)),
         )
+    if args.point_interval_figures:
+        figures = (("bb_sufficient_exploration", lambda: plot_bb(box_strip=False)), *figures)
+    elif not args.planning_horizon_regimes:
+        study = ROOT / "empirical_study/BB/BB_prior/results/recovery_200k"
+        recovery_png = study / "bb-recovery-box-strip-mass75.png"
+        shutil.copyfile(recovery_png, args.output / recovery_png.name)
     for filename, plot in figures:
         with plt.rc_context():
             fig = plot()
