@@ -1,0 +1,30 @@
+{
+  "model": "BB",
+  "horizon": 20000,
+  "paired_replications_per_environment": 2048,
+  "policies": [
+    "MPB-BB",
+    "Beta TS",
+    "KL-UCB",
+    "Tuned KL-UCB",
+    "Bayes-UCB"
+  ],
+  "MPB": {
+    "N": 2,
+    "G": 10,
+    "cv": 0.375
+  },
+  "bootstrap": {
+    "seed": 20261203,
+    "draws": 1200,
+    "unit": "paired replicate within environment",
+    "interval": "pointwise percentile 95%",
+    "contrast": "MPB minus comparator, difference of means or difference of marginal medians",
+    "aggregation": "equal weight per environment at the displayed position"
+  },
+  "warmup": "Counts toward T and regret. See source protocols for the original MPB and TS seed namespaces.",
+  "tuned_kl_budget_multiplier": 0.5,
+  "prior": "Beta(1,1)",
+  "Bayes_UCB": "Starts from the prior in round one",
+  "KL_UCB": "Pull each arm once"
+}

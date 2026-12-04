@@ -1,0 +1,1985 @@
+{
+  "schema": "controlled-two-arm-sweeps-v1",
+  "classification": "Fixed-policy fresh-seed evaluation",
+  "family": "NIG",
+  "T": 20000,
+  "replications": 2048,
+  "environments": [
+    {
+      "id": "nig_4c79ca25d3a740b7",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.005,
+        -0.005
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.01,
+      "midpoint": 0.0,
+      "rho": 0.3333333333333333,
+      "variances": [
+        1.0,
+        0.3333333333333333
+      ],
+      "truth_id": "4c79ca25d3a740b7",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.01
+        }
+      ]
+    },
+    {
+      "id": "nig_342fc990f3047a21",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.005,
+        -0.005
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.01,
+      "midpoint": 0.0,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "342fc990f3047a21",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.01
+        }
+      ]
+    },
+    {
+      "id": "nig_37843fc85f8b8002",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.005,
+        -0.005
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.01,
+      "midpoint": 0.0,
+      "rho": 3.0,
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "truth_id": "37843fc85f8b8002",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.01
+        }
+      ]
+    },
+    {
+      "id": "nig_305dffd7ac0dd289",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.025,
+        -0.025
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.05,
+      "midpoint": 0.0,
+      "rho": 0.3333333333333333,
+      "variances": [
+        1.0,
+        0.3333333333333333
+      ],
+      "truth_id": "305dffd7ac0dd289",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.05
+        },
+        {
+          "axis": "rho",
+          "value": 0.3333333333333333
+        }
+      ]
+    },
+    {
+      "id": "nig_79257f5d6da6ec91",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.025,
+        -0.025
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.05,
+      "midpoint": 0.0,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "79257f5d6da6ec91",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.05
+        },
+        {
+          "axis": "rho",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": "nig_98b79dd09fd49656",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.025,
+        -0.025
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.05,
+      "midpoint": 0.0,
+      "rho": 3.0,
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "truth_id": "98b79dd09fd49656",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.05
+        },
+        {
+          "axis": "rho",
+          "value": 3.0
+        }
+      ]
+    },
+    {
+      "id": "nig_741858aad0ce0fd8",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.1,
+      "midpoint": 0.0,
+      "rho": 0.3333333333333333,
+      "variances": [
+        1.0,
+        0.3333333333333333
+      ],
+      "truth_id": "741858aad0ce0fd8",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.1
+        }
+      ]
+    },
+    {
+      "id": "nig_09732105d3bd5548",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.1,
+      "midpoint": 0.0,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "09732105d3bd5548",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.1
+        }
+      ]
+    },
+    {
+      "id": "nig_c0da60577ab0746d",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.05,
+        -0.05
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.1,
+      "midpoint": 0.0,
+      "rho": 3.0,
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "truth_id": "c0da60577ab0746d",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.1
+        }
+      ]
+    },
+    {
+      "id": "nig_c5b5f59317896c61",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.1,
+        -0.1
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.2,
+      "midpoint": 0.0,
+      "rho": 0.3333333333333333,
+      "variances": [
+        1.0,
+        0.3333333333333333
+      ],
+      "truth_id": "c5b5f59317896c61",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.2
+        }
+      ]
+    },
+    {
+      "id": "nig_948bff99f7b4ae53",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.1,
+        -0.1
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.2,
+      "midpoint": 0.0,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "948bff99f7b4ae53",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.2
+        }
+      ]
+    },
+    {
+      "id": "nig_1f5947792c9997ec",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.1,
+        -0.1
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.2,
+      "midpoint": 0.0,
+      "rho": 3.0,
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "truth_id": "1f5947792c9997ec",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.2
+        }
+      ]
+    },
+    {
+      "id": "nig_f47b5549959000a0",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.15,
+        -0.15
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.3,
+      "midpoint": 0.0,
+      "rho": 0.3333333333333333,
+      "variances": [
+        1.0,
+        0.3333333333333333
+      ],
+      "truth_id": "f47b5549959000a0",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.3
+        }
+      ]
+    },
+    {
+      "id": "nig_9850099727bb5153",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.15,
+        -0.15
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.3,
+      "midpoint": 0.0,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "9850099727bb5153",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.3
+        }
+      ]
+    },
+    {
+      "id": "nig_a1fa0465717181db",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.15,
+        -0.15
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.3,
+      "midpoint": 0.0,
+      "rho": 3.0,
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "truth_id": "a1fa0465717181db",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.3
+        }
+      ]
+    },
+    {
+      "id": "nig_2acd83a9767d476c",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.2,
+        -0.2
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.4,
+      "midpoint": 0.0,
+      "rho": 0.3333333333333333,
+      "variances": [
+        1.0,
+        0.3333333333333333
+      ],
+      "truth_id": "2acd83a9767d476c",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.4
+        }
+      ]
+    },
+    {
+      "id": "nig_256fd823029d4248",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.2,
+        -0.2
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.4,
+      "midpoint": 0.0,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "256fd823029d4248",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.4
+        }
+      ]
+    },
+    {
+      "id": "nig_1fd729ed1ed4ad59",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.2,
+        -0.2
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.4,
+      "midpoint": 0.0,
+      "rho": 3.0,
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "truth_id": "1fd729ed1ed4ad59",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.4
+        }
+      ]
+    },
+    {
+      "id": "nig_6d3aaf30d38c2b26",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.25,
+        -0.25
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.5,
+      "midpoint": 0.0,
+      "rho": 0.3333333333333333,
+      "variances": [
+        1.0,
+        0.3333333333333333
+      ],
+      "truth_id": "6d3aaf30d38c2b26",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "id": "nig_30e83faa6f76ba17",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.25,
+        -0.25
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.5,
+      "midpoint": 0.0,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "30e83faa6f76ba17",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "id": "nig_734b8f1a4b71cbeb",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.25,
+        -0.25
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.5,
+      "midpoint": 0.0,
+      "rho": 3.0,
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "truth_id": "734b8f1a4b71cbeb",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "id": "nig_8f8725f6088d5be7",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.3,
+        -0.3
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.6,
+      "midpoint": 0.0,
+      "rho": 0.3333333333333333,
+      "variances": [
+        1.0,
+        0.3333333333333333
+      ],
+      "truth_id": "8f8725f6088d5be7",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.6
+        }
+      ]
+    },
+    {
+      "id": "nig_cbf02c4b98c9f2ae",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.3,
+        -0.3
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.6,
+      "midpoint": 0.0,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "cbf02c4b98c9f2ae",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.6
+        }
+      ]
+    },
+    {
+      "id": "nig_227469ddec577ec3",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.3,
+        -0.3
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.6,
+      "midpoint": 0.0,
+      "rho": 3.0,
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "truth_id": "227469ddec577ec3",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.6
+        }
+      ]
+    },
+    {
+      "id": "nig_c7b81fbf423cf948",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.35,
+        -0.35
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.7,
+      "midpoint": 0.0,
+      "rho": 0.3333333333333333,
+      "variances": [
+        1.0,
+        0.3333333333333333
+      ],
+      "truth_id": "c7b81fbf423cf948",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.7
+        }
+      ]
+    },
+    {
+      "id": "nig_ffb202f844696720",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.35,
+        -0.35
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.7,
+      "midpoint": 0.0,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "ffb202f844696720",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.7
+        }
+      ]
+    },
+    {
+      "id": "nig_cf64eb8016d194f8",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.35,
+        -0.35
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.7,
+      "midpoint": 0.0,
+      "rho": 3.0,
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "truth_id": "cf64eb8016d194f8",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.7
+        }
+      ]
+    },
+    {
+      "id": "nig_0725daf9602b5daf",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.4,
+        -0.4
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.8,
+      "midpoint": 0.0,
+      "rho": 0.3333333333333333,
+      "variances": [
+        1.0,
+        0.3333333333333333
+      ],
+      "truth_id": "0725daf9602b5daf",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.8
+        }
+      ]
+    },
+    {
+      "id": "nig_aa46ca766a69ea35",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.4,
+        -0.4
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.8,
+      "midpoint": 0.0,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "aa46ca766a69ea35",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.8
+        }
+      ]
+    },
+    {
+      "id": "nig_96bac5627f92a4a1",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.4,
+        -0.4
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.8,
+      "midpoint": 0.0,
+      "rho": 3.0,
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "truth_id": "96bac5627f92a4a1",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.8
+        }
+      ]
+    },
+    {
+      "id": "nig_2c10c67f1c5eff2b",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.45,
+        -0.45
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.9,
+      "midpoint": 0.0,
+      "rho": 0.3333333333333333,
+      "variances": [
+        1.0,
+        0.3333333333333333
+      ],
+      "truth_id": "2c10c67f1c5eff2b",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.9
+        }
+      ]
+    },
+    {
+      "id": "nig_aab3d153d23ba50f",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.45,
+        -0.45
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.9,
+      "midpoint": 0.0,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "aab3d153d23ba50f",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.9
+        }
+      ]
+    },
+    {
+      "id": "nig_462f3b0beb7d253b",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.45,
+        -0.45
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.9,
+      "midpoint": 0.0,
+      "rho": 3.0,
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "truth_id": "462f3b0beb7d253b",
+      "memberships": [
+        {
+          "axis": "gap",
+          "value": 0.9
+        }
+      ]
+    },
+    {
+      "id": "nig_5950dd924992cb51",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.025,
+        -0.025
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.05,
+      "midpoint": 0.0,
+      "rho": 0.1111111111111111,
+      "variances": [
+        1.0,
+        0.1111111111111111
+      ],
+      "truth_id": "5950dd924992cb51",
+      "memberships": [
+        {
+          "axis": "rho",
+          "value": 0.1111111111111111
+        }
+      ]
+    },
+    {
+      "id": "nig_44800c15b2fb3e8c",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.025,
+        -0.025
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.05,
+      "midpoint": 0.0,
+      "rho": 0.19245008972987526,
+      "variances": [
+        1.0,
+        0.19245008972987526
+      ],
+      "truth_id": "44800c15b2fb3e8c",
+      "memberships": [
+        {
+          "axis": "rho",
+          "value": 0.19245008972987526
+        }
+      ]
+    },
+    {
+      "id": "nig_f2e8ceca2956173b",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.025,
+        -0.025
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.05,
+      "midpoint": 0.0,
+      "rho": 0.5,
+      "variances": [
+        1.0,
+        0.5
+      ],
+      "truth_id": "f2e8ceca2956173b",
+      "memberships": [
+        {
+          "axis": "rho",
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "id": "nig_4e87f9cc2035d00d",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.025,
+        -0.025
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.05,
+      "midpoint": 0.0,
+      "rho": 0.5773502691896257,
+      "variances": [
+        1.0,
+        0.5773502691896257
+      ],
+      "truth_id": "4e87f9cc2035d00d",
+      "memberships": [
+        {
+          "axis": "rho",
+          "value": 0.5773502691896257
+        }
+      ]
+    },
+    {
+      "id": "nig_f17d495f530589ea",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.025,
+        -0.025
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.05,
+      "midpoint": 0.0,
+      "rho": 1.7320508075688772,
+      "variances": [
+        1.0,
+        1.7320508075688772
+      ],
+      "truth_id": "f17d495f530589ea",
+      "memberships": [
+        {
+          "axis": "rho",
+          "value": 1.7320508075688772
+        }
+      ]
+    },
+    {
+      "id": "nig_1bdc8c3eab001544",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.025,
+        -0.025
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.05,
+      "midpoint": 0.0,
+      "rho": 2.0,
+      "variances": [
+        1.0,
+        2.0
+      ],
+      "truth_id": "1bdc8c3eab001544",
+      "memberships": [
+        {
+          "axis": "rho",
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "id": "nig_25dcd2d57a65b8bf",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.025,
+        -0.025
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.05,
+      "midpoint": 0.0,
+      "rho": 5.196152422706632,
+      "variances": [
+        1.0,
+        5.196152422706632
+      ],
+      "truth_id": "25dcd2d57a65b8bf",
+      "memberships": [
+        {
+          "axis": "rho",
+          "value": 5.196152422706632
+        }
+      ]
+    },
+    {
+      "id": "nig_b3195b9c961c3ff5",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.025,
+        -0.025
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.05,
+      "midpoint": 0.0,
+      "rho": 9.0,
+      "variances": [
+        1.0,
+        9.0
+      ],
+      "truth_id": "b3195b9c961c3ff5",
+      "memberships": [
+        {
+          "axis": "rho",
+          "value": 9.0
+        }
+      ]
+    }
+  ],
+  "axes": {
+    "gap": {
+      "0.01": [
+        "nig_4c79ca25d3a740b7",
+        "nig_342fc990f3047a21",
+        "nig_37843fc85f8b8002"
+      ],
+      "0.05": [
+        "nig_305dffd7ac0dd289",
+        "nig_79257f5d6da6ec91",
+        "nig_98b79dd09fd49656"
+      ],
+      "0.1": [
+        "nig_741858aad0ce0fd8",
+        "nig_09732105d3bd5548",
+        "nig_c0da60577ab0746d"
+      ],
+      "0.2": [
+        "nig_c5b5f59317896c61",
+        "nig_948bff99f7b4ae53",
+        "nig_1f5947792c9997ec"
+      ],
+      "0.3": [
+        "nig_f47b5549959000a0",
+        "nig_9850099727bb5153",
+        "nig_a1fa0465717181db"
+      ],
+      "0.4": [
+        "nig_2acd83a9767d476c",
+        "nig_256fd823029d4248",
+        "nig_1fd729ed1ed4ad59"
+      ],
+      "0.5": [
+        "nig_6d3aaf30d38c2b26",
+        "nig_30e83faa6f76ba17",
+        "nig_734b8f1a4b71cbeb"
+      ],
+      "0.6": [
+        "nig_8f8725f6088d5be7",
+        "nig_cbf02c4b98c9f2ae",
+        "nig_227469ddec577ec3"
+      ],
+      "0.7": [
+        "nig_c7b81fbf423cf948",
+        "nig_ffb202f844696720",
+        "nig_cf64eb8016d194f8"
+      ],
+      "0.8": [
+        "nig_0725daf9602b5daf",
+        "nig_aa46ca766a69ea35",
+        "nig_96bac5627f92a4a1"
+      ],
+      "0.9": [
+        "nig_2c10c67f1c5eff2b",
+        "nig_aab3d153d23ba50f",
+        "nig_462f3b0beb7d253b"
+      ]
+    },
+    "rho": {
+      "0.1111111111111111": [
+        "nig_5950dd924992cb51"
+      ],
+      "0.19245008972987526": [
+        "nig_44800c15b2fb3e8c"
+      ],
+      "0.3333333333333333": [
+        "nig_305dffd7ac0dd289"
+      ],
+      "0.5": [
+        "nig_f2e8ceca2956173b"
+      ],
+      "0.5773502691896257": [
+        "nig_4e87f9cc2035d00d"
+      ],
+      "1.0": [
+        "nig_79257f5d6da6ec91"
+      ],
+      "1.7320508075688772": [
+        "nig_f17d495f530589ea"
+      ],
+      "2.0": [
+        "nig_1bdc8c3eab001544"
+      ],
+      "3.0": [
+        "nig_98b79dd09fd49656"
+      ],
+      "5.196152422706632": [
+        "nig_25dcd2d57a65b8bf"
+      ],
+      "9.0": [
+        "nig_b3195b9c961c3ff5"
+      ]
+    }
+  },
+  "fixed_gap": 0.05,
+  "fixed_gap_rationale": "Matches the historical distribution anchors and was fixed before any new outcomes.",
+  "hypotheses": [
+    "With common initialization, the MPB\u2013TS contrast can change with the gap as compulsory exploration becomes more costly.",
+    "At a common gap, changing BB reward location or NIG inferior-arm variance can change identification and tail risk."
+  ],
+  "policy_specs": [
+    {
+      "name": "MPB_G50_c1.125_f0.625",
+      "N": 2,
+      "G": 50,
+      "c": 1.125,
+      "sigma_floor": 0.625
+    },
+    {
+      "name": "TS",
+      "N": 0,
+      "G": 0,
+      "c": 0.0,
+      "sigma_floor": 0.625
+    }
+  ],
+  "formulation": {
+    "reference": "/Users/ffg/Downloads/formulation_proof.tex",
+    "gamma": "c*sqrt(log(k+1))*Z(k)/sigma_hat_i(x(k+n))",
+    "Z": "max(sigma_floor,sigma_hat_a(real state)), a is the first permuted-label posterior-mean leader",
+    "frozen": "Real k, empirical arm means and numerical Z remain fixed within each solve.",
+    "execution": "Fully relaxed N=2 planning; largest first allocation with uniform exact tie execution.",
+    "solver": "Existing named convex-vertex/IPOPT backend, unchanged. Guarded convex-index states have an exact vertex reduction; otherwise full constrained multistart IPOPT. Float64 is not interval-certified.",
+    "clock": "k=completed observations+1; planning horizon fixed throughout."
+  },
+  "screen": {
+    "replications": 32,
+    "candidates": [
+      {
+        "name": "MPB_G10_c1.125_f0.625",
+        "N": 2,
+        "G": 10,
+        "c": 1.125,
+        "sigma_floor": 0.625
+      },
+      {
+        "name": "MPB_G10_c1.25_f0.625",
+        "N": 2,
+        "G": 10,
+        "c": 1.25,
+        "sigma_floor": 0.625
+      },
+      {
+        "name": "MPB_G10_c1.375_f0.625",
+        "N": 2,
+        "G": 10,
+        "c": 1.375,
+        "sigma_floor": 0.625
+      },
+      {
+        "name": "MPB_G20_c1.125_f0.625",
+        "N": 2,
+        "G": 20,
+        "c": 1.125,
+        "sigma_floor": 0.625
+      },
+      {
+        "name": "MPB_G20_c1.25_f0.625",
+        "N": 2,
+        "G": 20,
+        "c": 1.25,
+        "sigma_floor": 0.625
+      },
+      {
+        "name": "MPB_G20_c1.375_f0.625",
+        "N": 2,
+        "G": 20,
+        "c": 1.375,
+        "sigma_floor": 0.625
+      },
+      {
+        "name": "MPB_G30_c1.125_f0.625",
+        "N": 2,
+        "G": 30,
+        "c": 1.125,
+        "sigma_floor": 0.625
+      },
+      {
+        "name": "MPB_G30_c1.25_f0.625",
+        "N": 2,
+        "G": 30,
+        "c": 1.25,
+        "sigma_floor": 0.625
+      },
+      {
+        "name": "MPB_G30_c1.375_f0.625",
+        "N": 2,
+        "G": 30,
+        "c": 1.375,
+        "sigma_floor": 0.625
+      },
+      {
+        "name": "MPB_G40_c1.125_f0.625",
+        "N": 2,
+        "G": 40,
+        "c": 1.125,
+        "sigma_floor": 0.625
+      },
+      {
+        "name": "MPB_G40_c1.25_f0.625",
+        "N": 2,
+        "G": 40,
+        "c": 1.25,
+        "sigma_floor": 0.625
+      },
+      {
+        "name": "MPB_G40_c1.375_f0.625",
+        "N": 2,
+        "G": 40,
+        "c": 1.375,
+        "sigma_floor": 0.625
+      },
+      {
+        "name": "MPB_G50_c1.125_f0.625",
+        "N": 2,
+        "G": 50,
+        "c": 1.125,
+        "sigma_floor": 0.625
+      },
+      {
+        "name": "MPB_G50_c1.25_f0.625",
+        "N": 2,
+        "G": 50,
+        "c": 1.25,
+        "sigma_floor": 0.625
+      },
+      {
+        "name": "MPB_G50_c1.375_f0.625",
+        "N": 2,
+        "G": 50,
+        "c": 1.375,
+        "sigma_floor": 0.625
+      }
+    ],
+    "c_values": [
+      1.125,
+      1.25,
+      1.375
+    ],
+    "floors": [
+      0.625
+    ],
+    "G_values": [
+      10,
+      20,
+      30,
+      40,
+      50
+    ],
+    "selection": "Exploratory screen only. Retain all 15 candidates for independent refinement; no data-dependent pruning."
+  },
+  "evaluation": {
+    "replications": 2048,
+    "reporting_times": [
+      5000,
+      10000,
+      20000
+    ],
+    "block_size": 8,
+    "policies": "Selected c at all five G values; historical c1.25/G10 reference if distinct; TS. All choices frozen before final draws."
+  },
+  "randomness": {
+    "seed_base": 2026112602,
+    "phases": {
+      "smoke": 101,
+      "benchmark": 202,
+      "evaluation": 404
+    },
+    "pairing": "Independent per-environment/replication PCG64 per-arm reward stacks indexed by each policy own pull count; shared random arm labels. MPB purpose100, TS purpose999. Disjoint phases and new study truth namespace.",
+    "seed_scheme": "SeedSequence([base,phase,*truth_id_words,rep,purpose])"
+  },
+  "parent": "results/nig_fixed_optimal_grid81/20261119_fixed_optimal_9x9_T20000_R2048",
+  "parent_protocol_sha256": "d4ed814efc724a200d049dff6f03ace2a2064666be0a1adb82e57824017d520a",
+  "parent_selection_sha256": "32ed4324ce9cb4ca704d7a1a23df2178f33dd05e3b9b8fb2f1cde7d4b2355fc0",
+  "library": "native/nig.dylib",
+  "library_sha256": "6022d76241d50008e3c3b3bea9fde737c9c1b49cbae353a4e7231caff4aa888b",
+  "inference": {
+    "bootstrap_draws": 2000,
+    "bootstrap_seed": 2026112612,
+    "profile": "Equal weights across environments at each x. Median contrast is the average of within-environment differences of marginal medians. Bootstrap pairs within each environment.",
+    "primary": "Pointwise 95% intervals on profile effects. Holm adjustment over the distinct environment-level paired mean tests."
+  },
+  "source_sha256": "a66ee93183095f72dfc665ca4f77f9070f80b53134bc92505c5f5fa2c062f3b4"
+}

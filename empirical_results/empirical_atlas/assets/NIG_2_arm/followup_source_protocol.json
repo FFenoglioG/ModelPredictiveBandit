@@ -1,0 +1,697 @@
+{
+  "schema": "selected-gap-two-arm-followup-v1",
+  "classification": "Outcome-selected gap follow-up with independent evaluation replications",
+  "family": "NIG",
+  "T": 20000,
+  "replications": 2048,
+  "environments": [
+    {
+      "id": "nig_315664999653f558",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.15,
+        -0.15
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.3,
+      "midpoint": 0.0,
+      "rho": 0.1111111111111111,
+      "variances": [
+        1.0,
+        0.1111111111111111
+      ],
+      "truth_id": "315664999653f558",
+      "memberships": [
+        {
+          "axis": "rho",
+          "value": 0.1111111111111111
+        }
+      ]
+    },
+    {
+      "id": "nig_1aaf79099d53c577",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.15,
+        -0.15
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.3,
+      "midpoint": 0.0,
+      "rho": 0.19245008972987526,
+      "variances": [
+        1.0,
+        0.19245008972987526
+      ],
+      "truth_id": "1aaf79099d53c577",
+      "memberships": [
+        {
+          "axis": "rho",
+          "value": 0.19245008972987526
+        }
+      ]
+    },
+    {
+      "id": "nig_bee3af2db7fe7bd3",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.15,
+        -0.15
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.3,
+      "midpoint": 0.0,
+      "rho": 0.3333333333333333,
+      "variances": [
+        1.0,
+        0.3333333333333333
+      ],
+      "truth_id": "bee3af2db7fe7bd3",
+      "memberships": [
+        {
+          "axis": "rho",
+          "value": 0.3333333333333333
+        }
+      ]
+    },
+    {
+      "id": "nig_d7dc65515c32dfbb",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.15,
+        -0.15
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.3,
+      "midpoint": 0.0,
+      "rho": 0.5,
+      "variances": [
+        1.0,
+        0.5
+      ],
+      "truth_id": "d7dc65515c32dfbb",
+      "memberships": [
+        {
+          "axis": "rho",
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "id": "nig_cb2788ce4c51abf5",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.15,
+        -0.15
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.3,
+      "midpoint": 0.0,
+      "rho": 0.5773502691896257,
+      "variances": [
+        1.0,
+        0.5773502691896257
+      ],
+      "truth_id": "cb2788ce4c51abf5",
+      "memberships": [
+        {
+          "axis": "rho",
+          "value": 0.5773502691896257
+        }
+      ]
+    },
+    {
+      "id": "nig_f573a7e4cece88f6",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.15,
+        -0.15
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.3,
+      "midpoint": 0.0,
+      "rho": 1.0,
+      "variances": [
+        1.0,
+        1.0
+      ],
+      "truth_id": "f573a7e4cece88f6",
+      "memberships": [
+        {
+          "axis": "rho",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": "nig_e15c61da88aca01d",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.15,
+        -0.15
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.3,
+      "midpoint": 0.0,
+      "rho": 1.7320508075688772,
+      "variances": [
+        1.0,
+        1.7320508075688772
+      ],
+      "truth_id": "e15c61da88aca01d",
+      "memberships": [
+        {
+          "axis": "rho",
+          "value": 1.7320508075688772
+        }
+      ]
+    },
+    {
+      "id": "nig_d0969eaa84ddb7fa",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.15,
+        -0.15
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.3,
+      "midpoint": 0.0,
+      "rho": 2.0,
+      "variances": [
+        1.0,
+        2.0
+      ],
+      "truth_id": "d0969eaa84ddb7fa",
+      "memberships": [
+        {
+          "axis": "rho",
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "id": "nig_820606cdbdca639f",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.15,
+        -0.15
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.3,
+      "midpoint": 0.0,
+      "rho": 3.0,
+      "variances": [
+        1.0,
+        3.0
+      ],
+      "truth_id": "820606cdbdca639f",
+      "memberships": [
+        {
+          "axis": "rho",
+          "value": 3.0
+        }
+      ]
+    },
+    {
+      "id": "nig_aaa8185621d9eacb",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.15,
+        -0.15
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.3,
+      "midpoint": 0.0,
+      "rho": 5.196152422706632,
+      "variances": [
+        1.0,
+        5.196152422706632
+      ],
+      "truth_id": "aaa8185621d9eacb",
+      "memberships": [
+        {
+          "axis": "rho",
+          "value": 5.196152422706632
+        }
+      ]
+    },
+    {
+      "id": "nig_3fcdb61b64acc69c",
+      "family": "NIG",
+      "M": 2,
+      "theta": [
+        0.15,
+        -0.15
+      ],
+      "prior": {
+        "mu_0": [
+          0.0,
+          0.0
+        ],
+        "kappa_0": [
+          1.0,
+          1.0
+        ],
+        "alpha_0": [
+          3.0,
+          3.0
+        ],
+        "beta_0": [
+          2.0,
+          2.0
+        ]
+      },
+      "gap": 0.3,
+      "midpoint": 0.0,
+      "rho": 9.0,
+      "variances": [
+        1.0,
+        9.0
+      ],
+      "truth_id": "3fcdb61b64acc69c",
+      "memberships": [
+        {
+          "axis": "rho",
+          "value": 9.0
+        }
+      ]
+    }
+  ],
+  "axes": {
+    "rho": {
+      "0.1111111111111111": [
+        "nig_315664999653f558"
+      ],
+      "0.19245008972987526": [
+        "nig_1aaf79099d53c577"
+      ],
+      "0.3333333333333333": [
+        "nig_bee3af2db7fe7bd3"
+      ],
+      "0.5": [
+        "nig_d7dc65515c32dfbb"
+      ],
+      "0.5773502691896257": [
+        "nig_cb2788ce4c51abf5"
+      ],
+      "1.0": [
+        "nig_f573a7e4cece88f6"
+      ],
+      "1.7320508075688772": [
+        "nig_e15c61da88aca01d"
+      ],
+      "2.0": [
+        "nig_d0969eaa84ddb7fa"
+      ],
+      "3.0": [
+        "nig_820606cdbdca639f"
+      ],
+      "5.196152422706632": [
+        "nig_aaa8185621d9eacb"
+      ],
+      "9.0": [
+        "nig_3fcdb61b64acc69c"
+      ]
+    }
+  },
+  "fixed_gap": 0.3,
+  "fixed_gap_rationale": "Smallest mean MPB-minus-TS regret difference on the previously completed gap sweep.",
+  "policy_specs": [
+    {
+      "name": "MPB_G50_c1.125_f0.625",
+      "N": 2,
+      "G": 50,
+      "c": 1.125,
+      "sigma_floor": 0.625
+    },
+    {
+      "name": "TS",
+      "N": 0,
+      "G": 0,
+      "c": 0.0,
+      "sigma_floor": 0.625
+    }
+  ],
+  "formulation": {
+    "reference": "/Users/ffg/Downloads/formulation_proof.tex",
+    "gamma": "c*sqrt(log(k+1))*Z(k)/sigma_hat_i(x(k+n))",
+    "Z": "max(sigma_floor,sigma_hat_a(real state)), a is the first permuted-label posterior-mean leader",
+    "frozen": "Real k, empirical arm means and numerical Z remain fixed within each solve.",
+    "execution": "Fully relaxed N=2 planning; largest first allocation with uniform exact tie execution.",
+    "solver": "Existing named convex-vertex/IPOPT backend, unchanged. Guarded convex-index states have an exact vertex reduction; otherwise full constrained multistart IPOPT. Float64 is not interval-certified.",
+    "clock": "k=completed observations+1; planning horizon fixed throughout."
+  },
+  "screen": {
+    "replications": 32,
+    "candidates": [
+      {
+        "name": "MPB_G10_c1.125_f0.625",
+        "N": 2,
+        "G": 10,
+        "c": 1.125,
+        "sigma_floor": 0.625
+      },
+      {
+        "name": "MPB_G10_c1.25_f0.625",
+        "N": 2,
+        "G": 10,
+        "c": 1.25,
+        "sigma_floor": 0.625
+      },
+      {
+        "name": "MPB_G10_c1.375_f0.625",
+        "N": 2,
+        "G": 10,
+        "c": 1.375,
+        "sigma_floor": 0.625
+      },
+      {
+        "name": "MPB_G20_c1.125_f0.625",
+        "N": 2,
+        "G": 20,
+        "c": 1.125,
+        "sigma_floor": 0.625
+      },
+      {
+        "name": "MPB_G20_c1.25_f0.625",
+        "N": 2,
+        "G": 20,
+        "c": 1.25,
+        "sigma_floor": 0.625
+      },
+      {
+        "name": "MPB_G20_c1.375_f0.625",
+        "N": 2,
+        "G": 20,
+        "c": 1.375,
+        "sigma_floor": 0.625
+      },
+      {
+        "name": "MPB_G30_c1.125_f0.625",
+        "N": 2,
+        "G": 30,
+        "c": 1.125,
+        "sigma_floor": 0.625
+      },
+      {
+        "name": "MPB_G30_c1.25_f0.625",
+        "N": 2,
+        "G": 30,
+        "c": 1.25,
+        "sigma_floor": 0.625
+      },
+      {
+        "name": "MPB_G30_c1.375_f0.625",
+        "N": 2,
+        "G": 30,
+        "c": 1.375,
+        "sigma_floor": 0.625
+      },
+      {
+        "name": "MPB_G40_c1.125_f0.625",
+        "N": 2,
+        "G": 40,
+        "c": 1.125,
+        "sigma_floor": 0.625
+      },
+      {
+        "name": "MPB_G40_c1.25_f0.625",
+        "N": 2,
+        "G": 40,
+        "c": 1.25,
+        "sigma_floor": 0.625
+      },
+      {
+        "name": "MPB_G40_c1.375_f0.625",
+        "N": 2,
+        "G": 40,
+        "c": 1.375,
+        "sigma_floor": 0.625
+      },
+      {
+        "name": "MPB_G50_c1.125_f0.625",
+        "N": 2,
+        "G": 50,
+        "c": 1.125,
+        "sigma_floor": 0.625
+      },
+      {
+        "name": "MPB_G50_c1.25_f0.625",
+        "N": 2,
+        "G": 50,
+        "c": 1.25,
+        "sigma_floor": 0.625
+      },
+      {
+        "name": "MPB_G50_c1.375_f0.625",
+        "N": 2,
+        "G": 50,
+        "c": 1.375,
+        "sigma_floor": 0.625
+      }
+    ],
+    "c_values": [
+      1.125,
+      1.25,
+      1.375
+    ],
+    "floors": [
+      0.625
+    ],
+    "G_values": [
+      10,
+      20,
+      30,
+      40,
+      50
+    ],
+    "selection": "Exploratory screen only. Retain all 15 candidates for independent refinement; no data-dependent pruning."
+  },
+  "evaluation": {
+    "replications": 2048,
+    "reporting_times": [
+      5000,
+      10000,
+      20000
+    ],
+    "block_size": 8,
+    "policies": "Selected c at all five G values; historical c1.25/G10 reference if distinct; TS. All choices frozen before final draws."
+  },
+  "randomness": {
+    "seed_base": 2026112612,
+    "phases": {
+      "smoke": 101,
+      "benchmark": 202,
+      "evaluation": 404
+    },
+    "pairing": "Independent per-environment/replication PCG64 per-arm reward stacks indexed by each policy own pull count; shared random arm labels. MPB purpose100, TS purpose999. Disjoint phases and new study truth namespace.",
+    "seed_scheme": "SeedSequence([base,phase,*truth_id_words,rep,purpose])"
+  },
+  "parent": "empirical_study/NIG/NIG_2_arm/results/controlled_sweeps/20261126_T20000_R2048",
+  "parent_protocol_sha256": "2c41efc121e91abd71cc190a83fd46b960a9fb8697303ca7206e0305b6f0671e",
+  "parent_selection_sha256": "cbb3d368625f9f7e210445c86353954d237dafccab739571322b1fa5802a9ebb",
+  "library": "native/nig.dylib",
+  "library_sha256": "6022d76241d50008e3c3b3bea9fde737c9c1b49cbae353a4e7231caff4aa888b",
+  "inference": {
+    "bootstrap_draws": 2000,
+    "bootstrap_seed": 2026112712,
+    "profile": "One environment per x. Plot paired bootstrap intervals for the mean and difference of marginal medians.",
+    "primary": "Pointwise 95% intervals on profile effects. Holm adjustment over the distinct environment-level paired mean tests.",
+    "comparison": "The earlier 0.05 profile provides an independent descriptive reference. Conclusions apply to the selected gaps."
+  },
+  "source_sha256": "b2dd8c27096bd12e78935bcca062bb4ae3e29c098e89d71ff38477f11a333d04",
+  "hypothesis": "The mean regret advantage at the selected gap may weaken or reverse at other positions or variance ratios.",
+  "level_construction": "Use exactly the eleven original ratio levels. Hold optimal-arm observation variance at one.",
+  "parent_profile_sha256": "bf3c7588b15520baaae498d757cc17595a3ed693b30f8db288671c61c502f725",
+  "parent_selected_gap_effect": {
+    "axis": "gap",
+    "value": "0.3",
+    "n_environments": "3",
+    "mean_difference": "-7.573437500000002",
+    "mean_difference_low": "-8.257246093749998",
+    "mean_difference_high": "-6.884196777343748",
+    "median_difference": "-7.199999999999998",
+    "median_difference_low": "-8.1",
+    "median_difference_high": "-6.2500000000000036"
+  }
+}

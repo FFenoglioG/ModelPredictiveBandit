@@ -1,0 +1,39 @@
+{
+  "model": "NIG",
+  "horizon": 20000,
+  "paired_replications_per_environment": 2048,
+  "policies": [
+    "MPB-NIG",
+    "NIG TS",
+    "Honda\u2013Takemura TS",
+    "CHK"
+  ],
+  "MPB": {
+    "N": 2,
+    "G": 50,
+    "c": 1.125,
+    "sigma_floor": 0.625
+  },
+  "bootstrap": {
+    "seed": 20261203,
+    "draws": 1200,
+    "unit": "paired replicate within environment",
+    "interval": "pointwise percentile 95%",
+    "contrast": "MPB minus comparator, difference of means or difference of marginal medians",
+    "aggregation": "equal weight per environment at the displayed position"
+  },
+  "warmup": "Counts toward T and regret. See source protocols for the original MPB and TS seed namespaces.",
+  "prior": [
+    0,
+    1,
+    3,
+    2
+  ],
+  "HT_TS": {
+    "alpha": -0.5,
+    "initial_pulls_per_arm": 4
+  },
+  "CHK": {
+    "initial_pulls_per_arm": 3
+  }
+}

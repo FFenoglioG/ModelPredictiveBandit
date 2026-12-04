@@ -22,8 +22,9 @@
   ],
   "policies": [
     "MPB-NIG",
-    "Honda–Takemura TS",
-    "CHK"
+    "Honda\u2013Takemura TS",
+    "CHK",
+    "Online KG"
   ],
   "settings": {
     "MPB-NIG": {
@@ -37,18 +38,29 @@
         2
       ]
     },
-    "Honda–Takemura TS": {
+    "Honda\u2013Takemura TS": {
       "alpha": -0.5,
       "prior": "density proportional to (sigma^2)^(-1/2)"
     },
     "CHK": {
       "index": "Cowan, Honda, and Katehakis (2018), equation (13)"
+    },
+    "Online KG": {
+      "prior": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "initial_pulls_per_arm": 0,
+      "score": "remaining-horizon online knowledge gradient"
     }
   },
   "initialization_pulls_per_arm": [
     20,
     4,
-    3
+    3,
+    0
   ],
   "replications": 256,
   "phase": "evaluation",
@@ -1287,7 +1299,20 @@
   ],
   "numpy": "2.5.2",
   "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
-  "source_sha256": {
+  "bootstrap": {
+    "initial_policies": [
+      "MPB-NIG",
+      "Honda\u2013Takemura TS",
+      "CHK"
+    ],
+    "initial_draws": 2000,
+    "initial_seed": 2026112574,
+    "additional_draws": 1200,
+    "additional_seed": 20261203,
+    "unit": "replication ID within each fixed environment, paired across policies",
+    "interval": "pointwise percentile 95%"
+  },
+  "original_source_sha256": {
     "scripts/run_arm_count_benchmark.py": "228971a3114bd5393dd316873620a314ee99c303f5f6595b470cc9266978116c",
     "src/mpb/nig/native/arm_count_baselines.cpp": "ca9fc845eb6f234a75f1522a47037dc002638687a1737439aac0443c42836af1",
     "src/mpb/nig/native/exact_n2_study.cpp": "0a365a9c401ff97f44d7c91ec5004edcd04f9602bb4e65c38210393f74f2de8a"

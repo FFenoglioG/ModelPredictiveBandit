@@ -1,0 +1,502 @@
+{
+  "schema": "selected-gap-two-arm-followup-v1",
+  "classification": "Outcome-selected gap follow-up with independent evaluation replications",
+  "family": "BB",
+  "T": 20000,
+  "replications": 2048,
+  "environments": [
+    {
+      "id": "bb_c0c6a0519d33378d",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.225,
+        0.025
+      ],
+      "prior": {
+        "alpha": [
+          1.0,
+          1.0
+        ],
+        "beta": [
+          1.0,
+          1.0
+        ]
+      },
+      "gap": 0.2,
+      "midpoint": 0.125,
+      "rho": null,
+      "variances": [
+        0.174375,
+        0.024375
+      ],
+      "truth_id": "c0c6a0519d33378d",
+      "memberships": [
+        {
+          "axis": "midpoint",
+          "value": 0.125
+        }
+      ]
+    },
+    {
+      "id": "bb_4fd615cf68442441",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.24,
+        0.04
+      ],
+      "prior": {
+        "alpha": [
+          1.0,
+          1.0
+        ],
+        "beta": [
+          1.0,
+          1.0
+        ]
+      },
+      "gap": 0.2,
+      "midpoint": 0.14,
+      "rho": null,
+      "variances": [
+        0.1824,
+        0.0384
+      ],
+      "truth_id": "4fd615cf68442441",
+      "memberships": [
+        {
+          "axis": "midpoint",
+          "value": 0.14
+        }
+      ]
+    },
+    {
+      "id": "bb_a752ed4d7ca09071",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.33,
+        0.13
+      ],
+      "prior": {
+        "alpha": [
+          1.0,
+          1.0
+        ],
+        "beta": [
+          1.0,
+          1.0
+        ]
+      },
+      "gap": 0.2,
+      "midpoint": 0.23,
+      "rho": null,
+      "variances": [
+        0.2211,
+        0.1131
+      ],
+      "truth_id": "a752ed4d7ca09071",
+      "memberships": [
+        {
+          "axis": "midpoint",
+          "value": 0.23
+        }
+      ]
+    },
+    {
+      "id": "bb_84178186a1a6c338",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.42,
+        0.22
+      ],
+      "prior": {
+        "alpha": [
+          1.0,
+          1.0
+        ],
+        "beta": [
+          1.0,
+          1.0
+        ]
+      },
+      "gap": 0.2,
+      "midpoint": 0.32,
+      "rho": null,
+      "variances": [
+        0.2436,
+        0.1716
+      ],
+      "truth_id": "84178186a1a6c338",
+      "memberships": [
+        {
+          "axis": "midpoint",
+          "value": 0.32
+        }
+      ]
+    },
+    {
+      "id": "bb_bea82935fa563860",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.51,
+        0.31
+      ],
+      "prior": {
+        "alpha": [
+          1.0,
+          1.0
+        ],
+        "beta": [
+          1.0,
+          1.0
+        ]
+      },
+      "gap": 0.2,
+      "midpoint": 0.41,
+      "rho": null,
+      "variances": [
+        0.2499,
+        0.21389999999999998
+      ],
+      "truth_id": "bea82935fa563860",
+      "memberships": [
+        {
+          "axis": "midpoint",
+          "value": 0.41
+        }
+      ]
+    },
+    {
+      "id": "bb_33dadd3d386672eb",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.6,
+        0.4
+      ],
+      "prior": {
+        "alpha": [
+          1.0,
+          1.0
+        ],
+        "beta": [
+          1.0,
+          1.0
+        ]
+      },
+      "gap": 0.2,
+      "midpoint": 0.5,
+      "rho": null,
+      "variances": [
+        0.24,
+        0.24
+      ],
+      "truth_id": "33dadd3d386672eb",
+      "memberships": [
+        {
+          "axis": "midpoint",
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "id": "bb_653afc8524b4fbc3",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.69,
+        0.49
+      ],
+      "prior": {
+        "alpha": [
+          1.0,
+          1.0
+        ],
+        "beta": [
+          1.0,
+          1.0
+        ]
+      },
+      "gap": 0.2,
+      "midpoint": 0.59,
+      "rho": null,
+      "variances": [
+        0.2139,
+        0.2499
+      ],
+      "truth_id": "653afc8524b4fbc3",
+      "memberships": [
+        {
+          "axis": "midpoint",
+          "value": 0.59
+        }
+      ]
+    },
+    {
+      "id": "bb_a081ab20684022a9",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.78,
+        0.58
+      ],
+      "prior": {
+        "alpha": [
+          1.0,
+          1.0
+        ],
+        "beta": [
+          1.0,
+          1.0
+        ]
+      },
+      "gap": 0.2,
+      "midpoint": 0.68,
+      "rho": null,
+      "variances": [
+        0.17159999999999997,
+        0.2436
+      ],
+      "truth_id": "a081ab20684022a9",
+      "memberships": [
+        {
+          "axis": "midpoint",
+          "value": 0.68
+        }
+      ]
+    },
+    {
+      "id": "bb_891557036817d20e",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.87,
+        0.67
+      ],
+      "prior": {
+        "alpha": [
+          1.0,
+          1.0
+        ],
+        "beta": [
+          1.0,
+          1.0
+        ]
+      },
+      "gap": 0.2,
+      "midpoint": 0.77,
+      "rho": null,
+      "variances": [
+        0.1131,
+        0.2211
+      ],
+      "truth_id": "891557036817d20e",
+      "memberships": [
+        {
+          "axis": "midpoint",
+          "value": 0.77
+        }
+      ]
+    },
+    {
+      "id": "bb_6594fa76396c3110",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.96,
+        0.76
+      ],
+      "prior": {
+        "alpha": [
+          1.0,
+          1.0
+        ],
+        "beta": [
+          1.0,
+          1.0
+        ]
+      },
+      "gap": 0.2,
+      "midpoint": 0.86,
+      "rho": null,
+      "variances": [
+        0.03840000000000003,
+        0.1824
+      ],
+      "truth_id": "6594fa76396c3110",
+      "memberships": [
+        {
+          "axis": "midpoint",
+          "value": 0.86
+        }
+      ]
+    },
+    {
+      "id": "bb_4287499936d3d642",
+      "family": "BB",
+      "M": 2,
+      "theta": [
+        0.975,
+        0.775
+      ],
+      "prior": {
+        "alpha": [
+          1.0,
+          1.0
+        ],
+        "beta": [
+          1.0,
+          1.0
+        ]
+      },
+      "gap": 0.2,
+      "midpoint": 0.875,
+      "rho": null,
+      "variances": [
+        0.02437500000000002,
+        0.17437499999999997
+      ],
+      "truth_id": "4287499936d3d642",
+      "memberships": [
+        {
+          "axis": "midpoint",
+          "value": 0.875
+        }
+      ]
+    }
+  ],
+  "axes": {
+    "midpoint": {
+      "0.125": [
+        "bb_c0c6a0519d33378d"
+      ],
+      "0.14": [
+        "bb_4fd615cf68442441"
+      ],
+      "0.23": [
+        "bb_a752ed4d7ca09071"
+      ],
+      "0.32": [
+        "bb_84178186a1a6c338"
+      ],
+      "0.41": [
+        "bb_bea82935fa563860"
+      ],
+      "0.5": [
+        "bb_33dadd3d386672eb"
+      ],
+      "0.59": [
+        "bb_653afc8524b4fbc3"
+      ],
+      "0.68": [
+        "bb_a081ab20684022a9"
+      ],
+      "0.77": [
+        "bb_891557036817d20e"
+      ],
+      "0.86": [
+        "bb_6594fa76396c3110"
+      ],
+      "0.875": [
+        "bb_4287499936d3d642"
+      ]
+    }
+  },
+  "fixed_gap": 0.2,
+  "fixed_gap_rationale": "Smallest mean MPB-minus-TS regret difference on the previously completed gap sweep.",
+  "policy_specs": [
+    {
+      "name": "MPB",
+      "N": 2,
+      "G": 10,
+      "cv": 0.375
+    },
+    {
+      "name": "TS",
+      "G": 0
+    }
+  ],
+  "formulation": {
+    "index": "alpha/(alpha+beta)+cv*sqrt(log(k+1)/(alpha+beta+1))",
+    "frozen": "Empirical reward means and k fixed throughout each solve.",
+    "execution": "Fully relaxed two-stage plan; uniform among EXACT largest q0 entries; no forced-exploration override.",
+    "selector": "Ascending terminal arm; candidates z=0,z=1,isolated stationary maximum; strict computed-value improvement. Random arm labels shared within each pair.",
+    "backend": "bb_paper_exact_n2_native_v1; global reduction in exact arithmetic, float64 and 52-step root bisection; no interval certificate.",
+    "initialization": "MPB ten round-robin real observations per arm, included in T and regret; TS starts from the identical prior with no forced warm-up.",
+    "posterior": "Beta sufficient statistics: alpha=alpha0+successes, beta=beta0+pulls-successes.",
+    "TS": "Independent Beta posterior draws via independent std::gamma_distribution draws; argmax; named C++ implementation of standard posterior TS.",
+    "clock": "k=completed observations+1; calendar=sqrt(log(k+1)); N stays 2 near T."
+  },
+  "planning": {
+    "N": 2,
+    "G": 10,
+    "reference_cv": 0.5
+  },
+  "calibration": {
+    "candidates": [
+      0.125,
+      0.25,
+      0.375,
+      0.5,
+      0.625,
+      0.75,
+      1.0,
+      1.5,
+      2.0
+    ],
+    "scope": "42 two-arm uniform Beta(1,1) cells only",
+    "objective": "Arithmetic mean of the 42 cell mean final cumulative pseudo-regrets; all cells equally weighted.",
+    "tie_rule": "Scores within absolute 1e-12 of the minimum: closest coefficient to .5, then smaller coefficient.",
+    "selection_stability": "2000 stratified paired bootstrap draws, resampling seeds within each cell jointly across coefficients; descriptive only.",
+    "secondary": "Median, q95, upper-10%-mean and cellwise sensitivity do not change the selection objective.",
+    "boundary": "Keep the declared candidate grid even if its endpoint wins; report finite-grid limitation."
+  },
+  "diagnostics": {
+    "checkpoint_stride": 100,
+    "late_window": 2000,
+    "state_timing": "After t completed observations, before decision t+1; terminal posterior includes last observation; no terminal plan.",
+    "recovery": "First saved correct physical posterior leader after an incorrect post-warm-up leader; checkpoint-censored.",
+    "raw": "Bank, action/reward sequences, posterior sufficient statistics and parameters, sparse q/objective/bonus inputs and timing."
+  },
+  "randomness": {
+    "seed_base": 2026112611,
+    "phases": {
+      "smoke": 101,
+      "benchmark": 202,
+      "evaluation": 404
+    },
+    "pairing": "Common iid per-arm Bernoulli stacks indexed by each policy own pull count and shared randomized arm labels; same truth shares bank across prior cases. Independent policy RNGs; fresh evaluation phase.",
+    "seed_scheme": "SeedSequence([base,phase,*truth_id_words,rep,purpose])"
+  },
+  "parent": "empirical_study/BB/BB_2_arm/results/controlled_sweeps/20261126_T20000_R2048",
+  "parent_protocol_sha256": "e919a8a2ba94541db3416b00e2f7995476e380eb3ea03a9e1a2b5aedb773719b",
+  "parent_selection_sha256": "a96933c0997122f6134a4f669b672bc29aa0f7227f3576dc92911f5f3c549fce",
+  "library": "backend.dylib",
+  "library_sha256": "eff7c482ce2bde5a7319682ce5b88b9b27a58f957516aea0260328ed4c6bee98",
+  "inference": {
+    "bootstrap_draws": 2000,
+    "bootstrap_seed": 2026112711,
+    "profile": "One environment per x. Plot paired bootstrap intervals for the mean and difference of marginal medians.",
+    "primary": "Pointwise 95% intervals on profile effects. Holm adjustment over the distinct environment-level paired mean tests.",
+    "comparison": "The earlier 0.05 profile provides an independent descriptive reference. Conclusions apply to the selected gaps."
+  },
+  "source_sha256": "e621aaf46d48891b9f6bfe5c1b960784602539fc65ef30798ea7a3c5921da4bd",
+  "hypothesis": "The mean regret advantage at the selected gap may weaken or reverse at other positions or variance ratios.",
+  "level_construction": "Retain nine feasible original midpoints. Replace 0.05 and 0.95 with 0.125 and 0.875 to maintain the original 0.025 margin of arm means from 0 and 1.",
+  "parent_profile_sha256": "19abfb47036e103da601ba5ff1111f7d99b6fc7f2efb2dbd2d25eab1fa7e8675",
+  "parent_selected_gap_effect": {
+    "axis": "gap",
+    "value": "0.2",
+    "n_environments": "1",
+    "mean_difference": "-6.323437500000001",
+    "mean_difference_low": "-6.84926025390625",
+    "mean_difference_high": "-5.680070800781251",
+    "median_difference": "-7.6",
+    "median_difference_low": "-7.8999999999999995",
+    "median_difference_high": "-7.2"
+  }
+}

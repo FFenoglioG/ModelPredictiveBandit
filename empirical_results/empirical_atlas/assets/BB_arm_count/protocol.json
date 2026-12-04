@@ -24,7 +24,9 @@
     "MPB-BB",
     "Beta TS",
     "KL-UCB",
-    "KL-UCB-Switch"
+    "KL-UCB-Switch",
+    "Bayes-UCB",
+    "Tuned KL-UCB"
   ],
   "settings": {
     "MPB-BB": {
@@ -48,12 +50,25 @@
     "KL-UCB-Switch": {
       "threshold": "floor((T/M)^(1/5))",
       "horizon": "known T"
+    },
+    "Tuned KL-UCB": {
+      "lambda": 0.5,
+      "initial_pulls_per_arm": 1
+    },
+    "Bayes-UCB": {
+      "prior": [
+        1,
+        1
+      ],
+      "initial_pulls_per_arm": 0
     }
   },
   "initialization_pulls_per_arm": [
     10,
     0,
     1,
+    1,
+    0,
     1
   ],
   "replications": 256,
@@ -1293,7 +1308,21 @@
   ],
   "numpy": "2.5.2",
   "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
-  "source_sha256": {
+  "bootstrap": {
+    "initial_policies": [
+      "MPB-BB",
+      "Beta TS",
+      "KL-UCB",
+      "KL-UCB-Switch"
+    ],
+    "initial_draws": 2000,
+    "initial_seed": 2026112542,
+    "additional_draws": 1200,
+    "additional_seed": 20261203,
+    "unit": "replication ID within each fixed environment, paired across policies",
+    "interval": "pointwise percentile 95%"
+  },
+  "original_source_sha256": {
     "scripts/run_arm_count_benchmark.py": "228971a3114bd5393dd316873620a314ee99c303f5f6595b470cc9266978116c",
     "src/mpb/bb/native/arm_count_baselines.cpp": "ee5594bab26ed793e611d00c3346dccea468ea10e3969b127fbaee28006db06a",
     "src/mpb/bb/native/exact_n2_study.cpp": "9ba8038cce486f344bc0e7f830a4c2861746a2a6c19e11a3095c2a4d63887ed1"
